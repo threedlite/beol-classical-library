@@ -1,0 +1,32 @@
+{
+ "chunks": 10,
+ "pairwise": {
+  "vs works/_greek/trials/6_chunk200": {
+   "win": 12,
+   "loss": 5,
+   "tie": 16
+  }
+ },
+ "review": {
+  "flagged": 3,
+  "first_review_pass": 0,
+  "mech_hard": 0,
+  "dismissed_issues": 16,
+  "passed": 7,
+  "open_issues_by_agreement": {
+   "2": 5
+  }
+ },
+ "align": {
+  "by": "ref",
+  "blocks": 11,
+  "words": 2601
+ },
+ "consensus": {
+  "vs works/_greek/trials/6_chunk200": {
+   "win": 6,
+   "loss": 2,
+   "tie": 3
+  }
+ }
+}

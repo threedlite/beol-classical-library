@@ -1,0 +1,15 @@
+{
+ "source_words": 8313,
+ "chunks": 36,
+ "translated": 36,
+ "reviewed": 36,
+ "passed_review": 22,
+ "open_issues": {
+  "3": 3,
+  "2": 27,
+  "1": 0
+ },
+ "dismissed": 116,
+ "reviewers": 3,
+ "effort": "high"
+}

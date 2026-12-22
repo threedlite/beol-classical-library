@@ -1,0 +1,5545 @@
+{
+ "proposals": {
+  "a": {
+   "0": [
+    {
+     "term": "πάθος ἐρωτικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "ὑπογραφεύς",
+     "type": "office"
+    },
+    {
+     "term": "Συρακούσαις",
+     "type": "name"
+    },
+    {
+     "term": "Ἑρμοκράτης",
+     "type": "name"
+    },
+    {
+     "term": "στρατηγός",
+     "type": "office"
+    },
+    {
+     "term": "Ἀθηναίους",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόην",
+     "type": "name"
+    },
+    {
+     "term": "Σικελίας",
+     "type": "name"
+    },
+    {
+     "term": "Νηρηίδος",
+     "type": "name"
+    },
+    {
+     "term": "Νύμφης",
+     "type": "name"
+    },
+    {
+     "term": "Ἀφροδίτης",
+     "type": "name"
+    },
+    {
+     "term": "Συρακούσας",
+     "type": "name"
+    },
+    {
+     "term": "Ἰταλίας",
+     "type": "name"
+    },
+    {
+     "term": "Ἠπείρου",
+     "type": "name"
+    },
+    {
+     "term": "Ἔρως",
+     "type": "name"
+    },
+    {
+     "term": "Χαιρέας",
+     "type": "name"
+    },
+    {
+     "term": "Ἀχιλλέα",
+     "type": "name"
+    },
+    {
+     "term": "Νιρέα",
+     "type": "name"
+    },
+    {
+     "term": "Ἱππόλυτον",
+     "type": "name"
+    },
+    {
+     "term": "Ἀλκιβιάδην",
+     "type": "name"
+    },
+    {
+     "term": "Ἀρίστωνος",
+     "type": "name"
+    },
+    {
+     "term": "νεών",
+     "type": "institution"
+    },
+    {
+     "term": "γυμνασίων",
+     "type": "institution"
+    },
+    {
+     "term": "παλαίστρας",
+     "type": "institution"
+    },
+    {
+     "term": "σύ μοι, δέσποινα",
+     "type": "formula"
+    },
+    {
+     "term": "δὸς ἄνδρα τοῦτον ὃν ἔδειξας",
+     "type": "formula"
+    },
+    {
+     "term": "ἐκκλησία",
+     "type": "institution"
+    },
+    {
+     "term": "δῆμος",
+     "type": "institution"
+    },
+    {
+     "term": "δημαγωγός",
+     "type": "office"
+    },
+    {
+     "term": "βουλὴ",
+     "type": "institution"
+    },
+    {
+     "term": "ἄρχοντες",
+     "type": "office"
+    },
+    {
+     "term": "θεάτρου",
+     "type": "institution"
+    },
+    {
+     "term": "Ὑμέναιος",
+     "type": "name"
+    },
+    {
+     "term": "τροφὸς",
+     "type": "office"
+    },
+    {
+     "term": "θεραπαινίδες",
+     "type": "office"
+    },
+    {
+     "term": "Ἀρτέμιδος",
+     "type": "name"
+    },
+    {
+     "term": "Θέτιδος",
+     "type": "name"
+    },
+    {
+     "term": "Πηλίῳ",
+     "type": "name"
+    },
+    {
+     "term": "Ἔριν",
+     "type": "name"
+    },
+    {
+     "term": "βουλευτήριον",
+     "type": "institution"
+    },
+    {
+     "term": "Ἰταλιώτης",
+     "type": "name"
+    },
+    {
+     "term": "Ῥηγίνων",
+     "type": "name"
+    },
+    {
+     "term": "τυράννσυ",
+     "type": "office"
+    }
+   ],
+   "1": [
+    {
+     "term": "κατάφωρος",
+     "type": "concept"
+    },
+    {
+     "term": "μνηστῆρας",
+     "type": "concept"
+    },
+    {
+     "term": "πάθος ψυχῆς",
+     "type": "concept"
+    },
+    {
+     "term": "ἐκκλησία",
+     "type": "institution"
+    },
+    {
+     "term": "δῆμος",
+     "type": "institution"
+    },
+    {
+     "term": "στρατηγός",
+     "type": "office"
+    },
+    {
+     "term": "δημαγωγός",
+     "type": "office"
+    },
+    {
+     "term": "βουλὴ",
+     "type": "institution"
+    },
+    {
+     "term": "ἄρχοντες",
+     "type": "office"
+    },
+    {
+     "term": "γυμνάσιον",
+     "type": "institution"
+    },
+    {
+     "term": "βουλευτήριον",
+     "type": "institution"
+    },
+    {
+     "term": "τυράννσυ",
+     "type": "office"
+    },
+    {
+     "term": "τυραννος",
+     "type": "office"
+    },
+    {
+     "term": "τυραννίδας",
+     "type": "concept"
+    },
+    {
+     "term": "οἴχῃ δή μοι",
+     "type": "formula"
+    },
+    {
+     "term": "Χαιρέας",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόης",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόη",
+     "type": "name"
+    },
+    {
+     "term": "Ἑρμοκράτης",
+     "type": "name"
+    },
+    {
+     "term": "Συρακουσίων",
+     "type": "name"
+    },
+    {
+     "term": "Συρακούσιοι",
+     "type": "name"
+    },
+    {
+     "term": "Ἔρως",
+     "type": "name"
+    },
+    {
+     "term": "Ἀρτέμιδος",
+     "type": "name"
+    },
+    {
+     "term": "Θέτιδος",
+     "type": "name"
+    },
+    {
+     "term": "Πηλίῳ",
+     "type": "name"
+    },
+    {
+     "term": "Ἔριν",
+     "type": "name"
+    },
+    {
+     "term": "Ἰταλιώτης",
+     "type": "name"
+    },
+    {
+     "term": "Ῥηγίνων",
+     "type": "name"
+    },
+    {
+     "term": "Ἀκραγαντίνων",
+     "type": "name"
+    },
+    {
+     "term": "Ἀρίστων",
+     "type": "name"
+    }
+   ],
+   "2": [
+    {
+     "term": "νυμφαγωγεῖ",
+     "type": "concept"
+    },
+    {
+     "term": "τροφὸς",
+     "type": "office"
+    },
+    {
+     "term": "θεραπαινίδες",
+     "type": "office"
+    },
+    {
+     "term": "νυμφίον",
+     "type": "concept"
+    },
+    {
+     "term": "Χαιρέας",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόη",
+     "type": "name"
+    },
+    {
+     "term": "Ἀρτέμιδος",
+     "type": "name"
+    },
+    {
+     "term": "Θέτιδος",
+     "type": "name"
+    },
+    {
+     "term": "Πηλίῳ",
+     "type": "name"
+    },
+    {
+     "term": "Ἔριν",
+     "type": "name"
+    },
+    {
+     "term": "μνηστῆρες",
+     "type": "concept"
+    },
+    {
+     "term": "βουλευτήριον",
+     "type": "institution"
+    },
+    {
+     "term": "Ἰταλιώτης",
+     "type": "name"
+    },
+    {
+     "term": "Ῥηγίνων",
+     "type": "name"
+    },
+    {
+     "term": "τυράννσυ",
+     "type": "office"
+    },
+    {
+     "term": "γυμνικοῖς ἀγῶσιν",
+     "type": "institution"
+    },
+    {
+     "term": "Ἀκραγαντίνων",
+     "type": "name"
+    },
+    {
+     "term": "τύραννος",
+     "type": "office"
+    },
+    {
+     "term": "Ἑρμοκράτης",
+     "type": "name"
+    },
+    {
+     "term": "τυραννίδας",
+     "type": "concept"
+    },
+    {
+     "term": "στρατηγόν",
+     "type": "office"
+    },
+    {
+     "term": "γυμνασίοις",
+     "type": "institution"
+    },
+    {
+     "term": "Ἀρίστων",
+     "type": "name"
+    },
+    {
+     "term": "θάλαμον",
+     "type": "concept"
+    },
+    {
+     "term": "Σικελίας",
+     "type": "name"
+    }
+   ],
+   "3": [
+    {
+     "term": "τύραννος",
+     "type": "office"
+    },
+    {
+     "term": "στρατηγόν",
+     "type": "office"
+    },
+    {
+     "term": "στρατηγοῦ",
+     "type": "office"
+    },
+    {
+     "term": "θεραπαινίς",
+     "type": "office"
+    },
+    {
+     "term": "θεραπαινίδων",
+     "type": "office"
+    },
+    {
+     "term": "παράσιτος",
+     "type": "concept"
+    },
+    {
+     "term": "ὑποκριτὴν",
+     "type": "concept"
+    },
+    {
+     "term": "Ἀκραγαντίνων",
+     "type": "name"
+    },
+    {
+     "term": "Χαιρέαν",
+     "type": "name"
+    },
+    {
+     "term": "Χαιρέας",
+     "type": "name"
+    },
+    {
+     "term": "Ἑρμοκράτης",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόη",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόης",
+     "type": "name"
+    },
+    {
+     "term": "Ἀρίστων",
+     "type": "name"
+    },
+    {
+     "term": "Σικελίας",
+     "type": "name"
+    },
+    {
+     "term": "Ἀκραγαντῖνος",
+     "type": "name"
+    },
+    {
+     "term": "γυμνασίοις",
+     "type": "institution"
+    },
+    {
+     "term": "παλαίστρας",
+     "type": "institution"
+    }
+   ],
+   "4": [
+    {
+     "term": "θεραπαινίς",
+     "type": "office"
+    },
+    {
+     "term": "Καλλιρρόῃ",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόης",
+     "type": "name"
+    },
+    {
+     "term": "θυγάτηρ στρατηγοῦ",
+     "type": "office"
+    },
+    {
+     "term": "Χαιρέας",
+     "type": "name"
+    },
+    {
+     "term": "Χαιρέα",
+     "type": "name"
+    },
+    {
+     "term": "Ἀκραγαντῖνος",
+     "type": "name"
+    },
+    {
+     "term": "παράσιτος",
+     "type": "concept"
+    },
+    {
+     "term": "ὑποκριτὴν ἔρωτος",
+     "type": "concept"
+    },
+    {
+     "term": "δημιουργὸς τοῦ δράματος",
+     "type": "concept"
+    },
+    {
+     "term": "Σικελίας",
+     "type": "name"
+    },
+    {
+     "term": "ἐπʼ αὐτοφώρῳ",
+     "type": "formula"
+    },
+    {
+     "term": "μοιχόν",
+     "type": "concept"
+    },
+    {
+     "term": "μοιχευομένην",
+     "type": "concept"
+    },
+    {
+     "term": "μοιχὸν",
+     "type": "concept"
+    },
+    {
+     "term": "Πολύχαρμος",
+     "type": "name"
+    },
+    {
+     "term": "Ὅμηρος",
+     "type": "name"
+    },
+    {
+     "term": "Πάτροκλον",
+     "type": "name"
+    },
+    {
+     "term": "Ἀχιλλέως",
+     "type": "name"
+    },
+    {
+     "term": "ἄρχοντες",
+     "type": "office"
+    },
+    {
+     "term": "δικαστήριον",
+     "type": "institution"
+    },
+    {
+     "term": "Ἑρμοκράτην",
+     "type": "name"
+    }
+   ],
+   "5": [
+    {
+     "term": "ἐπʼ αὐτοφώρῳ",
+     "type": "formula"
+    },
+    {
+     "term": "Χαιρέας",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόης",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόη",
+     "type": "name"
+    },
+    {
+     "term": "θεράπαινα",
+     "type": "office"
+    },
+    {
+     "term": "θεραπαινίδες",
+     "type": "office"
+    },
+    {
+     "term": "Φήμη",
+     "type": "name"
+    },
+    {
+     "term": "Πολύχαρμος",
+     "type": "name"
+    },
+    {
+     "term": "Ὅμηρος",
+     "type": "name"
+    },
+    {
+     "term": "Πάτροκλον",
+     "type": "name"
+    },
+    {
+     "term": "Ἀχιλλέως",
+     "type": "name"
+    },
+    {
+     "term": "ἄρχοντες",
+     "type": "office"
+    },
+    {
+     "term": "δικαστήριον",
+     "type": "institution"
+    },
+    {
+     "term": "Ἑρμοκράτην",
+     "type": "name"
+    },
+    {
+     "term": "Ἑρμοκράτους",
+     "type": "name"
+    },
+    {
+     "term": "Ἑρμοκράτης",
+     "type": "name"
+    },
+    {
+     "term": "δῆμος",
+     "type": "institution"
+    },
+    {
+     "term": "ἀγορὰν",
+     "type": "institution"
+    },
+    {
+     "term": "Ἀκραγαντῖνος",
+     "type": "name"
+    },
+    {
+     "term": "δικασταὶ",
+     "type": "office"
+    },
+    {
+     "term": "δημίῳ",
+     "type": "office"
+    },
+    {
+     "term": "Ἀριάδνῃ",
+     "type": "name"
+    }
+   ],
+   "6": [
+    {
+     "term": "κατασκοπὴν",
+     "type": "concept"
+    },
+    {
+     "term": "θεράπαινα",
+     "type": "office"
+    },
+    {
+     "term": "Φήμη",
+     "type": "name"
+    },
+    {
+     "term": "Πολύχαρμος",
+     "type": "name"
+    },
+    {
+     "term": "Ὅμηρος",
+     "type": "name"
+    },
+    {
+     "term": "Πάτροκλον",
+     "type": "name"
+    },
+    {
+     "term": "Ἀχιλλέως",
+     "type": "name"
+    },
+    {
+     "term": "ἄρχοντες",
+     "type": "office"
+    },
+    {
+     "term": "δικαστήριον",
+     "type": "institution"
+    },
+    {
+     "term": "Ἑρμοκράτην",
+     "type": "name"
+    },
+    {
+     "term": "δῆμος",
+     "type": "institution"
+    },
+    {
+     "term": "ἀγορὰν",
+     "type": "institution"
+    },
+    {
+     "term": "Ἀκραγαντῖνος",
+     "type": "name"
+    },
+    {
+     "term": "κατηγορίας",
+     "type": "concept"
+    },
+    {
+     "term": "απολογίας",
+     "type": "concept"
+    },
+    {
+     "term": "ψῆφον",
+     "type": "concept"
+    },
+    {
+     "term": "διαβολήν",
+     "type": "concept"
+    },
+    {
+     "term": "ζηλοτυπίαν",
+     "type": "concept"
+    },
+    {
+     "term": "δημίῳ",
+     "type": "office"
+    },
+    {
+     "term": "ἱεροσύλων",
+     "type": "concept"
+    },
+    {
+     "term": "πατροκτόνων",
+     "type": "concept"
+    },
+    {
+     "term": "Ἑρμοκράτης",
+     "type": "name"
+    },
+    {
+     "term": "Χαιρέας",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόην",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόη",
+     "type": "name"
+    },
+    {
+     "term": "δικασταὶ",
+     "type": "office"
+    },
+    {
+     "term": "Συρακουσίων",
+     "type": "name"
+    },
+    {
+     "term": "ἱππεῖς",
+     "type": "office"
+    },
+    {
+     "term": "ὁπλῖται",
+     "type": "office"
+    },
+    {
+     "term": "βουλή",
+     "type": "institution"
+    },
+    {
+     "term": "Ἀρίστων",
+     "type": "name"
+    },
+    {
+     "term": "φερνῆς",
+     "type": "concept"
+    },
+    {
+     "term": "ἔφηβοι",
+     "type": "office"
+    },
+    {
+     "term": "Ἀριάδνῃ",
+     "type": "name"
+    }
+   ],
+   "7": [
+    {
+     "term": "δῆμος",
+     "type": "concept"
+    },
+    {
+     "term": "ἀγορὰν",
+     "type": "institution"
+    },
+    {
+     "term": "μνηστείας",
+     "type": "concept"
+    },
+    {
+     "term": "Ἀκραγαντῖνος",
+     "type": "name"
+    },
+    {
+     "term": "δικαστηρίῳ",
+     "type": "institution"
+    },
+    {
+     "term": "κατηγορίας",
+     "type": "concept"
+    },
+    {
+     "term": "ἀπολογίας",
+     "type": "concept"
+    },
+    {
+     "term": "ψῆφον",
+     "type": "concept"
+    },
+    {
+     "term": "διαβολήν",
+     "type": "concept"
+    },
+    {
+     "term": "ζηλοτυπίαν",
+     "type": "concept"
+    },
+    {
+     "term": "δημοσίᾳ με καταλεύσατε",
+     "type": "formula"
+    },
+    {
+     "term": "δημίῳ",
+     "type": "office"
+    },
+    {
+     "term": "Ἑρμοκράτους",
+     "type": "name"
+    },
+    {
+     "term": "ἱεροσύλων",
+     "type": "concept"
+    },
+    {
+     "term": "πατροκτόνων",
+     "type": "concept"
+    },
+    {
+     "term": "Χαιρέᾳ",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόην",
+     "type": "name"
+    },
+    {
+     "term": "δικασταὶ",
+     "type": "office"
+    },
+    {
+     "term": "Πολύχαρμος",
+     "type": "name"
+    },
+    {
+     "term": "ἐκκομιδὴν",
+     "type": "concept"
+    },
+    {
+     "term": "Ἀριάδνῃ",
+     "type": "name"
+    },
+    {
+     "term": "Συρακουσίων",
+     "type": "name"
+    },
+    {
+     "term": "ἱππεῖς",
+     "type": "office"
+    },
+    {
+     "term": "ὁπλῖται",
+     "type": "office"
+    },
+    {
+     "term": "βουλή",
+     "type": "institution"
+    },
+    {
+     "term": "Ἀρίστων",
+     "type": "name"
+    },
+    {
+     "term": "φερνῆς",
+     "type": "concept"
+    },
+    {
+     "term": "ἔφηβοι",
+     "type": "office"
+    },
+    {
+     "term": "Θήρων",
+     "type": "name"
+    },
+    {
+     "term": "Ζηνοφάνης ὁ Θούριος",
+     "type": "name"
+    },
+    {
+     "term": "Μένων ὁ Μεσσήνιος",
+     "type": "name"
+    },
+    {
+     "term": "λῃστείαν",
+     "type": "concept"
+    },
+    {
+     "term": "τυμβωρυχίαν",
+     "type": "concept"
+    },
+    {
+     "term": "ἱεροσυλίαν",
+     "type": "concept"
+    }
+   ],
+   "8": [
+    {
+     "term": "Συρακουσίων",
+     "type": "name"
+    },
+    {
+     "term": "ἱππεῖς",
+     "type": "office"
+    },
+    {
+     "term": "Ἑρμοκράτους",
+     "type": "name"
+    },
+    {
+     "term": "βουλή",
+     "type": "institution"
+    },
+    {
+     "term": "δήμῳ",
+     "type": "institution"
+    },
+    {
+     "term": "Ἀρίστων",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόην",
+     "type": "name"
+    },
+    {
+     "term": "Ἑρμοκράτης",
+     "type": "name"
+    },
+    {
+     "term": "Χαιρέου",
+     "type": "name"
+    },
+    {
+     "term": "Χαιρέας",
+     "type": "name"
+    },
+    {
+     "term": "Θήρων",
+     "type": "name"
+    },
+    {
+     "term": "Ἀνερρίφθω κύβος",
+     "type": "formula"
+    },
+    {
+     "term": "Ζηνοφάνης ὁ Θούριος",
+     "type": "name"
+    },
+    {
+     "term": "Μένων ὁ Μεσσήνιος",
+     "type": "name"
+    }
+   ],
+   "9": [
+    {
+     "term": "πορθμείου",
+     "type": "office"
+    },
+    {
+     "term": "Ἀνερρίφθω κύβος",
+     "type": "formula"
+    },
+    {
+     "term": "Θήρων",
+     "type": "name"
+    },
+    {
+     "term": "Ζηνοφάνης ὁ Θούριος",
+     "type": "name"
+    },
+    {
+     "term": "Μένων ὁ Μεσσήνιος",
+     "type": "name"
+    },
+    {
+     "term": "λῃστείαν",
+     "type": "concept"
+    },
+    {
+     "term": "τυμβωρυχίαν",
+     "type": "concept"
+    },
+    {
+     "term": "ἱεροσυλίαν",
+     "type": "concept"
+    }
+   ]
+  },
+  "b": {
+   "0": [
+    {
+     "term": "Χαρίτων Ἀφροδισιεύς",
+     "type": "name"
+    },
+    {
+     "term": "Ἀθηναγόρου",
+     "type": "name"
+    },
+    {
+     "term": "Συρακούσαις",
+     "type": "name"
+    },
+    {
+     "term": "Ἑρμοκράτης",
+     "type": "name"
+    },
+    {
+     "term": "Συρακουσίων",
+     "type": "name"
+    },
+    {
+     "term": "Ἀθηναίους",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόην",
+     "type": "name"
+    },
+    {
+     "term": "Σικελίας",
+     "type": "name"
+    },
+    {
+     "term": "Νηρηίδος",
+     "type": "name"
+    },
+    {
+     "term": "Νύμφης",
+     "type": "name"
+    },
+    {
+     "term": "Ἀφροδίτης",
+     "type": "name"
+    },
+    {
+     "term": "Χαιρέας",
+     "type": "name"
+    },
+    {
+     "term": "Ἀχιλλέα",
+     "type": "name"
+    },
+    {
+     "term": "Νιρέα",
+     "type": "name"
+    },
+    {
+     "term": "Ἱππόλυτον",
+     "type": "name"
+    },
+    {
+     "term": "Ἀλκιβιάδην",
+     "type": "name"
+    },
+    {
+     "term": "Ἀρίστωνος",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόης",
+     "type": "name"
+    },
+    {
+     "term": "Συρακούσιοι",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόη",
+     "type": "name"
+    },
+    {
+     "term": "Ἀρτέμιδος",
+     "type": "name"
+    },
+    {
+     "term": "Πηλίῳ",
+     "type": "name"
+    },
+    {
+     "term": "Θέτιδος",
+     "type": "name"
+    },
+    {
+     "term": "Ἔριν",
+     "type": "name"
+    },
+    {
+     "term": "Ῥηγίνων",
+     "type": "name"
+    },
+    {
+     "term": "Ἰταλιώτης",
+     "type": "name"
+    },
+    {
+     "term": "De Chaerea et Callirhoe",
+     "type": "name"
+    },
+    {
+     "term": "στρατηγός",
+     "type": "office"
+    },
+    {
+     "term": "ῥήτορος",
+     "type": "office"
+    },
+    {
+     "term": "ὑπογραφεύς",
+     "type": "office"
+    },
+    {
+     "term": "τυράννων",
+     "type": "office"
+    },
+    {
+     "term": "τυράννσυ",
+     "type": "office"
+    },
+    {
+     "term": "δημαγωγός",
+     "type": "office"
+    },
+    {
+     "term": "βουλὴ",
+     "type": "office"
+    },
+    {
+     "term": "ἄρχοντες",
+     "type": "office"
+    },
+    {
+     "term": "ἐκκλησία",
+     "type": "office"
+    },
+    {
+     "term": "γυμνάσιον",
+     "type": "office"
+    },
+    {
+     "term": "νεών",
+     "type": "office"
+    },
+    {
+     "term": "βουλευτήριον",
+     "type": "office"
+    },
+    {
+     "term": "δημόσιον",
+     "type": "office"
+    },
+    {
+     "term": "πάθος ἐρωτικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "Φήμη",
+     "type": "concept"
+    },
+    {
+     "term": "φθόνος",
+     "type": "concept"
+    },
+    {
+     "term": "πολιτικὸς φθόνος",
+     "type": "concept"
+    },
+    {
+     "term": "Ἔρως",
+     "type": "concept"
+    },
+    {
+     "term": "σύ μοι, δέσποινα,",
+     "type": "formula"
+    },
+    {
+     "term": "δὸς ἄνδρα τοῦτον ὃν ἔδειξας.",
+     "type": "formula"
+    },
+    {
+     "term": "καλὸς Ἑρμοκράτης μέγας στρατηγός, σῶζε Χαιρέαν.",
+     "type": "formula"
+    },
+    {
+     "term": "Τοῦτο πρῶτον τῶν τροπαίων.",
+     "type": "formula"
+    },
+    {
+     "term": "Ἡ πόλις μνηστεύεται τοὺς γάμους",
+     "type": "formula"
+    },
+    {
+     "term": "σήμερον ἀλλήλων ἀξίων.",
+     "type": "formula"
+    },
+    {
+     "term": "τέκνον,",
+     "type": "formula"
+    },
+    {
+     "term": "ἐξανίστασο, πάρεστι γὰρ ἡ εὐκταιοτάτη πασῶν ἡμῖν ἡμέρα· ἡ πόλις σε νυμφαγωγεῖ.",
+     "type": "formula"
+    }
+   ],
+   "1": [
+    {
+     "term": "Χαιρέας",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόης",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόη",
+     "type": "name"
+    },
+    {
+     "term": "Ἑρμοκράτης",
+     "type": "name"
+    },
+    {
+     "term": "Ἔρως",
+     "type": "name"
+    },
+    {
+     "term": "Συρακουσίων",
+     "type": "name"
+    },
+    {
+     "term": "Συρακούσιοι",
+     "type": "name"
+    },
+    {
+     "term": "Ἀρτέμιδος",
+     "type": "name"
+    },
+    {
+     "term": "Θέτιδος",
+     "type": "name"
+    },
+    {
+     "term": "Πηλίῳ",
+     "type": "name"
+    },
+    {
+     "term": "Ἔριν",
+     "type": "name"
+    },
+    {
+     "term": "Ἰταλιώτης",
+     "type": "name"
+    },
+    {
+     "term": "Ῥηγίνων",
+     "type": "name"
+    },
+    {
+     "term": "Ἀκραγαντίνων",
+     "type": "name"
+    },
+    {
+     "term": "Ἀρίστων",
+     "type": "name"
+    },
+    {
+     "term": "Χαιρέου",
+     "type": "name"
+    },
+    {
+     "term": "δῆμος",
+     "type": "office"
+    },
+    {
+     "term": "στρατηγός",
+     "type": "office"
+    },
+    {
+     "term": "βουλὴ",
+     "type": "office"
+    },
+    {
+     "term": "ἄρχοντες",
+     "type": "office"
+    },
+    {
+     "term": "ἐκκλησία",
+     "type": "office"
+    },
+    {
+     "term": "γυμνάσιον",
+     "type": "office"
+    },
+    {
+     "term": "θεάτρου",
+     "type": "office"
+    },
+    {
+     "term": "πόλις",
+     "type": "office"
+    },
+    {
+     "term": "βουλευτήριον",
+     "type": "office"
+    },
+    {
+     "term": "τυράννσυ",
+     "type": "office"
+    },
+    {
+     "term": "τύραννος",
+     "type": "office"
+    },
+    {
+     "term": "στρατηγόν",
+     "type": "office"
+    },
+    {
+     "term": "δὸς ἄνδρα τοῦτον ὃν ἔδειξας.",
+     "type": "formula"
+    },
+    {
+     "term": "καλὸς Ἑρμοκράτης μέγας στρατηγός",
+     "type": "formula"
+    },
+    {
+     "term": "σῶζε Χαιρέαν",
+     "type": "formula"
+    },
+    {
+     "term": "Τοῦτο πρῶτον τῶν τροπαίων",
+     "type": "formula"
+    },
+    {
+     "term": "Ἡ πόλις μνηστεύεται τοὺς γάμους σήμερον ἀλλήλων ἀξίων",
+     "type": "formula"
+    },
+    {
+     "term": "Ὑμέναιος ᾔδετο",
+     "type": "formula"
+    },
+    {
+     "term": "τέκνον",
+     "type": "formula"
+    },
+    {
+     "term": "ἐξανίστασο",
+     "type": "formula"
+    },
+    {
+     "term": "πάρεστι γὰρ ἡ εὐκταιοτάτη πασῶν ἡμῖν ἡμέρα· ἡ πόλις σε νυμφαγωγεῖ",
+     "type": "formula"
+    },
+    {
+     "term": "εὐφυὴς",
+     "type": "concept"
+    },
+    {
+     "term": "μεγαλόφρων",
+     "type": "concept"
+    },
+    {
+     "term": "κατάφωρος",
+     "type": "concept"
+    },
+    {
+     "term": "ἐρᾷ",
+     "type": "concept"
+    },
+    {
+     "term": "πάθος ψυχῆς",
+     "type": "concept"
+    },
+    {
+     "term": "δημαγωγός",
+     "type": "concept"
+    },
+    {
+     "term": "φιλόπατρις",
+     "type": "concept"
+    },
+    {
+     "term": "νυμφαγωγοῦσαι",
+     "type": "concept"
+    },
+    {
+     "term": "ἐπινικίων",
+     "type": "concept"
+    },
+    {
+     "term": "αἰδώς",
+     "type": "concept"
+    },
+    {
+     "term": "θάμβος",
+     "type": "concept"
+    },
+    {
+     "term": "βάσκανος δαίμων",
+     "type": "concept"
+    },
+    {
+     "term": "μνηστῆρες",
+     "type": "concept"
+    },
+    {
+     "term": "φθόνος",
+     "type": "concept"
+    },
+    {
+     "term": "ζηλοτυπίαν",
+     "type": "concept"
+    },
+    {
+     "term": "φιλοπάτωρ",
+     "type": "concept"
+    }
+   ],
+   "2": [
+    {
+     "term": "τροφὸς",
+     "type": "office"
+    },
+    {
+     "term": "τέκνον",
+     "type": "formula"
+    },
+    {
+     "term": "ἐξανίστασο",
+     "type": "formula"
+    },
+    {
+     "term": "εὐκταιοτάτη",
+     "type": "concept"
+    },
+    {
+     "term": "νυμφαγωγεῖ",
+     "type": "concept"
+    },
+    {
+     "term": "αἰδώς",
+     "type": "concept"
+    },
+    {
+     "term": "θεραπαινίδες",
+     "type": "office"
+    },
+    {
+     "term": "γονεῖς",
+     "type": "office"
+    },
+    {
+     "term": "νυμφίον",
+     "type": "office"
+    },
+    {
+     "term": "Χαιρέας",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόη",
+     "type": "name"
+    },
+    {
+     "term": "ἐρώμενον",
+     "type": "concept"
+    },
+    {
+     "term": "δημόσιον",
+     "type": "office"
+    },
+    {
+     "term": "θάμβος",
+     "type": "concept"
+    },
+    {
+     "term": "Ἀρτέμιδος",
+     "type": "name"
+    },
+    {
+     "term": "Θέτιδος",
+     "type": "name"
+    },
+    {
+     "term": "Πηλίῳ",
+     "type": "name"
+    },
+    {
+     "term": "Ἔριν",
+     "type": "name"
+    },
+    {
+     "term": "μνηστῆρες",
+     "type": "concept"
+    },
+    {
+     "term": "βουλευτήριον",
+     "type": "office"
+    },
+    {
+     "term": "φθόνος",
+     "type": "concept"
+    },
+    {
+     "term": "ὁμόνοιαν",
+     "type": "concept"
+    },
+    {
+     "term": "Ἰταλιώτης",
+     "type": "name"
+    },
+    {
+     "term": "Ῥηγίνων",
+     "type": "name"
+    },
+    {
+     "term": "τυράννσυ",
+     "type": "office"
+    },
+    {
+     "term": "γυμνικοῖς ἀγῶσιν",
+     "type": "office"
+    },
+    {
+     "term": "τίτθας",
+     "type": "office"
+    },
+    {
+     "term": "τροφοῖς",
+     "type": "office"
+    },
+    {
+     "term": "ἀντεραστὰς",
+     "type": "concept"
+    },
+    {
+     "term": "βασιλέων",
+     "type": "office"
+    },
+    {
+     "term": "Ἀκραγαντίνων",
+     "type": "name"
+    },
+    {
+     "term": "τύραννος",
+     "type": "office"
+    },
+    {
+     "term": "Ἑρμοκράτης",
+     "type": "name"
+    },
+    {
+     "term": "τυραννίδας",
+     "type": "office"
+    },
+    {
+     "term": "στρατηγόν",
+     "type": "office"
+    },
+    {
+     "term": "ζηλοτυπίαν",
+     "type": "concept"
+    },
+    {
+     "term": "ἔρωτα",
+     "type": "concept"
+    },
+    {
+     "term": "Ἀρίστων",
+     "type": "name"
+    },
+    {
+     "term": "πατὴρ",
+     "type": "office"
+    },
+    {
+     "term": "κώμου",
+     "type": "concept"
+    },
+    {
+     "term": "ἐνθουσιῶν",
+     "type": "concept"
+    },
+    {
+     "term": "θάλαμον",
+     "type": "office"
+    },
+    {
+     "term": "κλάω",
+     "type": "formula"
+    },
+    {
+     "term": "τὴν ἐμαυτοῦ τύχην, ὅτι μου ταχέως ἐπελάθου",
+     "type": "formula"
+    },
+    {
+     "term": "στρατηγοῦ",
+     "type": "office"
+    },
+    {
+     "term": "Ἀκραγαντῖνος",
+     "type": "name"
+    },
+    {
+     "term": "παράσιτος",
+     "type": "office"
+    },
+    {
+     "term": "ὑποκριτὴν",
+     "type": "office"
+    },
+    {
+     "term": "δημιουργὸς τοῦ δράματος",
+     "type": "concept"
+    },
+    {
+     "term": "παλαίστρας",
+     "type": "office"
+    },
+    {
+     "term": "Σικελίας",
+     "type": "name"
+    }
+   ],
+   "3": [
+    {
+     "term": "ζηλοτυπία",
+     "type": "concept"
+    },
+    {
+     "term": "ἔρωτα",
+     "type": "concept"
+    },
+    {
+     "term": "ἐρωτικὴν ζηλοτυπίαν",
+     "type": "concept"
+    },
+    {
+     "term": "τυραννίδας",
+     "type": "concept"
+    },
+    {
+     "term": "πανουργίᾳ",
+     "type": "concept"
+    },
+    {
+     "term": "βίᾳ",
+     "type": "concept"
+    },
+    {
+     "term": "τέχνης",
+     "type": "concept"
+    },
+    {
+     "term": "εὐκαταφρόνητος",
+     "type": "concept"
+    },
+    {
+     "term": "φιλοπάτωρ",
+     "type": "concept"
+    },
+    {
+     "term": "πολυπραγμοσύνης",
+     "type": "concept"
+    },
+    {
+     "term": "ἐνθουσιῶν",
+     "type": "concept"
+    },
+    {
+     "term": "διαλλαγαὶ",
+     "type": "concept"
+    },
+    {
+     "term": "ὁμόνοιαν",
+     "type": "concept"
+    },
+    {
+     "term": "τύραννος",
+     "type": "office"
+    },
+    {
+     "term": "στρατηγόν",
+     "type": "office"
+    },
+    {
+     "term": "στρατηγοῦ",
+     "type": "office"
+    },
+    {
+     "term": "παράσιτος",
+     "type": "office"
+    },
+    {
+     "term": "θεραπαινίς",
+     "type": "office"
+    },
+    {
+     "term": "Ἀκραγαντίνων",
+     "type": "name"
+    },
+    {
+     "term": "Ἑρμοκράτης",
+     "type": "name"
+    },
+    {
+     "term": "Χαιρέαν",
+     "type": "name"
+    },
+    {
+     "term": "Χαιρέας",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόη",
+     "type": "name"
+    },
+    {
+     "term": "Ἀρίστων",
+     "type": "name"
+    },
+    {
+     "term": "Σικελίας",
+     "type": "name"
+    },
+    {
+     "term": "Ἀκραγαντῖνος",
+     "type": "name"
+    },
+    {
+     "term": "ἀνόνητον αὐτῷ γενέσθω τὸ ἆθλον",
+     "type": "formula"
+    },
+    {
+     "term": "Οὐκ εὐνοίᾳ δὲ",
+     "type": "formula"
+    },
+    {
+     "term": "τῇ πρὸς Χαιρέαν κωλύω τὴν ἐπιβουλήν",
+     "type": "formula"
+    },
+    {
+     "term": "κλάω τὴν ἐμαυτοῦ τύχην",
+     "type": "formula"
+    },
+    {
+     "term": "οὐδεὶς ἐπὶ τὴν πατρῴαν οἰκίαν ἐκώμασεν",
+     "type": "formula"
+    }
+   ],
+   "4": [
+    {
+     "term": "Καλλιρρόη",
+     "type": "name"
+    },
+    {
+     "term": "Χαιρέας",
+     "type": "name"
+    },
+    {
+     "term": "Ἀκραγαντῖνος",
+     "type": "name"
+    },
+    {
+     "term": "Σικελίας",
+     "type": "name"
+    },
+    {
+     "term": "Πολύχαρμος",
+     "type": "name"
+    },
+    {
+     "term": "Ὅμηρος",
+     "type": "name"
+    },
+    {
+     "term": "Πάτροκλον",
+     "type": "name"
+    },
+    {
+     "term": "Ἀχιλλέως",
+     "type": "name"
+    },
+    {
+     "term": "Ἑρμοκράτην",
+     "type": "name"
+    },
+    {
+     "term": "στρατηγοῦ",
+     "type": "office"
+    },
+    {
+     "term": "ἄρχοντες",
+     "type": "office"
+    },
+    {
+     "term": "δικαστήριον",
+     "type": "office"
+    },
+    {
+     "term": "παράσιτος",
+     "type": "concept"
+    },
+    {
+     "term": "στωμύλος",
+     "type": "concept"
+    },
+    {
+     "term": "δημιουργὸς τοῦ δράματος",
+     "type": "concept"
+    },
+    {
+     "term": "Φήμη",
+     "type": "concept"
+    },
+    {
+     "term": "αὐτοφώρῳ",
+     "type": "concept"
+    },
+    {
+     "term": "κλάω τὴν ἐμαυτοῦ τύχην, ὅτι μου ταχέως ἐπελάθου",
+     "type": "formula"
+    },
+    {
+     "term": "οὐδεὶς ἐπὶ τὴν πατρῴαν οἰκίαν ἐκώμασεν",
+     "type": "formula"
+    },
+    {
+     "term": "ἀηδῶς μὲν ὦ Χαιρέα, σκυθρωπόν σοι πρᾶγμα μηνύω",
+     "type": "formula"
+    }
+   ],
+   "5": [
+    {
+     "term": "Χαιρέας",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόη",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόης",
+     "type": "name"
+    },
+    {
+     "term": "Πολύχαρμος",
+     "type": "name"
+    },
+    {
+     "term": "Ὅμηρος",
+     "type": "name"
+    },
+    {
+     "term": "Πάτροκλον",
+     "type": "name"
+    },
+    {
+     "term": "Ἀχιλλέως",
+     "type": "name"
+    },
+    {
+     "term": "Ἑρμοκράτην",
+     "type": "name"
+    },
+    {
+     "term": "Ἑρμοκράτης",
+     "type": "name"
+    },
+    {
+     "term": "Ἀκραγαντῖνος",
+     "type": "name"
+    },
+    {
+     "term": "Ἀριάδνῃ",
+     "type": "name"
+    },
+    {
+     "term": "Φήμη",
+     "type": "name"
+    },
+    {
+     "term": "ἄρχοντες",
+     "type": "office"
+    },
+    {
+     "term": "δικαστήριον",
+     "type": "office"
+    },
+    {
+     "term": "δῆμος",
+     "type": "office"
+    },
+    {
+     "term": "δημίῳ",
+     "type": "office"
+    },
+    {
+     "term": "μοιχευομένην",
+     "type": "concept"
+    },
+    {
+     "term": "μοιχόν",
+     "type": "concept"
+    },
+    {
+     "term": "αὐτοφώρῳ",
+     "type": "concept"
+    },
+    {
+     "term": "ζηλοτυπίαν",
+     "type": "concept"
+    },
+    {
+     "term": "διαβολήν",
+     "type": "concept"
+    },
+    {
+     "term": "ἀκούσιον",
+     "type": "concept"
+    },
+    {
+     "term": "ἐπιβουλεύοντας",
+     "type": "concept"
+    },
+    {
+     "term": "νυμφικὴν ἐσθῆτα",
+     "type": "concept"
+    },
+    {
+     "term": "χρυσηλάτου κλίνης",
+     "type": "concept"
+    },
+    {
+     "term": "ἀηδῶς μὲν” εἶπεν “ὦ Χαιρέα, σκυθρωπόν σοι πρᾶγμα μηνύω καὶ πάλαι βουλόμενος εἰπεῖν ὤκνουν· ἐπεὶ δὲ ἤδη φανερῶς ὑβρίζῃ καὶ θρυλεῖται πανταχοῦ τὸ δεινόν, οὐχ ὑπομένω σιωπᾶν· φύσει τε γὰρ μισοπόνηρός εἰμι καὶ σοὶ μάλιστα εὔνους.",
+     "type": "formula"
+    },
+    {
+     "term": "Γίνωσκε τοίνυν μοιχευομένην σου τὴν γυναῖκα, καὶ ἵνα τούτῳ πιστεύσῃς, ἕτοιμος ἐπʼ αὐτοφώρῳ τὸν μοιχὸν δεικνύειν.",
+     "type": "formula"
+    },
+    {
+     "term": "δυστυχῆ μὲν” εἶπεν “αἰτῶ παρὰ σοῦ χάριν αὐτόπτης γενέσθαι τῶν ἐμῶν κακῶν· ὅμως δὲ δεῖξον, ὅπως εὐλογώτερον ἐμαυτὸν ἀνέλω· Καλλιρρόης γὰρ καὶ ἀδικούσης φείσομαι.",
+     "type": "formula"
+    },
+    {
+     "term": "Προσποίησαι” φησὶν “ὡς εἰς ἀγρὸν ἀπιέναι, βαθείας δὲ ἑσπέρας παραφύλαττε τὴν οἰκίαν· ὄψει γὰρ εἰσιόντα τὸν μοιχόν.",
+     "type": "formula"
+    },
+    {
+     "term": "ἄπειμι” φησὶν “εἰς ἀγρόν·",
+     "type": "formula"
+    },
+    {
+     "term": "Ἐγὼ” φησὶν “ἐπίσταμαι τὸ συμβὰν ἀκούσιον ὄν. Βλέπω τοὺς ἐπιβουλεύοντας ἡμῖν. Οὐκ ἐφησθήσονται δυσὶ νεκροῖς,",
+     "type": "formula"
+    },
+    {
+     "term": "προδότα” φησὶ “τῆς νεκρᾶς, οὐδὲ θάψαι Καλλιρρόην ὑπομενεῖς; ἀλλοτρίαις χερσὶ τὸ σῶμα πιστεύεις; Καιρός ἐστί σοι νῦν ἐνταφίων ἐπιμελεῖσθαι πολυτελείας καὶ τὴν ἐκκομιδὴν κατασκευάσαι βασιλικήν.",
+     "type": "formula"
+    }
+   ],
+   "6": [
+    {
+     "term": "Χαιρέας",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόης",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόη",
+     "type": "name"
+    },
+    {
+     "term": "Φήμη",
+     "type": "name"
+    },
+    {
+     "term": "Πολύχαρμος",
+     "type": "name"
+    },
+    {
+     "term": "Ὅμηρος",
+     "type": "name"
+    },
+    {
+     "term": "Πάτροκλον",
+     "type": "name"
+    },
+    {
+     "term": "Ἀχιλλέως",
+     "type": "name"
+    },
+    {
+     "term": "Ἑρμοκράτην",
+     "type": "name"
+    },
+    {
+     "term": "Ἀκραγαντῖνος",
+     "type": "name"
+    },
+    {
+     "term": "Ἑρμοκράτης",
+     "type": "name"
+    },
+    {
+     "term": "Ἀρίστων",
+     "type": "name"
+    },
+    {
+     "term": "Ἀριάδνῃ",
+     "type": "name"
+    },
+    {
+     "term": "Συρακουσίων",
+     "type": "name"
+    },
+    {
+     "term": "θαλάττης",
+     "type": "name"
+    },
+    {
+     "term": "ἀγορὰν",
+     "type": "name"
+    },
+    {
+     "term": "θαλάσσης",
+     "type": "name"
+    },
+    {
+     "term": "ἄρχοντες",
+     "type": "office"
+    },
+    {
+     "term": "δικαστήριον",
+     "type": "office"
+    },
+    {
+     "term": "δῆμος",
+     "type": "office"
+    },
+    {
+     "term": "βουλή",
+     "type": "office"
+    },
+    {
+     "term": "ἱππεῖς",
+     "type": "office"
+    },
+    {
+     "term": "ὁπλῖται",
+     "type": "office"
+    },
+    {
+     "term": "ἔφηβοι",
+     "type": "office"
+    },
+    {
+     "term": "κατασκοπὴν",
+     "type": "concept"
+    },
+    {
+     "term": "ἅβραν",
+     "type": "concept"
+    },
+    {
+     "term": "φιλοτιμίαν",
+     "type": "concept"
+    },
+    {
+     "term": "ἐκκομιδὴν",
+     "type": "concept"
+    },
+    {
+     "term": "ἐνταφίων πολυτέλεια",
+     "type": "concept"
+    },
+    {
+     "term": "δημοσίᾳ με καταλεύσατε· ἀπεστεφάνωσα τὸν δῆμον",
+     "type": "formula"
+    },
+    {
+     "term": "Φιλάνθρωπόν ἐστιν ἂν παραδῶτέ με δημίῳ",
+     "type": "formula"
+    },
+    {
+     "term": "Θάψωμεν Καλλιρρόην ἔτι καλήν",
+     "type": "formula"
+    }
+   ],
+   "7": [
+    {
+     "term": "δῆμος",
+     "type": "office"
+    },
+    {
+     "term": "ἀγορά",
+     "type": "name"
+    },
+    {
+     "term": "δικαστήριον",
+     "type": "office"
+    },
+    {
+     "term": "δήμιος",
+     "type": "office"
+    },
+    {
+     "term": "βουλή",
+     "type": "office"
+    },
+    {
+     "term": "ἱππεῖς",
+     "type": "office"
+    },
+    {
+     "term": "ὁπλῖται",
+     "type": "office"
+    },
+    {
+     "term": "ἔφηβοι",
+     "type": "office"
+    },
+    {
+     "term": "Ἀκραγαντῖνος",
+     "type": "name"
+    },
+    {
+     "term": "Ἑρμοκράτης",
+     "type": "name"
+    },
+    {
+     "term": "Χαιρέας",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόη",
+     "type": "name"
+    },
+    {
+     "term": "Πολύχαρμος",
+     "type": "name"
+    },
+    {
+     "term": "Ἀρίστων",
+     "type": "name"
+    },
+    {
+     "term": "Θήρων",
+     "type": "name"
+    },
+    {
+     "term": "Ζηνοφάνης ὁ Θούριος",
+     "type": "name"
+    },
+    {
+     "term": "Μένων ὁ Μεσσήνιος",
+     "type": "name"
+    },
+    {
+     "term": "Ἀριάδνη",
+     "type": "name"
+    },
+    {
+     "term": "Συρακουσίων",
+     "type": "name"
+    },
+    {
+     "term": "Θούριος",
+     "type": "name"
+    },
+    {
+     "term": "Μεσσήνιος",
+     "type": "name"
+    },
+    {
+     "term": "δημοσίᾳ με καταλεύσατε· ἀπεστεφάνωσα τὸν δῆμον",
+     "type": "formula"
+    },
+    {
+     "term": "Φιλάνθρωπόν ἐστιν ἂν παραδῶτέ με δημίῳ",
+     "type": "formula"
+    },
+    {
+     "term": "Τοῦτο ὤφειλον ἂν παθεῖν, εἰ καὶ θεραπαινίδα Ἑρμοκράτους ἀπέκτεινα",
+     "type": "formula"
+    },
+    {
+     "term": "Τρόπον ζητήσατε κολάσεως ἀπόρρητον",
+     "type": "formula"
+    },
+    {
+     "term": "Χείρονα δέδρακα ἱεροσύλων καὶ πατροκτόνων",
+     "type": "formula"
+    },
+    {
+     "term": "Μὴ θάψητέ με, μὴ μιάνητε τὴν γῆν, ἀλλὰ τὸ ἀσεβὲς καταποντώσατε σῶμα",
+     "type": "formula"
+    },
+    {
+     "term": "Ἐγὼ ἐπίσταμαι τὸ συμβὰν ἀκούσιον ὄν",
+     "type": "formula"
+    },
+    {
+     "term": "Παύσαντες οὖν τὸ περισσὸν δικαστήριον ἐπὶ τὸν ἀναγκαῖον ἀπίωμεν τάφον",
+     "type": "formula"
+    },
+    {
+     "term": "Θάψωμεν Καλλιρρόην ἔτι καλήν",
+     "type": "formula"
+    },
+    {
+     "term": "προδότα τῆς νεκρᾶς",
+     "type": "formula"
+    },
+    {
+     "term": "Ἀνερρίφθω κύβος",
+     "type": "formula"
+    },
+    {
+     "term": "ἀπεστεφάνωσα τὸν δῆμον",
+     "type": "concept"
+    },
+    {
+     "term": "καταδικάζουσαν ψῆφον",
+     "type": "concept"
+    },
+    {
+     "term": "ἀπολύουσαν ψῆφον",
+     "type": "concept"
+    },
+    {
+     "term": "ἐνταφίων πολυτέλεια",
+     "type": "concept"
+    },
+    {
+     "term": "τυμβωρυχίαν",
+     "type": "concept"
+    },
+    {
+     "term": "ἱεροσυλίαν",
+     "type": "concept"
+    },
+    {
+     "term": "λῃστείαν",
+     "type": "concept"
+    }
+   ],
+   "8": [
+    {
+     "term": "Συρακουσίων",
+     "type": "name"
+    },
+    {
+     "term": "Ἑρμοκράτους",
+     "type": "name"
+    },
+    {
+     "term": "Ἑρμοκράτ",
+     "type": "name"
+    },
+    {
+     "term": "Ἀρίστων",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόην",
+     "type": "name"
+    },
+    {
+     "term": "Χαιρέου",
+     "type": "name"
+    },
+    {
+     "term": "Χαιρέας",
+     "type": "name"
+    },
+    {
+     "term": "Θήρων",
+     "type": "name"
+    },
+    {
+     "term": "Ζηνοφάνης",
+     "type": "name"
+    },
+    {
+     "term": "Θούριος",
+     "type": "name"
+    },
+    {
+     "term": "Μένων",
+     "type": "name"
+    },
+    {
+     "term": "Μεσσήνιος",
+     "type": "name"
+    },
+    {
+     "term": "ἱππεῖς",
+     "type": "office"
+    },
+    {
+     "term": "ὁπλῖται",
+     "type": "office"
+    },
+    {
+     "term": "βουλή",
+     "type": "office"
+    },
+    {
+     "term": "δήμῳ",
+     "type": "office"
+    },
+    {
+     "term": "ἔφηβοι",
+     "type": "office"
+    },
+    {
+     "term": "λιμέσιν",
+     "type": "office"
+    },
+    {
+     "term": "πορνείοις",
+     "type": "office"
+    },
+    {
+     "term": "καπηλείοις",
+     "type": "office"
+    },
+    {
+     "term": "τροπαίων",
+     "type": "concept"
+    },
+    {
+     "term": "ἐνταφίων",
+     "type": "concept"
+    },
+    {
+     "term": "φερνῆς",
+     "type": "concept"
+    },
+    {
+     "term": "λαφύρων",
+     "type": "concept"
+    },
+    {
+     "term": "τάφος",
+     "type": "concept"
+    },
+    {
+     "term": "θησαυρὸν",
+     "type": "concept"
+    },
+    {
+     "term": "πολυτέλεια",
+     "type": "concept"
+    },
+    {
+     "term": "πειρατήριον",
+     "type": "concept"
+    },
+    {
+     "term": "ἐκκομιδῇ",
+     "type": "concept"
+    },
+    {
+     "term": "ἀργυρογνώμων",
+     "type": "concept"
+    },
+    {
+     "term": "οἰκοδομικὸν ὄργανον",
+     "type": "concept"
+    },
+    {
+     "term": "θυγατέρα καὶ κυρίαν Καλλιρρόην ἀποκαλῶν",
+     "type": "formula"
+    },
+    {
+     "term": "Ἀνερρίφθω κύβος",
+     "type": "formula"
+    },
+    {
+     "term": "οὐκ ἀφήσω τὸ κέρδος",
+     "type": "formula"
+    }
+   ],
+   "9": [
+    {
+     "term": "Θήρων",
+     "type": "name"
+    },
+    {
+     "term": "Ζηνοφάνης ὁ Θούριος",
+     "type": "name"
+    },
+    {
+     "term": "Μένων ὁ Μεσσήνιος",
+     "type": "name"
+    },
+    {
+     "term": "Ἀνερρίφθω κύβος",
+     "type": "formula"
+    },
+    {
+     "term": "Σκέψαι, Θήρων",
+     "type": "formula"
+    },
+    {
+     "term": "πειρατήριον",
+     "type": "concept"
+    },
+    {
+     "term": "τυμβωρυχίαν",
+     "type": "concept"
+    },
+    {
+     "term": "ἱεροσυλίαν",
+     "type": "concept"
+    },
+    {
+     "term": "θησαυρὸν",
+     "type": "concept"
+    },
+    {
+     "term": "κοινωνοὺς",
+     "type": "concept"
+    },
+    {
+     "term": "στρατηγῷ",
+     "type": "office"
+    }
+   ]
+  },
+  "c": {
+   "0": [
+    {
+     "term": "Ἑρμοκράτης",
+     "type": "name"
+    },
+    {
+     "term": "στρατηγός",
+     "type": "office"
+    },
+    {
+     "term": "Καλλιρρόην",
+     "type": "name"
+    },
+    {
+     "term": "Ἑρμοκράτης",
+     "type": "name"
+    },
+    {
+     "term": "θυγατέρα",
+     "type": "concept"
+    },
+    {
+     "term": "Χαιρέας",
+     "type": "name"
+    },
+    {
+     "term": "Ἑρμοκράτης",
+     "type": "name"
+    },
+    {
+     "term": "στρατηγός",
+     "type": "office"
+    },
+    {
+     "term": "Καλλιρρόην",
+     "type": "name"
+    },
+    {
+     "term": "μνηστῆρες",
+     "type": "concept"
+    },
+    {
+     "term": "δυνασταί",
+     "type": "office"
+    },
+    {
+     "term": "παῖδες τυράννων",
+     "type": "office"
+    },
+    {
+     "term": "Σικελίας",
+     "type": "name"
+    },
+    {
+     "term": "Ἰταλίας",
+     "type": "name"
+    },
+    {
+     "term": "Ἠπείρου",
+     "type": "name"
+    },
+    {
+     "term": "νήσων τῶν ἐν Ἠπείρῳ",
+     "type": "name"
+    },
+    {
+     "term": "Φιλόνεικος",
+     "type": "name"
+    },
+    {
+     "term": "Ἔρως",
+     "type": "concept"
+    },
+    {
+     "term": "Ἀφροδίτης ἑορτὴ δημοτελής",
+     "type": "formula"
+    },
+    {
+     "term": "νεών",
+     "type": "institution"
+    },
+    {
+     "term": "Χαιρέας",
+     "type": "name"
+    },
+    {
+     "term": "γυμνασίων",
+     "type": "institution"
+    },
+    {
+     "term": "θεοῦ πολιτευσαμένου",
+     "type": "formula"
+    },
+    {
+     "term": "Χαιρέας",
+     "type": "name"
+    },
+    {
+     "term": "πόλις",
+     "type": "institution"
+    },
+    {
+     "term": "μνηστεύεται τοὺς γάμους",
+     "type": "formula"
+    },
+    {
+     "term": "Ἑρμοκράτης",
+     "type": "name"
+    },
+    {
+     "term": "στρατηγός",
+     "type": "office"
+    },
+    {
+     "term": "Χαιρέαν",
+     "type": "name"
+    },
+    {
+     "term": "ἔκκλησις",
+     "type": "institution"
+    },
+    {
+     "term": "Ἑρμοκράτης",
+     "type": "name"
+    },
+    {
+     "term": "φιλόπατρις",
+     "type": "concept"
+    },
+    {
+     "term": "Υμέναιος",
+     "type": "formula"
+    },
+    {
+     "term": "Συρακουσίων",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόη",
+     "type": "name"
+    },
+    {
+     "term": "Χαιρέας",
+     "type": "name"
+    },
+    {
+     "term": "Θέτιδος γάμον",
+     "type": "name"
+    },
+    {
+     "term": "Πηλίῳ",
+     "type": "name"
+    },
+    {
+     "term": "βάσκανος δαίμων",
+     "type": "concept"
+    },
+    {
+     "term": "Ἔριν",
+     "type": "name"
+    },
+    {
+     "term": "μνηστῆρες",
+     "type": "concept"
+    },
+    {
+     "term": "φθόνος",
+     "type": "concept"
+    },
+    {
+     "term": "βουλευτήριον",
+     "type": "institution"
+    },
+    {
+     "term": "Ῥηγίνων",
+     "type": "name"
+    },
+    {
+     "term": "τυράννσυ",
+     "type": "office"
+    }
+   ],
+   "1": [
+    {
+     "term": "Νὺξ",
+     "type": "concept"
+    },
+    {
+     "term": "παρθένος",
+     "type": "concept"
+    },
+    {
+     "term": "σιωπή",
+     "type": "concept"
+    },
+    {
+     "term": "εὐφυὴς",
+     "type": "concept"
+    },
+    {
+     "term": "μεγαλόφρων",
+     "type": "concept"
+    },
+    {
+     "term": "φθίνοντος",
+     "type": "concept"
+    },
+    {
+     "term": "γάμου",
+     "type": "concept"
+    },
+    {
+     "term": "Καλλιρρόης",
+     "type": "name"
+    },
+    {
+     "term": "Ἑρμοκράτης",
+     "type": "name"
+    },
+    {
+     "term": "στρατηγός",
+     "type": "office"
+    },
+    {
+     "term": "νόμιμος ἐκκλησία",
+     "type": "institution"
+    },
+    {
+     "term": "δῆμος",
+     "type": "institution"
+    },
+    {
+     "term": "βουλή",
+     "type": "institution"
+    },
+    {
+     "term": "ἄρχοντες",
+     "type": "office"
+    },
+    {
+     "term": "Υμέναιος",
+     "type": "name"
+    },
+    {
+     "term": "Συρακουσίων",
+     "type": "name"
+    },
+    {
+     "term": "Ἑρως",
+     "type": "name"
+    },
+    {
+     "term": "δημαγωγός",
+     "type": "office"
+    },
+    {
+     "term": "φιλόπατρις",
+     "type": "concept"
+    },
+    {
+     "term": "Ακραγαντίνων",
+     "type": "name"
+    },
+    {
+     "term": "τύραννος",
+     "type": "office"
+    },
+    {
+     "term": "πανουργίᾳ",
+     "type": "concept"
+    },
+    {
+     "term": "Αρίστων",
+     "type": "name"
+    },
+    {
+     "term": "φιλοπάτωρ",
+     "type": "concept"
+    }
+   ],
+   "2": [
+    {
+     "term": "παρθένος",
+     "type": "concept"
+    },
+    {
+     "term": "εὐκταιοτάτη",
+     "type": "concept"
+    },
+    {
+     "term": "νυμφαγωγεῖ",
+     "type": "concept"
+    },
+    {
+     "term": "θεραπαινίδες",
+     "type": "office"
+    },
+    {
+     "term": "νυμφίον",
+     "type": "office"
+    },
+    {
+     "term": "ἡμέρα",
+     "type": "formula"
+    },
+    {
+     "term": "Ἀρτέμιδος",
+     "type": "name"
+    },
+    {
+     "term": "Θέτιδος γάμον",
+     "type": "name"
+    },
+    {
+     "term": "Πηλίῳ",
+     "type": "name"
+    },
+    {
+     "term": "Ἔριν",
+     "type": "name"
+    },
+    {
+     "term": "μνηστῆρες",
+     "type": "concept"
+    },
+    {
+     "term": "γάμου",
+     "type": "concept"
+    },
+    {
+     "term": "λύπην",
+     "type": "concept"
+    },
+    {
+     "term": "ὁμόνοιαν",
+     "type": "concept"
+    },
+    {
+     "term": "ὑβρίσθαι",
+     "type": "concept"
+    },
+    {
+     "term": "βουλευτήριον",
+     "type": "office"
+    },
+    {
+     "term": "φθόνος",
+     "type": "concept"
+    },
+    {
+     "term": "Ῥηγίνων",
+     "type": "name"
+    },
+    {
+     "term": "τυράννσυ",
+     "type": "office"
+    },
+    {
+     "term": "γυμνικοῖς ἀγῶσιν",
+     "type": "formula"
+    },
+    {
+     "term": "θύραις προσαγρυπνοῦντες",
+     "type": "formula"
+    },
+    {
+     "term": "τροφοῖς",
+     "type": "office"
+    },
+    {
+     "term": "ἀντεραστὰς",
+     "type": "concept"
+    },
+    {
+     "term": "βασιλέων ἀγωνισαμένων",
+     "type": "formula"
+    },
+    {
+     "term": "Ἀκραγαντίνων",
+     "type": "name"
+    },
+    {
+     "term": "τύραννος",
+     "type": "office"
+    },
+    {
+     "term": "Ἑρμοκράτης",
+     "type": "name"
+    },
+    {
+     "term": "λογισμῷ",
+     "type": "concept"
+    },
+    {
+     "term": "τυραννίδας",
+     "type": "office"
+    },
+    {
+     "term": "πανουργίᾳ",
+     "type": "concept"
+    },
+    {
+     "term": "Χαιρέας",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόη",
+     "type": "name"
+    },
+    {
+     "term": "γυμνασίοις",
+     "type": "office"
+    },
+    {
+     "term": "νεωτερικῶν ἁμαρτημάτων",
+     "type": "concept"
+    },
+    {
+     "term": "ἐρωτικὴν ζηλοτυπίαν",
+     "type": "concept"
+    },
+    {
+     "term": "Ἀρίστων",
+     "type": "name"
+    },
+    {
+     "term": "φιλοπάτωρ",
+     "type": "concept"
+    },
+    {
+     "term": "κώμου",
+     "type": "formula"
+    },
+    {
+     "term": "σημεῖα κώμου",
+     "type": "formula"
+    },
+    {
+     "term": "πολυπραγμοσύνης πάθει",
+     "type": "formula"
+    }
+   ],
+   "3": [
+    {
+     "term": "Ἑρμοκράτης",
+     "type": "name"
+    },
+    {
+     "term": "Αὐτοκράτωρ",
+     "type": "office"
+    },
+    {
+     "term": "Τύραννος",
+     "type": "office"
+    },
+    {
+     "term": "Στρατηγός",
+     "type": "office"
+    },
+    {
+     "term": "Αὐτοκρατορία",
+     "type": "institution"
+    },
+    {
+     "term": "Τυραννίς",
+     "type": "institution"
+    },
+    {
+     "term": "Παράσιτος",
+     "type": "office"
+    },
+    {
+     "term": "Στωμύλος",
+     "type": "office"
+    },
+    {
+     "term": "Υποκριτής",
+     "type": "office"
+    },
+    {
+     "term": "Δημιουργός",
+     "type": "office"
+    },
+    {
+     "term": "Παράσιτος στωμύλος",
+     "type": "formula"
+    },
+    {
+     "term": "Προσπίπτω φιλεῖν",
+     "type": "formula"
+    },
+    {
+     "term": "Μεγάλαις δωρεαῖς",
+     "type": "formula"
+    },
+    {
+     "term": "Απάγξεσθαι τῆς ἐπιθυμίας",
+     "type": "formula"
+    },
+    {
+     "term": "Γυνὴ εὐάλωτός ἐστιν",
+     "type": "formula"
+    },
+    {
+     "term": "Υἱὸς ἦν, ὦ Χαιρέα, σὸς ἡλικιώτης",
+     "type": "formula"
+    },
+    {
+     "term": "Κοινὸν ἀγαθὸν πάσης Σικελίας",
+     "type": "formula"
+    },
+    {
+     "term": "Δός μοι σχολάζοντα σεαυτὸν",
+     "type": "formula"
+    },
+    {
+     "term": "Μισοπόνηρός εἰμι",
+     "type": "formula"
+    },
+    {
+     "term": "Σοὶ μάλιστα εὔνους",
+     "type": "formula"
+    },
+    {
+     "term": "Αἰτῶ παρὰ σοῦ χάριν αὐτόπτης γενέσθαι",
+     "type": "formula"
+    },
+    {
+     "term": "Εὐλογώτερον ἐμαυτὸν ἀνέλω",
+     "type": "formula"
+    },
+    {
+     "term": "Προσποίησαι ὡς εἰς ἀγρὸν ἀπιέναι",
+     "type": "formula"
+    },
+    {
+     "term": "Βαθείας δὲ ἑσπέρας παραφύλαττε τὴν οἰκίαν",
+     "type": "formula"
+    },
+    {
+     "term": "Χαιρέας",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόη",
+     "type": "name"
+    },
+    {
+     "term": "Αὐτοκράτωρ Ἑρμοκράτης",
+     "type": "name"
+    },
+    {
+     "term": "Αὐτοκρατορία τῆς Σικελίας",
+     "type": "name"
+    },
+    {
+     "term": "Τύραννος Ἀκραγαντῖνος",
+     "type": "name"
+    }
+   ],
+   "4": [
+    {
+     "term": "θεραπαινίς",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόῃ",
+     "type": "name"
+    },
+    {
+     "term": "ὁ δ’ ὑφαίμοις τοῖς ὀφθαλμοῖς καὶ τραχεῖ τῷ φθέγματι",
+     "type": "formula"
+    },
+    {
+     "term": "στρατηγοῦ",
+     "type": "office"
+    },
+    {
+     "term": "Χαιρέας",
+     "type": "name"
+    },
+    {
+     "term": "Ἀκραγαντῖνος",
+     "type": "name"
+    },
+    {
+     "term": "δημιουργὸς τοῦ δράματος",
+     "type": "office"
+    },
+    {
+     "term": "Σικελίας",
+     "type": "name"
+    },
+    {
+     "term": "Φήμη",
+     "type": "name"
+    },
+    {
+     "term": "Πολύχαρμος",
+     "type": "name"
+    },
+    {
+     "term": "Ἑρμοκράτην",
+     "type": "name"
+    }
+   ],
+   "5": [
+    {
+     "term": "μεγάλα πράγματα",
+     "type": "concept"
+    },
+    {
+     "term": "πολυπραγμοσύνη",
+     "type": "concept"
+    },
+    {
+     "term": "Χαιρέας",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόη",
+     "type": "name"
+    },
+    {
+     "term": "Φήμη",
+     "type": "name"
+    },
+    {
+     "term": "Πολύχαρμος",
+     "type": "name"
+    },
+    {
+     "term": "Ἑρμοκράτης",
+     "type": "name"
+    }
+   ],
+   "6": [
+    {
+     "term": "Καλλιρρόη",
+     "type": "name"
+    },
+    {
+     "term": "Χαιρέας",
+     "type": "name"
+    },
+    {
+     "term": "Φήμη",
+     "type": "name"
+    },
+    {
+     "term": "Πολύχαρμος",
+     "type": "name"
+    },
+    {
+     "term": "Ἑρμοκράτης",
+     "type": "name"
+    },
+    {
+     "term": "Ἀρίστων",
+     "type": "name"
+    },
+    {
+     "term": "Συρακουσίων",
+     "type": "name"
+    },
+    {
+     "term": "Πάτροκλον",
+     "type": "name"
+    },
+    {
+     "term": "Ἀχιλλέως",
+     "type": "name"
+    },
+    {
+     "term": "δικαστήριον",
+     "type": "office"
+    },
+    {
+     "term": "ἀρχῶν",
+     "type": "office"
+    },
+    {
+     "term": "βουλή",
+     "type": "institution"
+    },
+    {
+     "term": "θρῆνος",
+     "type": "formula"
+    },
+    {
+     "term": "ἐπὶ τὴν κατασκοπὴν",
+     "type": "formula"
+    },
+    {
+     "term": "ἅβραν",
+     "type": "concept"
+    },
+    {
+     "term": "μοιχὸν",
+     "type": "concept"
+    },
+    {
+     "term": "λύπη",
+     "type": "concept"
+    },
+    {
+     "term": "ἀναπνοή",
+     "type": "concept"
+    },
+    {
+     "term": "ὀργῆς",
+     "type": "concept"
+    },
+    {
+     "term": "διαφθείρας",
+     "type": "concept"
+    },
+    {
+     "term": "λαθραίοις ἔργοις",
+     "type": "concept"
+    },
+    {
+     "term": "μηχανώμενος",
+     "type": "concept"
+    },
+    {
+     "term": "ἀποκτεῖναι",
+     "type": "concept"
+    },
+    {
+     "term": "ἐλεός",
+     "type": "concept"
+    },
+    {
+     "term": "φίλος ἐξαίρετος",
+     "type": "concept"
+    },
+    {
+     "term": "κατηγορία",
+     "type": "concept"
+    },
+    {
+     "term": "ἀπολογία",
+     "type": "concept"
+    },
+    {
+     "term": "ψῆφος",
+     "type": "concept"
+    },
+    {
+     "term": "καταδίκη",
+     "type": "concept"
+    },
+    {
+     "term": "διαβολή",
+     "type": "concept"
+    },
+    {
+     "term": "ζηλοτυπία",
+     "type": "concept"
+    },
+    {
+     "term": "ἀκούσιον",
+     "type": "concept"
+    },
+    {
+     "term": "κολάσεως",
+     "type": "concept"
+    },
+    {
+     "term": "ἀπόρρητον",
+     "type": "concept"
+    },
+    {
+     "term": "ἱεροσύλων",
+     "type": "concept"
+    },
+    {
+     "term": "πατροκτόνων",
+     "type": "concept"
+    },
+    {
+     "term": "φιλάνθρωπός",
+     "type": "concept"
+    },
+    {
+     "term": "δημίῳ",
+     "type": "concept"
+    },
+    {
+     "term": "ἀσεβὲς",
+     "type": "concept"
+    },
+    {
+     "term": "καταποντώσατε",
+     "type": "formula"
+    },
+    {
+     "term": "θάψητέ",
+     "type": "formula"
+    },
+    {
+     "term": "μιάνητε",
+     "type": "formula"
+    },
+    {
+     "term": "γῆν",
+     "type": "formula"
+    },
+    {
+     "term": "συγγενῶν",
+     "type": "formula"
+    },
+    {
+     "term": "δωρεαὶ",
+     "type": "formula"
+    },
+    {
+     "term": "φίλων",
+     "type": "formula"
+    },
+    {
+     "term": "πλοῦτος ἐνταφίων βασιλικός",
+     "type": "formula"
+    },
+    {
+     "term": "χρυσός",
+     "type": "formula"
+    },
+    {
+     "term": "ἄργυρος",
+     "type": "formula"
+    },
+    {
+     "term": "ἐσθήτων",
+     "type": "formula"
+    },
+    {
+     "term": "κάλλος",
+     "type": "formula"
+    },
+    {
+     "term": "κόσμος",
+     "type": "formula"
+    },
+    {
+     "term": "λαφύρων",
+     "type": "formula"
+    },
+    {
+     "term": "τάφος μεγαλοπρεπὴς",
+     "type": "formula"
+    }
+   ],
+   "7": [
+    {
+     "term": "δῆμος",
+     "type": "concept"
+    },
+    {
+     "term": "μνηστεία",
+     "type": "concept"
+    },
+    {
+     "term": "δικαστήριον",
+     "type": "institution"
+    },
+    {
+     "term": "ψῆφος",
+     "type": "concept"
+    },
+    {
+     "term": "ἀπολογία",
+     "type": "concept"
+    },
+    {
+     "term": "διαβολή",
+     "type": "concept"
+    },
+    {
+     "term": "ζηλοτυπία",
+     "type": "concept"
+    },
+    {
+     "term": "ἀκούσιον",
+     "type": "concept"
+    },
+    {
+     "term": "δημοσίᾳ",
+     "type": "formula"
+    },
+    {
+     "term": "καταλεύσατε",
+     "type": "formula"
+    },
+    {
+     "term": "ἀπεστεφάνωσα",
+     "type": "formula"
+    },
+    {
+     "term": "δῆμον",
+     "type": "concept"
+    },
+    {
+     "term": "Φιλάνθρωπός",
+     "type": "concept"
+    },
+    {
+     "term": "κολάσεως",
+     "type": "concept"
+    },
+    {
+     "term": "ἀπόρρητον",
+     "type": "concept"
+    },
+    {
+     "term": "ἱεροσύλων",
+     "type": "concept"
+    },
+    {
+     "term": "πατροκτόνων",
+     "type": "concept"
+    },
+    {
+     "term": "ἀσεβὲς",
+     "type": "concept"
+    },
+    {
+     "term": "θάψητέ",
+     "type": "formula"
+    },
+    {
+     "term": "μιάνητε",
+     "type": "formula"
+    },
+    {
+     "term": "καταποντώσατε",
+     "type": "formula"
+    },
+    {
+     "term": "θρῆνος",
+     "type": "concept"
+    },
+    {
+     "term": "νεκράν",
+     "type": "concept"
+    },
+    {
+     "term": "ζῶντα",
+     "type": "concept"
+    },
+    {
+     "term": "ἐπένθουν",
+     "type": "formula"
+    },
+    {
+     "term": "συνηγόρησε",
+     "type": "formula"
+    },
+    {
+     "term": "λυπήσω",
+     "type": "formula"
+    },
+    {
+     "term": "θέλει",
+     "type": "concept"
+    },
+    {
+     "term": "περισσὸν",
+     "type": "concept"
+    },
+    {
+     "term": "δικαστήριον",
+     "type": "institution"
+    },
+    {
+     "term": "ἀναγκαῖον",
+     "type": "concept"
+    },
+    {
+     "term": "ἀπίωμεν",
+     "type": "formula"
+    },
+    {
+     "term": "τάφον",
+     "type": "concept"
+    },
+    {
+     "term": "χρόνῳ",
+     "type": "concept"
+    },
+    {
+     "term": "ἄμορφον",
+     "type": "concept"
+    },
+    {
+     "term": "παρολκῇ",
+     "type": "concept"
+    },
+    {
+     "term": "θάψωμεν",
+     "type": "formula"
+    },
+    {
+     "term": "ἔτι",
+     "type": "concept"
+    },
+    {
+     "term": "καλήν",
+     "type": "concept"
+    },
+    {
+     "term": "σωτηρίαν",
+     "type": "concept"
+    },
+    {
+     "term": "προδότα",
+     "type": "concept"
+    },
+    {
+     "term": "ἀλλοτρίαις",
+     "type": "concept"
+    },
+    {
+     "term": "χερσὶ",
+     "type": "concept"
+    },
+    {
+     "term": "πιστεύεις",
+     "type": "formula"
+    },
+    {
+     "term": "καιρός",
+     "type": "concept"
+    },
+    {
+     "term": "ἐνταφίων",
+     "type": "concept"
+    },
+    {
+     "term": "ἐπιμελεῖσθαι",
+     "type": "formula"
+    },
+    {
+     "term": "πολυτελείας",
+     "type": "concept"
+    },
+    {
+     "term": "ἐκκομιδὴν",
+     "type": "concept"
+    },
+    {
+     "term": "κατασκευάσαι",
+     "type": "formula"
+    },
+    {
+     "term": "βασιλικήν",
+     "type": "concept"
+    },
+    {
+     "term": "λόγος",
+     "type": "concept"
+    },
+    {
+     "term": "φιλοτιμίαν",
+     "type": "concept"
+    },
+    {
+     "term": "φροντίδα",
+     "type": "concept"
+    },
+    {
+     "term": "ἀπαγγεῖλαι",
+     "type": "formula"
+    },
+    {
+     "term": "κατ’ ἀξίαν",
+     "type": "formula"
+    },
+    {
+     "term": "νυμφικὴν",
+     "type": "concept"
+    },
+    {
+     "term": "ἐσθῆτα",
+     "type": "concept"
+    },
+    {
+     "term": "περικειμένη",
+     "type": "concept"
+    },
+    {
+     "term": "χρυσηλάτου",
+     "type": "concept"
+    },
+    {
+     "term": "κλίνης",
+     "type": "concept"
+    },
+    {
+     "term": "Ἀριάδνῃ",
+     "type": "name"
+    },
+    {
+     "term": "Συρακουσίων",
+     "type": "name"
+    },
+    {
+     "term": "ἱππεῖς",
+     "type": "office"
+    },
+    {
+     "term": "ὁπλῖται",
+     "type": "office"
+    },
+    {
+     "term": "σημεῖα",
+     "type": "concept"
+    },
+    {
+     "term": "τροπαίων",
+     "type": "concept"
+    },
+    {
+     "term": "βουλή",
+     "type": "institution"
+    },
+    {
+     "term": "δήμος",
+     "type": "institution"
+    },
+    {
+     "term": "Δορυφοροῦντες",
+     "type": "office"
+    },
+    {
+     "term": "Ἀρίστων",
+     "type": "name"
+    },
+    {
+     "term": "θυγατέρα",
+     "type": "concept"
+    },
+    {
+     "term": "κυρίαν",
+     "type": "concept"
+    },
+    {
+     "term": "γυναῖκες",
+     "type": "concept"
+    },
+    {
+     "term": "πολιτῶν",
+     "type": "concept"
+    },
+    {
+     "term": "μελανείμονες",
+     "type": "concept"
+    },
+    {
+     "term": "πλοῦτος",
+     "type": "concept"
+    },
+    {
+     "term": "βασιλικός",
+     "type": "concept"
+    },
+    {
+     "term": "φέρνῆς",
+     "type": "concept"
+    },
+    {
+     "term": "χρυσός",
+     "type": "concept"
+    },
+    {
+     "term": "ἄργυρος",
+     "type": "concept"
+    },
+    {
+     "term": "ἐσθήτων",
+     "type": "concept"
+    },
+    {
+     "term": "κάλλος",
+     "type": "concept"
+    },
+    {
+     "term": "κόσμος",
+     "type": "concept"
+    },
+    {
+     "term": "λαφύρων",
+     "type": "concept"
+    },
+    {
+     "term": "συγγενῶν",
+     "type": "concept"
+    },
+    {
+     "term": "δωρεαὶ",
+     "type": "concept"
+    },
+    {
+     "term": "φίλων",
+     "type": "concept"
+    },
+    {
+     "term": "Χαιρέου",
+     "type": "name"
+    },
+    {
+     "term": "πλοῦτος",
+     "type": "concept"
+    },
+    {
+     "term": "συγκαταφλέξαι",
+     "type": "formula"
+    },
+    {
+     "term": "γυναικί",
+     "type": "concept"
+    },
+    {
+     "term": "ἔφηβοι",
+     "type": "office"
+    },
+    {
+     "term": "θρηνούντων",
+     "type": "formula"
+    },
+    {
+     "term": "μάλιστα",
+     "type": "concept"
+    },
+    {
+     "term": "μεγαλοπρεπὴς",
+     "type": "concept"
+    },
+    {
+     "term": "θήρων",
+     "type": "name"
+    },
+    {
+     "term": "πανοῦργος",
+     "type": "concept"
+    },
+    {
+     "term": "λῃστὰς",
+     "type": "concept"
+    },
+    {
+     "term": "πειρατήριον",
+     "type": "institution"
+    },
+    {
+     "term": "Ὀνόματι",
+     "type": "name"
+    },
+    {
+     "term": "πορθμείου",
+     "type": "name"
+    },
+    {
+     "term": "ἐπωφθαλμίασε",
+     "type": "formula"
+    },
+    {
+     "term": "κύβος",
+     "type": "concept"
+    },
+    {
+     "term": "κέρδος",
+     "type": "concept"
+    },
+    {
+     "term": "στρατολογήσω",
+     "type": "formula"
+    },
+    {
+     "term": "Ζηνοφάνης",
+     "type": "name"
+    },
+    {
+     "term": "Θούριος",
+     "type": "name"
+    },
+    {
+     "term": "συνετὸς",
+     "type": "concept"
+    },
+    {
+     "term": "δειλός",
+     "type": "concept"
+    },
+    {
+     "term": "Μένων",
+     "type": "name"
+    },
+    {
+     "term": "Μεσσήνιος",
+     "type": "name"
+    },
+    {
+     "term": "τολμηρὸς",
+     "type": "concept"
+    },
+    {
+     "term": "προδότης",
+     "type": "concept"
+    },
+    {
+     "term": "λογισμῷ",
+     "type": "concept"
+    },
+    {
+     "term": "καθέκαστον",
+     "type": "formula"
+    },
+    {
+     "term": "ἀργυρογνώμων",
+     "type": "name"
+    },
+    {
+     "term": "πολλοὺς",
+     "type": "concept"
+    },
+    {
+     "term": "ἀποδοκιμάσας",
+     "type": "formula"
+    },
+    {
+     "term": "ὅμως",
+     "type": "concept"
+    },
+    {
+     "term": "ἔδοξε",
+     "type": "formula"
+    },
+    {
+     "term": "τινὰς",
+     "type": "concept"
+    },
+    {
+     "term": "ἐπιτηδείους",
+     "type": "concept"
+    },
+    {
+     "term": "εὗρε",
+     "type": "formula"
+    },
+    {
+     "term": "ἐνίους",
+     "type": "concept"
+    },
+    {
+     "term": "πορνείοις",
+     "type": "concept"
+    },
+    {
+     "term": "καπηλείοις",
+     "type": "concept"
+    },
+    {
+     "term": "οἰκεῖον",
+     "type": "concept"
+    },
+    {
+     "term": "στρατὸν",
+     "type": "concept"
+    },
+    {
+     "term": "στρατηγῷ",
+     "type": "office"
+    },
+    {
+     "term": "φήσας",
+     "type": "formula"
+    },
+    {
+     "term": "διαλεχθῆναι",
+     "type": "formula"
+    },
+    {
+     "term": "πρὸς",
+     "type": "concept"
+    },
+    {
+     "term": "ἀναγκαῖον",
+     "type": "concept"
+    },
+    {
+     "term": "κατόπιν",
+     "type": "concept"
+    },
+    {
+     "term": "λιμένος",
+     "type": "institution"
+    },
+    {
+     "term": "ἀπήγαγε",
+     "type": "formula"
+    },
+    {
+     "term": "ἤρξατο",
+     "type": "formula"
+    },
+    {
+     "term": "λόγων",
+     "type": "concept"
+    },
+    {
+     "term": "θησαυρὸν",
+     "type": "concept"
+    },
+    {
+     "term": "κοινωνοὺς",
+     "type": "concept"
+    },
+    {
+     "term": "ἑξ",
+     "type": "concept"
+    },
+    {
+     "term": "ἁπάντων",
+     "type": "concept"
+    },
+    {
+     "term": "γάρ",
+     "type": "formula"
+    },
+    {
+     "term": "ἑνὸς",
+     "type": "concept"
+    },
+    {
+     "term": "πόνου",
+     "type": "concept"
+    },
+    {
+     "term": "πολλοῦ",
+     "type": "concept"
+    },
+    {
+     "term": "δεόμενον",
+     "type": "formula"
+    },
+    {
+     "term": "μία",
+     "type": "concept"
+    },
+    {
+     "term": "νὺξ",
+     "type": "concept"
+    },
+    {
+     "term": "ποιῆσαι",
+     "type": "formula"
+    },
+    {
+     "term": "πάντας",
+     "type": "concept"
+    },
+    {
+     "term": "ἡμᾶς",
+     "type": "pronoun"
+    },
+    {
+     "term": "πλουσίους",
+     "type": "concept"
+    },
+    {
+     "term": "οὐκ",
+     "type": "formula"
+    },
+    {
+     "term": "ἄπειροι",
+     "type": "concept"
+    },
+    {
+     "term": "τοιούτων",
+     "type": "concept"
+    },
+    {
+     "term": "ἐπιτηδευμάτων",
+     "type": "concept"
+    },
+    {
+     "term": "παρὰ",
+     "type": "concept"
+    },
+    {
+     "term": "τοῖς",
+     "type": "pronoun"
+    },
+    {
+     "term": "ἀνοήτοις",
+     "type": "concept"
+    },
+    {
+     "term": "ἀνθρώποις",
+     "type": "concept"
+    },
+    {
+     "term": "ἔχει",
+     "type": "formula"
+    },
+    {
+     "term": "διαβολήν",
+     "type": "concept"
+    },
+    {
+     "term": "ὠφέλειαν",
+     "type": "concept"
+    },
+    {
+     "term": "τοῖς",
+     "type": "pronoun"
+    },
+    {
+     "term": "φρονίμοις",
+     "type": "concept"
+    },
+    {
+     "term": "δίδωσι",
+     "type": "formula"
+    },
+    {
+     "term": "συνῆκαν",
+     "type": "formula"
+    },
+    {
+     "term": "εὐθὺς",
+     "type": "concept"
+    },
+    {
+     "term": "ὅτι",
+     "type": "pronoun"
+    },
+    {
+     "term": "λῃστείαν",
+     "type": "concept"
+    },
+    {
+     "term": "τυμβωρυχίαν",
+     "type": "concept"
+    },
+    {
+     "term": "ἱεροσυλίαν",
+     "type": "concept"
+    },
+    {
+     "term": "καταγγέλλει",
+     "type": "formula"
+    },
+    {
+     "term": "παῦσαι",
+     "type": "formula"
+    },
+    {
+     "term": "τοὺς",
+     "type": "pronoun"
+    },
+    {
+     "term": "πεπεισμένους",
+     "type": "concept"
+    },
+    {
+     "term": "ἤδη",
+     "type": "concept"
+    },
+    {
+     "term": "μόνον",
+     "type": "concept"
+    },
+    {
+     "term": "μήνυε",
+     "type": "formula"
+    },
+    {
+     "term": "πρᾶξιν",
+     "type": "concept"
+    },
+    {
+     "term": "καὶ",
+     "type": "conjunction"
+    },
+    {
+     "term": "τὸν",
+     "type": "pronoun"
+    },
+    {
+     "term": "καιρὸν",
+     "type": "concept"
+    },
+    {
+     "term": "μὴ",
+     "type": "conjunction"
+    },
+    {
+     "term": "παραπολλύωμεν",
+     "type": "formula"
+    },
+    {
+     "term": "ἑλὼν",
+     "type": "formula"
+    },
+    {
+     "term": "ἑωράκατε",
+     "type": "formula"
+    },
+    {
+     "term": "χρυσὸν",
+     "type": "concept"
+    },
+    {
+     "term": "δικαιότερον",
+     "type": "concept"
+    },
+    {
+     "term": "γένοιτ’",
+     "type": "formula"
+    },
+    {
+     "term": "ἄν",
+     "type": "particle"
+    },
+    {
+     "term": "δοκεῖ",
+     "type": "formula"
+    },
+    {
+     "term": "δή",
+     "type": "particle"
+    },
+    {
+     "term": "μοι",
+     "type": "pronoun"
+    },
+    {
+     "term": "νυκτὸς",
+     "type": "concept"
+    },
+    {
+     "term": "ἀνοῖξαι",
+     "type": "formula"
+    },
+    {
+     "term": "τὸν",
+     "type": "pronoun"
+    },
+    {
+     "term": "τάφον",
+     "type": "concept"
+    },
+    {
+     "term": "εἶτα",
+     "type": "particle"
+    },
+    {
+     "term": "ἐνθεμένους",
+     "type": "formula"
+    },
+    {
+     "term": "τῷ",
+     "type": "pronoun"
+    },
+    {
+     "term": "κέλητι",
+     "type": "office"
+    },
+    {
+     "term": "πλεύσαντας",
+     "type": "formula"
+    },
+    {
+     "term": "ὅποι",
+     "type": "pronoun"
+    },
+    {
+     "term": "ποτ’",
+     "type": "particle"
+    },
+    {
+     "term": "ἂν",
+     "type": "particle"
+    },
+    {
+     "term": "φέρῃ",
+     "type": "formula"
+    },
+    {
+     "term": "τὸ",
+     "type": "pronoun"
+    },
+    {
+     "term": "πνεῦμα",
+     "type": "concept"
+    },
+    {
+     "term": "διαπωλῆσαι",
+     "type": "formula"
+    },
+    {
+     "term": "τὸν",
+     "type": "pronoun"
+    },
+    {
+     "term": "φόρτον",
+     "type": "concept"
+    },
+    {
+     "term": "ἐπὶ",
+     "type": "preposition"
+    },
+    {
+     "term": "ξένης",
+     "type": "concept"
+    },
+    {
+     "term": "ἤρεσε",
+     "type": "formula"
+    },
+    {
+     "term": "τρέπεσθε",
+     "type": "formula"
+    },
+    {
+     "term": "ἐπὶ",
+     "type": "preposition"
+    },
+    {
+     "term": "τὰς",
+     "type": "pronoun"
+    },
+    {
+     "term": "συνήθεις",
+     "type": "concept"
+    },
+    {
+     "term": "διατριβάς",
+     "type": "concept"
+    },
+    {
+     "term": "βαθείας",
+     "type": "concept"
+    },
+    {
+     "term": "ἑσπέρας",
+     "type": "concept"
+    },
+    {
+     "term": "ἕκαστος",
+     "type": "pronoun"
+    },
+    {
+     "term": "ἐπὶ",
+     "type": "preposition"
+    },
+    {
+     "term": "τὸν",
+     "type": "pronoun"
+    },
+    {
+     "term": "κέλητα",
+     "type": "office"
+    },
+    {
+     "term": "κατίτω",
+     "type": "formula"
+    },
+    {
+     "term": "κομίζων",
+     "type": "formula"
+    },
+    {
+     "term": "οἰκοδομικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "ὄργανον",
+     "type": "concept"
+    }
+   ],
+   "8": [
+    {
+     "term": "Συρακουσίων",
+     "type": "name"
+    },
+    {
+     "term": "ἱππεῖς",
+     "type": "office"
+    },
+    {
+     "term": "βουλή",
+     "type": "office"
+    },
+    {
+     "term": "Ἑρμοκράτ",
+     "type": "name"
+    },
+    {
+     "term": "Αὐρίστων",
+     "type": "name"
+    },
+    {
+     "term": "Καλλιρρόην",
+     "type": "name"
+    },
+    {
+     "term": "φερνῆς",
+     "type": "concept"
+    },
+    {
+     "term": "λαφύρων",
+     "type": "concept"
+    },
+    {
+     "term": "Χαιρέου",
+     "type": "name"
+    },
+    {
+     "term": "τάφος",
+     "type": "concept"
+    },
+    {
+     "term": "θησαυρὸν",
+     "type": "concept"
+    },
+    {
+     "term": "πολυτέλεια",
+     "type": "concept"
+    },
+    {
+     "term": "Θήρων",
+     "type": "name"
+    },
+    {
+     "term": "Ζηνοφάνης",
+     "type": "name"
+    },
+    {
+     "term": "Μένων",
+     "type": "name"
+    }
+   ],
+   "9": [
+    {
+     "term": "Θήρων",
+     "type": "name"
+    },
+    {
+     "term": "πανοῦργος",
+     "type": "concept"
+    },
+    {
+     "term": "πειρατήριον",
+     "type": "concept"
+    },
+    {
+     "term": "λιμέσιν",
+     "type": "concept"
+    },
+    {
+     "term": "Ζηνοφάνης",
+     "type": "name"
+    },
+    {
+     "term": "Θούριος",
+     "type": "name"
+    },
+    {
+     "term": "Μένων",
+     "type": "name"
+    },
+    {
+     "term": "Μεσσήνιος",
+     "type": "name"
+    },
+    {
+     "term": "ἀργυρογνώμων",
+     "type": "concept"
+    },
+    {
+     "term": "λῃστείαν",
+     "type": "concept"
+    },
+    {
+     "term": "τυμβωρυχίαν",
+     "type": "concept"
+    },
+    {
+     "term": "ἱεροσυλίαν",
+     "type": "concept"
+    }
+   ]
+  }
+ },
+ "selected": [
+  {
+   "key": [
+    "στρατηγ"
+   ],
+   "term": "στρατηγός",
+   "type": "office",
+   "models": 3,
+   "freq": 5,
+   "df": 5,
+   "score": 32.236067977499786
+  },
+  {
+   "key": [
+    "δημ"
+   ],
+   "term": "δῆμος",
+   "type": "concept",
+   "models": 3,
+   "freq": 4,
+   "df": 2,
+   "score": 32.0
+  },
+  {
+   "key": [
+    "διαβολ"
+   ],
+   "term": "διαβολήν",
+   "type": "concept",
+   "models": 3,
+   "freq": 4,
+   "df": 4,
+   "score": 32.0
+  },
+  {
+   "key": [
+    "γυμνασι"
+   ],
+   "term": "γυμνάσιον",
+   "type": "concept",
+   "models": 3,
+   "freq": 3,
+   "df": 3,
+   "score": 31.73205080756888
+  },
+  {
+   "key": [
+    "αρχ"
+   ],
+   "term": "ἄρχοντες",
+   "type": "office",
+   "models": 3,
+   "freq": 3,
+   "df": 3,
+   "score": 31.73205080756888
+  },
+  {
+   "key": [
+    "μοιχ"
+   ],
+   "term": "μοιχόν",
+   "type": "concept",
+   "models": 3,
+   "freq": 3,
+   "df": 2,
+   "score": 31.73205080756888
+  },
+  {
+   "key": [
+    "δικαστηρι"
+   ],
+   "term": "δικαστήριον",
+   "type": "concept",
+   "models": 3,
+   "freq": 3,
+   "df": 2,
+   "score": 31.73205080756888
+  },
+  {
+   "key": [
+    "ζηλοτυπι"
+   ],
+   "term": "ζηλοτυπίαν",
+   "type": "concept",
+   "models": 3,
+   "freq": 3,
+   "df": 2,
+   "score": 31.73205080756888
+  },
+  {
+   "key": [
+    "εκκομιδ"
+   ],
+   "term": "ἐκκομιδὴν",
+   "type": "concept",
+   "models": 3,
+   "freq": 3,
+   "df": 2,
+   "score": 31.73205080756888
+  },
+  {
+   "key": [
+    "πολ"
+   ],
+   "term": "πόλις",
+   "type": "office",
+   "models": 2,
+   "freq": 6,
+   "df": 3,
+   "score": 22.44948974278318
+  },
+  {
+   "key": [
+    "απολογι"
+   ],
+   "term": "ἀπολογία",
+   "type": "concept",
+   "models": 2,
+   "freq": 3,
+   "df": 2,
+   "score": 21.73205080756888
+  },
+  {
+   "key": [
+    "κωμ"
+   ],
+   "term": "κώμου",
+   "type": "concept",
+   "models": 2,
+   "freq": 3,
+   "df": 2,
+   "score": 21.73205080756888
+  },
+  {
+   "key": [
+    "αβρ"
+   ],
+   "term": "ἅβραν",
+   "type": "concept",
+   "models": 2,
+   "freq": 3,
+   "df": 2,
+   "score": 21.73205080756888
+  },
+  {
+   "key": [
+    "ενταφι"
+   ],
+   "term": "ἐνταφίων",
+   "type": "concept",
+   "models": 2,
+   "freq": 3,
+   "df": 2,
+   "score": 21.73205080756888
+  },
+  {
+   "key": [
+    "ταφ"
+   ],
+   "term": "τάφος",
+   "type": "concept",
+   "models": 2,
+   "freq": 3,
+   "df": 3,
+   "score": 21.73205080756888
+  },
+  {
+   "key": [
+    "συρακουσι"
+   ],
+   "term": "Συρακουσίων",
+   "type": "name",
+   "models": 3,
+   "freq": 5,
+   "df": 3,
+   "score": 32.236067977499786
+  },
+  {
+   "key": [
+    "ερωσ"
+   ],
+   "term": "Ἔρως",
+   "type": "name",
+   "models": 3,
+   "freq": 4,
+   "df": 3,
+   "score": 32.0
+  },
+  {
+   "key": [
+    "σικελι"
+   ],
+   "term": "Σικελίας",
+   "type": "name",
+   "models": 3,
+   "freq": 3,
+   "df": 2,
+   "score": 31.73205080756888
+  },
+  {
+   "key": [
+    "ακραγαντιν"
+   ],
+   "term": "Ἀκραγαντῖνος",
+   "type": "name",
+   "models": 3,
+   "freq": 3,
+   "df": 3,
+   "score": 31.73205080756888
+  },
+  {
+   "key": [
+    "θηρ"
+   ],
+   "term": "Θήρων",
+   "type": "name",
+   "models": 3,
+   "freq": 3,
+   "df": 1,
+   "score": 31.73205080756888
+  },
+  {
+   "key": [
+    "αφροδιτ"
+   ],
+   "term": "Ἀφροδίτης",
+   "type": "name",
+   "models": 2,
+   "freq": 3,
+   "df": 1,
+   "score": 21.73205080756888
+  },
+  {
+   "key": [
+    "αριστων"
+   ],
+   "term": "Ἀρίστωνος",
+   "type": "name",
+   "models": 2,
+   "freq": 3,
+   "df": 3,
+   "score": 21.73205080756888
+  }
+ ],
+ "votes": {
+  "a": {
+   "0": {
+    "rendering": "general (strategos)",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "1": {
+    "rendering": "the people",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "2": {
+    "rendering": "slander",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "3": {
+    "rendering": "gymnasium",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "4": {
+    "rendering": "magistrates",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "5": {
+    "rendering": "adulterer",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "6": {
+    "rendering": "court",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "7": {
+    "rendering": "jealousy",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "8": {
+    "rendering": "funeral procession",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "9": {
+    "rendering": "city",
+    "ambiguous": false,
+    "is_term": false
+   },
+   "10": {
+    "rendering": "apology",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "11": {
+    "rendering": "komos (ritual revelry)",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "12": {
+    "rendering": "favorite",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "13": {
+    "rendering": "funeral rites",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "14": {
+    "rendering": "tomb",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "15": {
+    "rendering": "Syracusans",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "16": {
+    "rendering": "Eros",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "17": {
+    "rendering": "Sicily",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "18": {
+    "rendering": "Akragantinos",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "19": {
+    "rendering": "Theron",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "20": {
+    "rendering": "Aphrodite",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "21": {
+    "rendering": "Ariston",
+    "ambiguous": false,
+    "is_term": true
+   }
+  },
+  "b": {
+   "0": {
+    "rendering": "general",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "1": {
+    "rendering": "the people",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "2": {
+    "rendering": "slander",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "3": {
+    "rendering": "gymnasium",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "4": {
+    "rendering": "archons",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "5": {
+    "rendering": "adulterer",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "6": {
+    "rendering": "court",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "7": {
+    "rendering": "jealousy",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "8": {
+    "rendering": "funeral procession",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "9": {
+    "rendering": "city",
+    "ambiguous": false,
+    "is_term": false
+   },
+   "10": {
+    "rendering": "apology",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "11": {
+    "rendering": "komos",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "12": {
+    "rendering": "delicate",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "13": {
+    "rendering": "funeral rites",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "14": {
+    "rendering": "tomb",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "15": {
+    "rendering": "Syracusans",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "16": {
+    "rendering": "Eros",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "17": {
+    "rendering": "Sicily",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "18": {
+    "rendering": "Akragantine",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "19": {
+    "rendering": "Theron",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "20": {
+    "rendering": "Aphrodite",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "21": {
+    "rendering": "Ariston",
+    "ambiguous": false,
+    "is_term": true
+   }
+  },
+  "c": {
+   "0": {
+    "rendering": "strategos",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "1": {
+    "rendering": "demos",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "2": {
+    "rendering": "false accusation (διαβολή)",
+    "ambiguous": true,
+    "is_term": true
+   },
+   "3": {
+    "rendering": "gymnasium",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "4": {
+    "rendering": "archon",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "5": {
+    "rendering": "adulterer (μοιχός)",
+    "ambiguous": true,
+    "is_term": true
+   },
+   "6": {
+    "rendering": "court (dikastērion)",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "7": {
+    "rendering": "jealousy (zēlotypía)",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "8": {
+    "rendering": "funeral procession",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "9": {
+    "rendering": "city",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "10": {
+    "rendering": "excuse (apology)",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "11": {
+    "rendering": "signs of a komos",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "12": {
+    "rendering": "delicacy (refined dish)",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "13": {
+    "rendering": "funeral arrangements",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "14": {
+    "rendering": "tomb",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "15": {
+    "rendering": "Syracusan (people of Syracuse)",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "16": {
+    "rendering": "Eros",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "17": {
+    "rendering": "Sicilia",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "18": {
+    "rendering": "Akragantinos",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "19": {
+    "rendering": "Theron",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "20": {
+    "rendering": "Aphrodites",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "21": {
+    "rendering": "Ariston",
+    "ambiguous": false,
+    "is_term": true
+   }
+  }
+ },
+ "decisions": {
+  "0": {
+   "rendering": "general (strategos)",
+   "how": "vote 2/3",
+   "ambiguous": false
+  },
+  "1": {
+   "rendering": "the people",
+   "how": "vote 2/3",
+   "ambiguous": false
+  },
+  "2": {
+   "rendering": "slander",
+   "how": "vote 2/2",
+   "ambiguous": false
+  },
+  "3": {
+   "rendering": "gymnasium",
+   "how": "vote 3/3",
+   "ambiguous": false
+  },
+  "5": {
+   "rendering": "adulterer",
+   "how": "vote 2/2",
+   "ambiguous": false
+  },
+  "6": {
+   "rendering": "court",
+   "how": "vote 3/3",
+   "ambiguous": false
+  },
+  "7": {
+   "rendering": "jealousy",
+   "how": "vote 3/3",
+   "ambiguous": false
+  },
+  "8": {
+   "rendering": "funeral procession",
+   "how": "vote 3/3",
+   "ambiguous": false
+  },
+  "9": {
+   "rendering": "",
+   "how": "dropped: majority judged it an ordinary word"
+  },
+  "10": {
+   "rendering": "defense",
+   "how": "vote 2/3; critic 2/3 -> re-adjudicated",
+   "ambiguous": false,
+   "criticized": true
+  },
+  "11": {
+   "rendering": "komos (ritual revelry)",
+   "how": "vote 2/3",
+   "ambiguous": false
+  },
+  "12": {
+   "rendering": "favorite",
+   "how": "vote 2/3; review feedback -> favorite (advisory)",
+   "ambiguous": true
+  },
+  "13": {
+   "rendering": "funeral rites",
+   "how": "vote 2/3",
+   "ambiguous": false
+  },
+  "14": {
+   "rendering": "tomb",
+   "how": "vote 3/3",
+   "ambiguous": false
+  },
+  "15": {
+   "rendering": "Syracusans",
+   "how": "vote 2/3",
+   "ambiguous": false,
+   "dual_use": false
+  },
+  "16": {
+   "rendering": "Eros",
+   "how": "vote 3/3",
+   "ambiguous": false,
+   "dual_use": false
+  },
+  "17": {
+   "rendering": "Sicily",
+   "how": "vote 2/3; review feedback -> advisory",
+   "ambiguous": true,
+   "dual_use": false
+  },
+  "18": {
+   "rendering": "Akragantinos",
+   "how": "vote 2/3",
+   "ambiguous": false,
+   "dual_use": false
+  },
+  "19": {
+   "rendering": "Theron",
+   "how": "vote 3/3",
+   "ambiguous": false,
+   "dual_use": false
+  },
+  "20": {
+   "rendering": "Aphrodite",
+   "how": "vote 2/3",
+   "ambiguous": false,
+   "dual_use": false
+  },
+  "21": {
+   "rendering": "Ariston",
+   "how": "vote 3/3; critic 2/3 -> re-adjudicated",
+   "ambiguous": false,
+   "criticized": true,
+   "dual_use": false
+  },
+  "4": {
+   "rendering": "magistrates",
+   "how": "adjudicated",
+   "ambiguous": false
+  }
+ },
+ "critic": {
+  "a": {
+   "0": {
+    "ok": false,
+    "better": "general",
+    "why": "The rendering includes the Greek term in parentheses; however, the prompt asks for the English translation. If 'strategos' is intended as a gloss, it is acceptable, but as a primary rendering, only 'general' should be used."
+   },
+   "1": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "2": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "3": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "4": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "5": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "6": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "7": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "8": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "10": {
+    "ok": false,
+    "better": "defense",
+    "why": "In the second passage (legal context), 'ἀπολογία' refers to a legal defense in court, not an apology in the modern sense of expressing regret."
+   },
+   "11": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "12": {
+    "ok": false,
+    "better": "favorite",
+    "why": "In this context, 'habra' refers to the 'favorite' or 'darling' slave/handmaiden, not a quality of being delicate."
+   },
+   "13": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "14": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "15": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "16": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "17": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "18": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "19": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "20": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "21": {
+    "ok": false,
+    "better": "Aristonos",
+    "why": "The Greek term is in the genitive case (Ἀρίστωνος), and according to the provided convention, endings -os/-on/-e should be kept."
+   }
+  },
+  "b": {
+   "0": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "1": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "2": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "3": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "4": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "5": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "6": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "7": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "8": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "10": {
+    "ok": false,
+    "better": "defense",
+    "why": "Greek ἀπολογία in these legal/forensic contexts means a formal defence speech, not the modern English ‘apology’ = expression of regret. Rendering as apology is a false friend / narrower-modern meaning."
+   },
+   "11": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "12": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "13": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "14": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "15": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "16": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "17": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "18": {
+    "ok": false,
+    "better": "the Akragantine / the man from Akragas",
+    "why": "Ἀκραγαντῖνος is an ethnic adjective used as a by-name for the tyrant of Akragas, not a personal proper name; rendering it as the proper name Akragantinos treats an ordinary descriptive epithet as a name and obscures the referent, who is Theron."
+   },
+   "19": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "20": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "21": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   }
+  },
+  "c": {
+   "0": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "1": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "2": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "3": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "4": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "5": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "6": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "7": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "8": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "10": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "11": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "12": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "13": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "14": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "15": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "16": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "17": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "18": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "19": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "20": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "21": {
+    "ok": false,
+    "better": "Aristonos",
+    "why": "The term Ἀρίστωνος is a genitive form of the proper name Ariston (genitive Ἀρίστωνος). The rendering should preserve the grammatical case and follow the transliteration convention: 'Ariston' is the nominative, while the genitive requires 'Aristonos'."
+   }
+  }
+ },
+ "collisions_done": [],
+ "dual_use": {
+  "a": {
+   "15": [
+    false,
+    true,
+    true
+   ],
+   "16": [
+    true,
+    true,
+    true
+   ],
+   "17": [
+    true,
+    true
+   ],
+   "18": [
+    true,
+    true,
+    true
+   ],
+   "19": [
+    true
+   ],
+   "20": [
+    true
+   ],
+   "21": [
+    true,
+    true,
+    true
+   ]
+  },
+  "b": {
+   "15": [
+    true,
+    true,
+    true
+   ],
+   "16": [
+    true,
+    true,
+    true
+   ],
+   "17": [
+    true,
+    true
+   ],
+   "18": [
+    true,
+    true,
+    true
+   ],
+   "19": [
+    true
+   ],
+   "20": [
+    true
+   ],
+   "21": [
+    true,
+    true,
+    true
+   ]
+  },
+  "c": {
+   "15": [
+    true,
+    true,
+    true
+   ],
+   "16": [
+    true,
+    true,
+    false
+   ],
+   "17": [
+    true,
+    true
+   ],
+   "18": [
+    true,
+    true,
+    false
+   ],
+   "19": [
+    true
+   ],
+   "20": [
+    true
+   ],
+   "21": [
+    true,
+    true,
+    true
+   ]
+  }
+ },
+ "conventions": {
+  "15": {
+   "old": "Syracusans",
+   "proposed": "Syracusions",
+   "accepted": false
+  },
+  "16": {
+   "old": "Eros",
+   "proposed": "Eros",
+   "accepted": false
+  },
+  "17": {
+   "old": "Sicily",
+   "proposed": "Sikelias",
+   "accepted": false
+  },
+  "18": {
+   "old": "Akragantinos",
+   "proposed": "Akragantinos",
+   "accepted": false
+  },
+  "19": {
+   "old": "Theron",
+   "proposed": "Theron",
+   "accepted": false
+  },
+  "20": {
+   "old": "Aphrodite",
+   "proposed": "Aphrodite",
+   "accepted": false
+  },
+  "21": {
+   "old": "Ariston",
+   "proposed": "Aristonos",
+   "accepted": false
+  }
+ },
+ "feedback": {
+  "17": {
+   "objections": 2,
+   "old": "Sicily",
+   "new": "Sicily",
+   "mode": "soft"
+  },
+  "12": {
+   "objections": 4,
+   "old": "delicate",
+   "new": "favorite",
+   "mode": "soft"
+  }
+ }
+}

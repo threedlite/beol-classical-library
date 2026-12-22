@@ -1,0 +1,2 @@
+# Python >= 3.9. The engine (kit.py, glossary.py, langs.py) uses only the standard library.
+beautifulsoup4>=4.9   # sources.py wikisource adapter only

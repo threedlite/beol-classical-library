@@ -1,0 +1,27 @@
+{
+ "chunks": 8,
+ "pairwise": {
+  "vs works/_greek/trials/1_baseline": {
+   "tie": 10,
+   "win": 8,
+   "loss": 6
+  }
+ },
+ "review": {
+  "passed": 4,
+  "first_review_pass": 1,
+  "mech_hard": 0,
+  "dismissed_issues": 17,
+  "flagged": 4,
+  "open_issues_by_agreement": {
+   "2": 4
+  }
+ },
+ "consensus": {
+  "vs works/_greek/trials/1_baseline": {
+   "loss": 2,
+   "win": 2,
+   "tie": 4
+  }
+ }
+}

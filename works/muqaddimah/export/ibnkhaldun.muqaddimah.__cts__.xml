@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ti:work xmlns:ti="http://chs.harvard.edu/xmlns/cts" groupUrn="urn:cts:arabicLit:ibnkhaldun" urn="urn:cts:arabicLit:ibnkhaldun.muqaddimah" xml:lang="ara">
+  <ti:title xml:lang="eng">The Muqaddimah</ti:title>
+  <ti:edition urn="urn:cts:arabicLit:ibnkhaldun.muqaddimah.kit-ara1" workUrn="urn:cts:arabicLit:ibnkhaldun.muqaddimah" xml:lang="ara">
+    <ti:label xml:lang="eng">The Muqaddimah (Arabic text)</ti:label>
+    <ti:description xml:lang="eng">Ibn Khaldūn. The Muqaddimah. Arabic text read by the translate_kit wikisource adapter from wikisource site ar, 6 source page(s), fetched 2026-10-29. Arabic Wikisource; the 14th-century text is public domain; all editorial footnotes stripped. Cited by chapter (adapter unit) and section (translation chunk).</ti:description>
+  </ti:edition>
+  <ti:translation urn="urn:cts:arabicLit:ibnkhaldun.muqaddimah.kit-eng1" workUrn="urn:cts:arabicLit:ibnkhaldun.muqaddimah" xml:lang="eng">
+    <ti:label xml:lang="eng">The Muqaddimah — kit translation, high effort (development)</ti:label>
+    <ti:description xml:lang="eng">Machine translation by translate_kit 1.3.0 (gemma4:31b, granite4.1:30b, muse-glimmer:latest), effort level high: three local models each draft every passage, one synthesises, all three cross-review, the text is revised, checked for fluency against the source, and repaired where reviewers agree; passages the reviewers still dispute carry a note of type kit-uncertain, from Ibn Khaldūn. The Muqaddimah. Arabic text read by the translate_kit wikisource adapter from wikisource site ar, 6 source page(s), fetched 2026-10-29. Arabic Wikisource; the 14th-century text is public domain; all editorial footnotes stripped. Cited by chapter (adapter unit) and section (translation chunk).; source read by the wikisource adapter (ar). No published translation used. Open issues all reviewer models agree on in an independent reading: 0.510 per 1,000 source words; a majority: 2.438. Relative quality score 1.00 (1.00 = the reference run; higher is better). Details in the TEI header. Development-mode trial, not a release.</ti:description>
+  </ti:translation>
+</ti:work>

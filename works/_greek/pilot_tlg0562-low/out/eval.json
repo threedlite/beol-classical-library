@@ -1,0 +1,21 @@
+{
+ "chunks": 64,
+ "pairwise": {
+  "vs works/_greek/pilot_tlg0562": {
+   "win": 17,
+   "tie": 83,
+   "loss": 92
+  }
+ },
+ "review": {
+  "unreviewed": 64,
+  "open_issues_by_agreement": {}
+ },
+ "consensus": {
+  "vs works/_greek/pilot_tlg0562": {
+   "win": 5,
+   "tie": 12,
+   "loss": 47
+  }
+ }
+}

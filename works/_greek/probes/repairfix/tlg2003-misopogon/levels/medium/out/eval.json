@@ -1,0 +1,48 @@
+{
+ "chunks": 32,
+ "pairwise": {
+  "a": {
+   "win": 42,
+   "loss": 11,
+   "tie": 43
+  },
+  "b": {
+   "win": 40,
+   "tie": 45,
+   "loss": 11
+  },
+  "c": {
+   "win": 48,
+   "loss": 4,
+   "tie": 44
+  }
+ },
+ "review": {
+  "flagged": 32,
+  "first_review_pass": 0,
+  "mech_hard": 4,
+  "dismissed_issues": 0,
+  "open_issues_by_agreement": {
+   "3": 4,
+   "2": 42,
+   "1": 170
+  }
+ },
+ "consensus": {
+  "a": {
+   "win": 23,
+   "tie": 5,
+   "loss": 4
+  },
+  "b": {
+   "win": 21,
+   "loss": 4,
+   "tie": 7
+  },
+  "c": {
+   "win": 27,
+   "loss": 2,
+   "tie": 3
+  }
+ }
+}

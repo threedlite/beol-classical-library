@@ -1,1 +1,34 @@
+# release archives (distributed via GitHub releases, see download.sh)
 *.zip
+
+__pycache__/
+*.pyc
+.pytest_cache/
+# The per-work output directories (one per batch and level under works/ and works_oga/: chunks, glossary,
+# final text, reports, export) are published separately, not in this repository (README "Layout"; the
+# review archive, scripts/deliver.py). Kept here: the reference example works/muqaddimah, the standing
+# pilot works/muqaddimah_pilot, the E7 measurement works/e7_review (EFFICIENCY_PLAN.md), and the two
+# queues' records works/_greek and works/_greek_oga.
+works/*/
+!works/muqaddimah/
+!works/muqaddimah_pilot/
+!works/e7_review/
+!works/_greek/
+!works/_greek_oga/
+works_oga/
+# per-work intermediate state at any depth (rebuildable; see docs/REPRODUCING.md): queue batches
+# under works/, pilots and trials under works/_greek/. Published per work: src/units.json, chunks.json,
+# glossary.tsv, glossary_build.json, out/, export/ and work/manifest.jsonl
+works/**/src/raw/
+works/**/work/*
+!works/**/work/manifest.jsonl
+works/**/*.log
+works/**/STATUS.txt
+works/_greek/queue.lock
+# the OGA repo set's work directories (works_oga/, GREEK_PLAN.md 4.10): the same rule
+works_oga/**/src/raw/
+works_oga/**/work/*
+!works_oga/**/work/manifest.jsonl
+works_oga/**/*.log
+works_oga/**/STATUS.txt
+works/_greek_oga/queue.lock

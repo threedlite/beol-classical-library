@@ -1,0 +1,51 @@
+effort high: drafters ['a', 'b', 'c'], reviewers ['a', 'b', 'c'], review rounds 2, polish on, repair rounds 8, names on
+draft_a.txt       112/112
+draft_b.txt       112/112
+draft_c.txt       112/112
+final_0.txt       112/112
+review_0.json     112/112
+final_1.txt       111/112
+review_1.json     111/112
+final_2.txt       105/112
+review_2.json     105/112
+fluency_list.txt  112/112
+polish.json       112/112
+repair_1.json     76/112
+repair_2.json     58/112
+repair_3.json     46/112
+repair_4.json     31/112
+repair_5.json     27/112
+repair_6.json     21/112
+repair_7.json     19/112
+repair_8.json     13/112
+names.json        yes (0 spellings)
+eval_other_c 93/93 (100.0%) R12.32.1 | elapsed 0:01:35 | stage ETA 0:00:00 | run ETA 0:00:00 (~23:06)
+planned stages left for `all`: 63, about 3:35:39 (~02:41; the running stage is counted whole)
+
+model calls (work/calls.jsonl): 6155 calls, 27.7 call-hours (summed over concurrent calls) in 11.0 h wall-clock
+stage            model                   calls gen tok/call  tok/s  hours  share cut off
+review_p_b       muse-glimmer:latest       112         3091     59   1.66     6%       0
+review_1_b       muse-glimmer:latest       111         3029     59   1.61     6%       0
+review_0_b       muse-glimmer:latest       112         2981     59   1.60     6%       0
+review_2_b       muse-glimmer:latest       105         3162     59   1.59     6%       0
+eval_other_b     muse-glimmer:latest       186         1453     58   1.33     5%       0
+verify_b         muse-glimmer:latest       300          779     56   1.28     5%       0
+review_r1_b      muse-glimmer:latest        74         3125     59   1.11     4%       0
+eval_c_b         muse-glimmer:latest       128         1558     58   0.99     4%       0
+eval_b_b         muse-glimmer:latest       128         1520     58   0.97     4%       0
+draft_b          muse-glimmer:latest       112         2321     77   0.96     3%       0
+review_r2_b      muse-glimmer:latest        57         3228     59   0.88     3%       0
+eval_a_b         muse-glimmer:latest       128         1355     57   0.88     3%       0
+review_r3_b      muse-glimmer:latest        44         3182     58   0.69     2%       0
+review_0_c       granite4.1:30b            112          815     49   0.56     2%       1
+verify_a         gemma4:31b                212           86     22   0.52     2%       0
+review_r4_b      muse-glimmer:latest        31         3301     60   0.49     2%       0
+verify_c         granite4.1:30b            327           85     26   0.46     2%       0
+fluency_fix      gemma4:31b                112          578     56   0.44     2%       0
+review_1_c       granite4.1:30b            111          590     48   0.42     2%       0
+glossary         muse-glimmer:latest        55         1935     76   0.41     1%       0
+review_p_c       granite4.1:30b            112          556     48   0.41     1%       0
+revise_1         gemma4:31b                111          466     54   0.41     1%       0
+revise_2         gemma4:31b                105          472     50   0.39     1%       0
+review_r5_b      muse-glimmer:latest        25         3146     58   0.39     1%       0
+review_2_c       granite4.1:30b            105          523     47   0.37     1%       0

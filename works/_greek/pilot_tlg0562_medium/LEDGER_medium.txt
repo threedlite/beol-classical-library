@@ -1,0 +1,40 @@
+effort medium: drafters ['a', 'b', 'c'], reviewers ['a', 'b', 'c'], review rounds 1, polish off, repair rounds 0, names on
+draft_a.txt       180/180
+draft_b.txt       180/180
+draft_c.txt       180/180
+final_0.txt       180/180
+review_0.json     180/180
+final_1.txt       172/180
+review_1.json     172/180
+fluency_list.txt  0/180
+polish.json       0/180
+names.json        yes (0 spellings)
+eval_c_c 64/64 (100.0%) U009.012 | elapsed 0:01:04 | stage ETA 0:00:00
+
+model calls (work/calls.jsonl): 3394 calls, 12.2 call-hours (summed over concurrent calls) in 5.8 h wall-clock
+stage            model                   calls gen tok/call  tok/s  hours  share cut off
+review_0_b       muse-glimmer:latest       180         2357     59   2.02    17%       0
+review_1_b       muse-glimmer:latest       172         2329     59   1.91    16%       0
+draft_b          muse-glimmer:latest       180         1677     77   1.11     9%       0
+eval_b_b         muse-glimmer:latest       128         1572     58   0.99     8%       0
+eval_c_b         muse-glimmer:latest       128         1584     59   0.99     8%       0
+eval_a_b         muse-glimmer:latest       128         1291     59   0.81     7%       0
+review_0_c       granite4.1:30b            180          541     51   0.57     5%       0
+revise_1         gemma4:31b                172          293     42   0.52     4%       0
+review_1_c       granite4.1:30b            172          437     50   0.46     4%       0
+glossary         muse-glimmer:latest        55         1797     77   0.38     3%       0
+review_0_a       gemma4:31b                180           75     23   0.34     3%       0
+review_1_a       gemma4:31b                172           70     22   0.32     3%       0
+synth            gemma4:31b                228          295    151   0.26     2%       0
+draft_a          gemma4:31b                180          292    109   0.23     2%       0
+draft_c          granite4.1:30b            180          285     75   0.22     2%       0
+glossary         granite4.1:30b             55          863     70   0.22     2%       0
+eval_c_a         gemma4:31b                128            2      4   0.18     1%       0
+eval_b_a         gemma4:31b                128            2      4   0.18     1%       0
+eval_a_a         gemma4:31b                128            2      4   0.18     1%       0
+glossary         gemma4:31b                 82          252    157   0.09     1%       0
+eval_b_c         granite4.1:30b            128            2     13   0.05     0%       0
+eval_c_c         granite4.1:30b            128            2     13   0.05     0%       0
+eval_a_c         granite4.1:30b            128            2     12   0.05     0%       0
+review_0_c       gemma4:31b                 50           12    159   0.02     0%       0
+conform          gemma4:31b                  4          300     75   0.01     0%       0

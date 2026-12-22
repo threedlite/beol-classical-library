@@ -1,0 +1,965 @@
+{
+ "runs": [
+  {
+   "run": "2026-11-18 22:28",
+   "meta": "gold: 33 file(s), 8732 eligible sentences, 20 asked, seed 1, 8–40 content tokens; one call per question, temperature 0.",
+   "table": {
+    "OGA (in training)": {
+     "main_verb": {
+      "n": 20,
+      "ok": 17,
+      "lenient_ok": 17
+     },
+     "pos": {
+      "n": 20,
+      "ok": 19,
+      "lenient_ok": 19
+     },
+     "case": {
+      "n": 20,
+      "ok": 19,
+      "lenient_ok": 19
+     },
+     "lemma": {
+      "n": 20,
+      "ok": 17,
+      "lenient_ok": 17
+     },
+     "head": {
+      "n": 20,
+      "ok": 18,
+      "lenient_ok": 18
+     },
+     "secs": 0.0,
+     "calls": 100,
+     "skipped": 0
+    },
+    "pyaegean (in training)": {
+     "main_verb": {
+      "n": 20,
+      "ok": 16,
+      "lenient_ok": 16
+     },
+     "pos": {
+      "n": 20,
+      "ok": 17,
+      "lenient_ok": 17
+     },
+     "case": {
+      "n": 20,
+      "ok": 17,
+      "lenient_ok": 17
+     },
+     "lemma": {
+      "n": 20,
+      "ok": 17,
+      "lenient_ok": 17
+     },
+     "head": {
+      "n": 20,
+      "ok": 15,
+      "lenient_ok": 15
+     },
+     "secs": 0.0,
+     "calls": 100,
+     "skipped": 0
+    },
+    "gemma4:31b": {
+     "main_verb": {
+      "n": 20,
+      "ok": 19,
+      "lenient_ok": 19
+     },
+     "pos": {
+      "n": 20,
+      "ok": 19,
+      "lenient_ok": 19
+     },
+     "case": {
+      "n": 20,
+      "ok": 19,
+      "lenient_ok": 19
+     },
+     "lemma": {
+      "n": 20,
+      "ok": 16,
+      "lenient_ok": 16
+     },
+     "head": {
+      "n": 20,
+      "ok": 11,
+      "lenient_ok": 13
+     },
+     "secs": 58.374542236328125,
+     "calls": 100,
+     "cut": 0,
+     "retried": 0
+    },
+    "muse-glimmer:latest": {
+     "main_verb": {
+      "n": 20,
+      "ok": 20,
+      "lenient_ok": 20
+     },
+     "pos": {
+      "n": 20,
+      "ok": 20,
+      "lenient_ok": 20
+     },
+     "case": {
+      "n": 20,
+      "ok": 20,
+      "lenient_ok": 20
+     },
+     "lemma": {
+      "n": 20,
+      "ok": 16,
+      "lenient_ok": 16
+     },
+     "head": {
+      "n": 20,
+      "ok": 17,
+      "lenient_ok": 18
+     },
+     "secs": 358.8292920589447,
+     "calls": 100,
+     "cut": 0,
+     "retried": 7
+    },
+    "granite4.1:30b": {
+     "main_verb": {
+      "n": 20,
+      "ok": 19,
+      "lenient_ok": 19
+     },
+     "pos": {
+      "n": 20,
+      "ok": 17,
+      "lenient_ok": 17
+     },
+     "case": {
+      "n": 20,
+      "ok": 15,
+      "lenient_ok": 15
+     },
+     "lemma": {
+      "n": 20,
+      "ok": 14,
+      "lenient_ok": 14
+     },
+     "head": {
+      "n": 20,
+      "ok": 11,
+      "lenient_ok": 12
+     },
+     "secs": 22.18348455429077,
+     "calls": 100,
+     "cut": 0,
+     "retried": 0
+    }
+   }
+  }
+ ],
+ "agreement": [
+  {
+   "label": "AGDT gold vs GLAUx manual copy",
+   "what": "tlg0059.tlg001.perseus-grc1.tb.xml / 0059-001.xml",
+   "tokens_a": 6097,
+   "tokens_b": 6151,
+   "aligned": 6044,
+   "agreement": {
+    "lemma": {
+     "n": 5136,
+     "ok": 4979
+    },
+    "pos": {
+     "n": 5136,
+     "ok": 4430
+    },
+    "postag": {
+     "n": 5136,
+     "ok": 3549
+    },
+    "head": {
+     "n": 5136,
+     "ok": 4815
+    },
+    "relation": {
+     "n": 5136,
+     "ok": 4726
+    }
+   },
+   "when": "2026-11-17 18:46"
+  },
+  {
+   "label": "AGDT gold vs OGA (in training)",
+   "what": "33 works",
+   "tokens_a": 548781,
+   "tokens_b": 2050888,
+   "aligned": 461434,
+   "agreement": {
+    "lemma": {
+     "n": 403321,
+     "ok": 388615
+    },
+    "pos": {
+     "n": 403321,
+     "ok": 389972
+    },
+    "postag": {
+     "n": 403321,
+     "ok": 377973
+    },
+    "head": {
+     "n": 403321,
+     "ok": 346798
+    },
+    "relation": {
+     "n": 403321,
+     "ok": 363641
+    }
+   },
+   "when": "2026-11-17 18:48"
+  },
+  {
+   "label": "OGA vs GLAUx",
+   "what": "tlg0005.tlg002.perseus-grc2 / 0005-002.xml",
+   "tokens_a": 2041,
+   "tokens_b": 2055,
+   "aligned": 2008,
+   "agreement": {
+    "lemma": {
+     "n": 1740,
+     "ok": 1572
+    },
+    "pos": {
+     "n": 1740,
+     "ok": 1468
+    },
+    "postag": {
+     "n": 1740,
+     "ok": 1211
+    },
+    "head": {
+     "n": 1740,
+     "ok": 1255
+    },
+    "relation": {
+     "n": 1740,
+     "ok": 1348
+    }
+   },
+   "when": "2026-11-17 18:48"
+  },
+  {
+   "label": "OGA vs GLAUx",
+   "what": "tlg0081.tlg013.1st1K-grc1 / 0081-012.xml",
+   "tokens_a": 11043,
+   "tokens_b": 23402,
+   "aligned": 9312,
+   "agreement": {
+    "lemma": {
+     "n": 8479,
+     "ok": 8114
+    },
+    "pos": {
+     "n": 8479,
+     "ok": 7108
+    },
+    "postag": {
+     "n": 8479,
+     "ok": 6247
+    },
+    "head": {
+     "n": 8479,
+     "ok": 5722
+    },
+    "relation": {
+     "n": 8479,
+     "ok": 7006
+    }
+   },
+   "when": "2026-11-17 18:48"
+  },
+  {
+   "label": "OGA vs GLAUx",
+   "what": "tlg0545.tlg002.perseus-grc2 / 0545-002.xml",
+   "tokens_a": 43745,
+   "tokens_b": 44160,
+   "aligned": 42997,
+   "agreement": {
+    "lemma": {
+     "n": 38182,
+     "ok": 36482
+    },
+    "pos": {
+     "n": 38182,
+     "ok": 32702
+    },
+    "postag": {
+     "n": 38182,
+     "ok": 30064
+    },
+    "head": {
+     "n": 38182,
+     "ok": 31304
+    },
+    "relation": {
+     "n": 38182,
+     "ok": 33653
+    }
+   },
+   "when": "2026-11-17 18:48"
+  },
+  {
+   "label": "AGDT gold vs GLAUx",
+   "what": "12 works, GLAUx analysis=manual sentences only",
+   "tokens_a": 185085,
+   "tokens_b": 1801566,
+   "aligned": 183734,
+   "agreement": {
+    "lemma": {
+     "n": 161598,
+     "ok": 155180
+    },
+    "pos": {
+     "n": 161598,
+     "ok": 142602
+    },
+    "postag": {
+     "n": 161598,
+     "ok": 122577
+    },
+    "head": {
+     "n": 161598,
+     "ok": 154955
+    },
+    "relation": {
+     "n": 161598,
+     "ok": 155022
+    }
+   },
+   "when": "2026-11-17 20:42"
+  },
+  {
+   "label": "AGDT gold vs GLAUx",
+   "what": "tlg0016.tlg001.perseus-grc1.1.tb.xml / 0016-001.xml, GLAUx analysis=auto sentences only",
+   "tokens_a": 32752,
+   "tokens_b": 209843,
+   "aligned": 32546,
+   "agreement": {
+    "lemma": {
+     "n": 2719,
+     "ok": 2534
+    },
+    "pos": {
+     "n": 2719,
+     "ok": 2272
+    },
+    "postag": {
+     "n": 2719,
+     "ok": 1957
+    },
+    "head": {
+     "n": 2719,
+     "ok": 2044
+    },
+    "relation": {
+     "n": 2719,
+     "ok": 2211
+    }
+   },
+   "when": "2026-11-17 20:46"
+  },
+  {
+   "label": "AGDT gold vs GLAUx (PROIEL import)",
+   "what": "tlg0016.tlg001.perseus-grc1.1.tb.xml / 0016-001.xml, GLAUx (PROIEL import) analysis=manual sentences only",
+   "tokens_a": 32752,
+   "tokens_b": 209843,
+   "aligned": 32546,
+   "agreement": {
+    "lemma": {
+     "n": 26203,
+     "ok": 24529
+    },
+    "pos": {
+     "n": 26203,
+     "ok": 22421
+    },
+    "postag": {
+     "n": 26203,
+     "ok": 18080
+    },
+    "head": {
+     "n": 26203,
+     "ok": 21824
+    },
+    "relation": {
+     "n": 26203,
+     "ok": 22560
+    }
+   },
+   "when": "2026-11-17 20:46"
+  },
+  {
+   "label": "AGDT gold vs pyaegean (in training)",
+   "what": "tlg0059.tlg001.perseus-grc1.tb.xml / tlg0059.tlg001.perseus-grc1.pyaegean.conllu",
+   "tokens_a": 6097,
+   "tokens_b": 6097,
+   "aligned": 6097,
+   "agreement": {
+    "lemma": {
+     "n": 5172,
+     "ok": 5100
+    },
+    "pos": {
+     "n": 5172,
+     "ok": 4939
+    },
+    "postag": {
+     "n": 5172,
+     "ok": 4759
+    },
+    "head": {
+     "n": 5172,
+     "ok": 3760
+    },
+    "relation": {
+     "n": 5172,
+     "ok": 3438
+    }
+   },
+   "when": "2026-11-17 20:56"
+  },
+  {
+   "label": "AGDT gold vs pyaegean raw UD heads (in training)",
+   "what": "tlg0059.tlg001.perseus-grc1.tb.xml / tlg0059.tlg001.perseus-grc1.pyaegean.conllu",
+   "tokens_a": 6097,
+   "tokens_b": 6097,
+   "aligned": 6097,
+   "agreement": {
+    "lemma": {
+     "n": 5172,
+     "ok": 5100
+    },
+    "pos": {
+     "n": 5172,
+     "ok": 4939
+    },
+    "postag": {
+     "n": 5172,
+     "ok": 4759
+    },
+    "head": {
+     "n": 5172,
+     "ok": 2405
+    },
+    "relation": {
+     "n": 5172,
+     "ok": 0
+    }
+   },
+   "when": "2026-11-17 20:56"
+  },
+  {
+   "label": "AGDT gold vs pyaegean (in training)",
+   "what": "33 works",
+   "tokens_a": 548781,
+   "tokens_b": 543884,
+   "aligned": 524069,
+   "agreement": {
+    "lemma": {
+     "n": 454972,
+     "ok": 446619
+    },
+    "pos": {
+     "n": 454972,
+     "ok": 450477
+    },
+    "postag": {
+     "n": 454972,
+     "ok": 439761
+    },
+    "head": {
+     "n": 454972,
+     "ok": 363406
+    },
+    "relation": {
+     "n": 454972,
+     "ok": 348934
+    }
+   },
+   "when": "2026-11-17 23:26"
+  },
+  {
+   "label": "AGDT gold vs pyaegean raw UD heads (in training)",
+   "what": "33 works",
+   "tokens_a": 548781,
+   "tokens_b": 543884,
+   "aligned": 524069,
+   "agreement": {
+    "lemma": {
+     "n": 454972,
+     "ok": 446619
+    },
+    "pos": {
+     "n": 454972,
+     "ok": 450477
+    },
+    "postag": {
+     "n": 454972,
+     "ok": 439761
+    },
+    "head": {
+     "n": 454972,
+     "ok": 248187
+    },
+    "relation": {
+     "n": 454972,
+     "ok": 0
+    }
+   },
+   "when": "2026-11-17 23:26"
+  },
+  {
+   "label": "AGDT gold vs pyaegean (in training)",
+   "what": "tlg0016.tlg001.perseus-grc1.1.tb.xml / tlg0016.tlg001.perseus-grc1.1.pyaegean.conllu",
+   "tokens_a": 32752,
+   "tokens_b": 32752,
+   "aligned": 32752,
+   "agreement": {
+    "lemma": {
+     "n": 29065,
+     "ok": 28179
+    },
+    "pos": {
+     "n": 29065,
+     "ok": 28917
+    },
+    "postag": {
+     "n": 29065,
+     "ok": 27909
+    },
+    "head": {
+     "n": 29065,
+     "ok": 24271
+    },
+    "relation": {
+     "n": 29065,
+     "ok": 23247
+    }
+   },
+   "when": "2026-11-17 23:26"
+  },
+  {
+   "label": "AGDT gold vs OGA (in training)",
+   "what": "tlg0016.tlg001.perseus-grc1.1.tb.xml / conllu",
+   "tokens_a": 32752,
+   "tokens_b": 208528,
+   "aligned": 32471,
+   "agreement": {
+    "lemma": {
+     "n": 28852,
+     "ok": 27325
+    },
+    "pos": {
+     "n": 28852,
+     "ok": 28003
+    },
+    "postag": {
+     "n": 28852,
+     "ok": 27177
+    },
+    "head": {
+     "n": 28852,
+     "ok": 25094
+    },
+    "relation": {
+     "n": 28852,
+     "ok": 26260
+    }
+   },
+   "when": "2026-11-17 23:26"
+  }
+ ],
+ "votes": [
+  {
+   "label": "OGA (in training) + pyaegean (in training)",
+   "what": "33 works",
+   "tokens": 382239,
+   "fields": {
+    "lemma": {
+     "n": 382239,
+     "agreed": 372286,
+     "agreed_ok": 366954,
+     "oracle": 376551,
+     "single": {
+      "OGA": 368319,
+      "pyaegean": 375186
+     }
+    },
+    "pos": {
+     "n": 382239,
+     "agreed": 370710,
+     "agreed_ok": 368359,
+     "oracle": 379714,
+     "single": {
+      "OGA": 369645,
+      "pyaegean": 378428
+     }
+    },
+    "postag": {
+     "n": 382239,
+     "agreed": 357584,
+     "agreed_ok": 352098,
+     "oracle": 375559,
+     "single": {
+      "OGA": 358417,
+      "pyaegean": 369240
+     }
+    },
+    "head": {
+     "n": 382239,
+     "agreed": 294166,
+     "agreed_ok": 280648,
+     "oracle": 356765,
+     "single": {
+      "OGA": 329311,
+      "pyaegean": 308102
+     }
+    },
+    "relation": {
+     "n": 382239,
+     "agreed": 286197,
+     "agreed_ok": 276859,
+     "oracle": 363307,
+     "single": {
+      "OGA": 344831,
+      "pyaegean": 295335
+     }
+    }
+   },
+   "when": "2026-11-18 17:46"
+  },
+  {
+   "label": "OGA (in training) + pyaegean (in training) + GLAUx",
+   "what": "tlg0016.tlg001.perseus-grc1.1.tb.xml",
+   "tokens": 28842,
+   "fields": {
+    "lemma": {
+     "n": 28842,
+     "agreed": 28769,
+     "agreed_ok": 27755,
+     "oracle": 28132,
+     "single": {
+      "OGA": 27315,
+      "pyaegean": 27959,
+      "GLAUx": 26993
+     }
+    },
+    "pos": {
+     "n": 28842,
+     "agreed": 28757,
+     "agreed_ok": 28357,
+     "oracle": 28768,
+     "single": {
+      "OGA": 27997,
+      "pyaegean": 28695,
+      "GLAUx": 24623
+     }
+    },
+    "postag": {
+     "n": 28842,
+     "agreed": 28290,
+     "agreed_ok": 27129,
+     "oracle": 28360,
+     "single": {
+      "OGA": 27172,
+      "pyaegean": 27694,
+      "GLAUx": 19975
+     }
+    },
+    "head": {
+     "n": 28842,
+     "agreed": 27556,
+     "agreed_ok": 25160,
+     "oracle": 27647,
+     "single": {
+      "OGA": 25089,
+      "pyaegean": 24145,
+      "GLAUx": 23808
+     }
+    },
+    "relation": {
+     "n": 28842,
+     "agreed": 27947,
+     "agreed_ok": 26249,
+     "oracle": 27947,
+     "single": {
+      "OGA": 26255,
+      "pyaegean": 23121,
+      "GLAUx": 24706
+     }
+    }
+   },
+   "when": "2026-11-18 17:47"
+  }
+ ],
+ "adjudication": [
+  {
+   "model": "gemma4:31b",
+   "systems": "OGA / pyaegean",
+   "sentences": 100,
+   "tokens": 279,
+   "right": 137,
+   "lenient": 165,
+   "a_right": 120,
+   "b_right": 131,
+   "a_lenient": 129,
+   "b_lenient": 166,
+   "neither": 28,
+   "invalid": 21,
+   "secs": 100.77788925170898,
+   "calls": 100,
+   "cut": 0,
+   "retried": 0,
+   "when": "2026-11-19 10:06",
+   "seed": 1
+  },
+  {
+   "model": "muse-glimmer:latest",
+   "systems": "OGA / pyaegean",
+   "sentences": 100,
+   "tokens": 279,
+   "right": 134,
+   "lenient": 160,
+   "a_right": 120,
+   "b_right": 131,
+   "a_lenient": 129,
+   "b_lenient": 166,
+   "neither": 28,
+   "invalid": 24,
+   "secs": 1479.4936418533325,
+   "calls": 100,
+   "cut": 4,
+   "retried": 68,
+   "when": "2026-11-19 10:06",
+   "seed": 1
+  },
+  {
+   "model": "granite4.1:30b",
+   "systems": "OGA / pyaegean",
+   "sentences": 100,
+   "tokens": 279,
+   "right": 126,
+   "lenient": 158,
+   "a_right": 120,
+   "b_right": 131,
+   "a_lenient": 129,
+   "b_lenient": 166,
+   "neither": 28,
+   "invalid": 2,
+   "secs": 47.6560435295105,
+   "calls": 100,
+   "cut": 0,
+   "retried": 0,
+   "when": "2026-11-19 10:06",
+   "seed": 1
+  },
+  {
+   "model": "gemma4:31b",
+   "systems": "OGA / pyaegean",
+   "prompt": "guidelines",
+   "sentences": 100,
+   "tokens": 279,
+   "right": 147,
+   "lenient": 170,
+   "a_right": 120,
+   "b_right": 131,
+   "a_lenient": 129,
+   "b_lenient": 166,
+   "neither": 28,
+   "invalid": 20,
+   "secs": 111.3918685913086,
+   "calls": 100,
+   "cut": 0,
+   "retried": 0,
+   "when": "2026-11-20 00:03",
+   "seed": 1
+  },
+  {
+   "model": "granite4.1:30b",
+   "systems": "OGA / pyaegean",
+   "prompt": "guidelines",
+   "sentences": 100,
+   "tokens": 279,
+   "right": 133,
+   "lenient": 162,
+   "a_right": 120,
+   "b_right": 131,
+   "a_lenient": 129,
+   "b_lenient": 166,
+   "neither": 28,
+   "invalid": 7,
+   "secs": 47.81208419799805,
+   "calls": 100,
+   "cut": 0,
+   "retried": 0,
+   "when": "2026-11-20 00:03",
+   "seed": 1
+  },
+  {
+   "model": "muse-glimmer:latest",
+   "systems": "OGA / pyaegean",
+   "prompt": "guidelines",
+   "sentences": 100,
+   "tokens": 279,
+   "right": 128,
+   "lenient": 143,
+   "a_right": 120,
+   "b_right": 131,
+   "a_lenient": 129,
+   "b_lenient": 166,
+   "neither": 28,
+   "invalid": 76,
+   "secs": 1853.489589214325,
+   "calls": 100,
+   "cut": 15,
+   "retried": 81,
+   "when": "2026-11-20 00:03",
+   "seed": 1
+  },
+  {
+   "model": "gemma4:31b",
+   "systems": "OGA / pyaegean",
+   "prompt": "bare",
+   "pool": "witnessed",
+   "sentences": 100,
+   "tokens": 280,
+   "right": 125,
+   "lenient": 159,
+   "a_right": 124,
+   "b_right": 136,
+   "a_lenient": 141,
+   "b_lenient": 169,
+   "neither": 20,
+   "invalid": 32,
+   "secs": 106.36481380462646,
+   "calls": 100,
+   "cut": 0,
+   "retried": 0,
+   "when": "2026-11-20 08:18",
+   "seed": 1
+  },
+  {
+   "model": "granite4.1:30b",
+   "systems": "OGA / pyaegean",
+   "prompt": "bare",
+   "pool": "witnessed",
+   "sentences": 100,
+   "tokens": 280,
+   "right": 120,
+   "lenient": 152,
+   "a_right": 124,
+   "b_right": 136,
+   "a_lenient": 141,
+   "b_lenient": 169,
+   "neither": 20,
+   "invalid": 1,
+   "secs": 53.41497015953064,
+   "calls": 100,
+   "cut": 0,
+   "retried": 0,
+   "when": "2026-11-20 08:18",
+   "seed": 1
+  },
+  {
+   "model": "muse-glimmer:latest",
+   "systems": "OGA / pyaegean",
+   "prompt": "bare",
+   "pool": "witnessed",
+   "sentences": 100,
+   "tokens": 280,
+   "right": 136,
+   "lenient": 168,
+   "a_right": 124,
+   "b_right": 136,
+   "a_lenient": 141,
+   "b_lenient": 169,
+   "neither": 20,
+   "invalid": 7,
+   "secs": 1279.0599253177643,
+   "calls": 100,
+   "cut": 1,
+   "retried": 52,
+   "when": "2026-11-20 08:18",
+   "seed": 1
+  },
+  {
+   "model": "gemma4:31b",
+   "systems": "OGA / pyaegean",
+   "prompt": "bare+witness",
+   "pool": "witnessed",
+   "sentences": 100,
+   "tokens": 280,
+   "right": 133,
+   "lenient": 169,
+   "a_right": 124,
+   "b_right": 136,
+   "a_lenient": 141,
+   "b_lenient": 169,
+   "neither": 20,
+   "invalid": 26,
+   "secs": 120.76613926887512,
+   "calls": 100,
+   "cut": 0,
+   "retried": 0,
+   "when": "2026-11-20 08:45",
+   "seed": 1
+  },
+  {
+   "model": "granite4.1:30b",
+   "systems": "OGA / pyaegean",
+   "prompt": "bare+witness",
+   "pool": "witnessed",
+   "sentences": 100,
+   "tokens": 280,
+   "right": 108,
+   "lenient": 140,
+   "a_right": 124,
+   "b_right": 136,
+   "a_lenient": 141,
+   "b_lenient": 169,
+   "neither": 20,
+   "invalid": 24,
+   "secs": 59.464574575424194,
+   "calls": 100,
+   "cut": 0,
+   "retried": 0,
+   "when": "2026-11-20 08:45",
+   "seed": 1
+  },
+  {
+   "model": "muse-glimmer:latest",
+   "systems": "OGA / pyaegean",
+   "prompt": "bare+witness",
+   "pool": "witnessed",
+   "sentences": 100,
+   "tokens": 280,
+   "right": 131,
+   "lenient": 160,
+   "a_right": 124,
+   "b_right": 136,
+   "a_lenient": 141,
+   "b_lenient": 169,
+   "neither": 20,
+   "invalid": 22,
+   "secs": 1346.3201529979706,
+   "calls": 100,
+   "cut": 3,
+   "retried": 58,
+   "when": "2026-11-20 08:45",
+   "seed": 1
+  }
+ ]
+}

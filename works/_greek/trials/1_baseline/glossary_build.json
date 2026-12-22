@@ -1,0 +1,3554 @@
+{
+ "proposals": {
+  "a": {
+   "0": [
+    {
+     "term": "καλόηθες",
+     "type": "concept"
+    },
+    {
+     "term": "αόργητον",
+     "type": "concept"
+    },
+    {
+     "term": "αἰδῆμον",
+     "type": "concept"
+    },
+    {
+     "term": "αρρενικόν",
+     "type": "concept"
+    },
+    {
+     "term": "θεοσεβὲς",
+     "type": "concept"
+    },
+    {
+     "term": "δίαιταν",
+     "type": "concept"
+    },
+    {
+     "term": "δημοσίας διατριβὰς",
+     "type": "concept"
+    },
+    {
+     "term": "Πρασιανὸς",
+     "type": "name"
+    },
+    {
+     "term": "Βενετιανὸς",
+     "type": "name"
+    },
+    {
+     "term": "Παλμουλάριος",
+     "type": "name"
+    },
+    {
+     "term": "Σκουτάριος",
+     "type": "name"
+    },
+    {
+     "term": "Διογνήτου",
+     "type": "name"
+    },
+    {
+     "term": "γοήτων",
+     "type": "concept"
+    },
+    {
+     "term": "παρρησίας",
+     "type": "concept"
+    },
+    {
+     "term": "φιλοσοφίᾳ",
+     "type": "concept"
+    },
+    {
+     "term": "Βακχείου",
+     "type": "name"
+    },
+    {
+     "term": "Τανδάσιδος",
+     "type": "name"
+    },
+    {
+     "term": "Μαρκιανοῦ",
+     "type": "name"
+    },
+    {
+     "term": "Ἑλληνικῆς ἀγωγῆς",
+     "type": "concept"
+    },
+    {
+     "term": "Ῥουστίκου",
+     "type": "name"
+    },
+    {
+     "term": "θεραπείας τοῦ ἤθους",
+     "type": "concept"
+    },
+    {
+     "term": "ζῆλον σοφιστικόν",
+     "type": "concept"
+    },
+    {
+     "term": "ἀσκητικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "ἐνεργητικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "ῥητορικῆς",
+     "type": "concept"
+    },
+    {
+     "term": "ποιητικῆς",
+     "type": "concept"
+    },
+    {
+     "term": "ἀστειολογίας",
+     "type": "concept"
+    },
+    {
+     "term": "Σινοέσσης",
+     "type": "name"
+    },
+    {
+     "term": "Ἐπικτητείοις",
+     "type": "name"
+    },
+    {
+     "term": "Ἀπολλωνίου",
+     "type": "name"
+    },
+    {
+     "term": "Σέξτου",
+     "type": "name"
+    },
+    {
+     "term": "κατὰ φύσιν ζῆν",
+     "type": "concept"
+    },
+    {
+     "term": "ἀπαθέστατον",
+     "type": "concept"
+    },
+    {
+     "term": "Ἀλεξάνδρου τοῦ γραμματικοῦ",
+     "type": "name"
+    },
+    {
+     "term": "Φρόντωνος",
+     "type": "name"
+    },
+    {
+     "term": "εὐπατρίδαι",
+     "type": "office"
+    },
+    {
+     "term": "Ἀλεξάνδρου τοῦ Πλατωνικοῦ",
+     "type": "name"
+    },
+    {
+     "term": "Κατούλου",
+     "type": "name"
+    },
+    {
+     "term": "Δομιτίου",
+     "type": "name"
+    },
+    {
+     "term": "Ἀθηνοδότου",
+     "type": "name"
+    },
+    {
+     "term": "Σεουήρου",
+     "type": "name"
+    },
+    {
+     "term": "Θρασέαν",
+     "type": "name"
+    },
+    {
+     "term": "Ἑλβίδιον",
+     "type": "name"
+    },
+    {
+     "term": "Κάτωνα",
+     "type": "name"
+    },
+    {
+     "term": "Δίωνα",
+     "type": "name"
+    },
+    {
+     "term": "Βροῦτον",
+     "type": "name"
+    },
+    {
+     "term": "πολιτείας ἰσονόμου",
+     "type": "concept"
+    },
+    {
+     "term": "ἰσηγορίαν",
+     "type": "concept"
+    },
+    {
+     "term": "βασιλείας",
+     "type": "office"
+    },
+    {
+     "term": "Μαξίμου",
+     "type": "name"
+    }
+   ],
+   "1": [
+    {
+     "term": "κατὰ φύσιν ζῆν",
+     "type": "concept"
+    },
+    {
+     "term": "δόγματα",
+     "type": "concept"
+    },
+    {
+     "term": "πάθους",
+     "type": "concept"
+    },
+    {
+     "term": "αὔταρκες",
+     "type": "concept"
+    },
+    {
+     "term": "Σινοέσσης",
+     "type": "name"
+    },
+    {
+     "term": "Ἐπικτητείοις",
+     "type": "name"
+    },
+    {
+     "term": "Ἀπολλωνίου",
+     "type": "name"
+    },
+    {
+     "term": "Σέξτου",
+     "type": "name"
+    },
+    {
+     "term": "Ἀλεξάνδρου τοῦ γραμματικοῦ",
+     "type": "name"
+    },
+    {
+     "term": "Φρόντωνος",
+     "type": "name"
+    },
+    {
+     "term": "Ἀλεξάνδρου τοῦ Πλατωνικοῦ",
+     "type": "name"
+    },
+    {
+     "term": "Κατούλου",
+     "type": "name"
+    },
+    {
+     "term": "Δομιτίου",
+     "type": "name"
+    },
+    {
+     "term": "Ἀθηνοδότου",
+     "type": "name"
+    },
+    {
+     "term": "Σεουήρου",
+     "type": "name"
+    },
+    {
+     "term": "Θρασέαν",
+     "type": "name"
+    },
+    {
+     "term": "Ἑλβίδιον",
+     "type": "name"
+    },
+    {
+     "term": "Κάτωνα",
+     "type": "name"
+    },
+    {
+     "term": "Δίωνα",
+     "type": "name"
+    },
+    {
+     "term": "Βροῦτον",
+     "type": "name"
+    },
+    {
+     "term": "Μαξίμου",
+     "type": "name"
+    },
+    {
+     "term": "πολιτείας ἰσονόμου",
+     "type": "concept"
+    },
+    {
+     "term": "βασιλείας τιμώσης",
+     "type": "concept"
+    }
+   ],
+   "2": [
+    {
+     "term": "πάθους",
+     "type": "concept"
+    },
+    {
+     "term": "Ἀλεξάνδρου τοῦ γραμματικοῦ",
+     "type": "name"
+    },
+    {
+     "term": "Φρόντωνος",
+     "type": "name"
+    },
+    {
+     "term": "εὐπατρίδαι",
+     "type": "office"
+    },
+    {
+     "term": "Ἀλεξάνδρου τοῦ Πλατωνικοῦ",
+     "type": "name"
+    },
+    {
+     "term": "Κατούλου",
+     "type": "name"
+    },
+    {
+     "term": "Δομιτίου",
+     "type": "name"
+    },
+    {
+     "term": "Ἀθηνοδότου",
+     "type": "name"
+    },
+    {
+     "term": "Σεουήρου",
+     "type": "name"
+    },
+    {
+     "term": "Θρασέαν",
+     "type": "name"
+    },
+    {
+     "term": "Ἑλβίδιον",
+     "type": "name"
+    },
+    {
+     "term": "Κάτωνα",
+     "type": "name"
+    },
+    {
+     "term": "Δίωνα",
+     "type": "name"
+    },
+    {
+     "term": "Βροῦτον",
+     "type": "name"
+    },
+    {
+     "term": "πολιτείας ἰσονόμου",
+     "type": "concept"
+    },
+    {
+     "term": "βασιλείας",
+     "type": "office"
+    },
+    {
+     "term": "Μαξίμου",
+     "type": "name"
+    },
+    {
+     "term": "σοφιστὴς",
+     "type": "concept"
+    },
+    {
+     "term": "οὐερνάκλος",
+     "type": "concept"
+    },
+    {
+     "term": "σχολαστικός",
+     "type": "concept"
+    },
+    {
+     "term": "Λωρίου",
+     "type": "name"
+    },
+    {
+     "term": "Λανουβίῳ",
+     "type": "name"
+    },
+    {
+     "term": "Τούσκλοις",
+     "type": "name"
+    }
+   ],
+   "3": [
+    {
+     "term": "Μαξίμου",
+     "type": "name"
+    },
+    {
+     "term": "πατρὸς",
+     "type": "office"
+    },
+    {
+     "term": "Σωκράτους",
+     "type": "name"
+    },
+    {
+     "term": "Λωρίου",
+     "type": "name"
+    },
+    {
+     "term": "Λανουβίῳ",
+     "type": "name"
+    },
+    {
+     "term": "Τούσκλοις",
+     "type": "name"
+    },
+    {
+     "term": "φαντασίαν",
+     "type": "concept"
+    },
+    {
+     "term": "αὔταρκες",
+     "type": "concept"
+    },
+    {
+     "term": "θεοὺς",
+     "type": "concept"
+    },
+    {
+     "term": "σοφιστὴς",
+     "type": "office"
+    },
+    {
+     "term": "σχολαστικός",
+     "type": "office"
+    },
+    {
+     "term": "ἰατρικῆς",
+     "type": "concept"
+    },
+    {
+     "term": "φιλοσοφούντων",
+     "type": "concept"
+    },
+    {
+     "term": "τύχη",
+     "type": "concept"
+    }
+   ],
+   "4": [
+    {
+     "term": "κοινονοημοσύνη",
+     "type": "concept"
+    },
+    {
+     "term": "φαντασίαις",
+     "type": "concept"
+    },
+    {
+     "term": "αὔταρκες",
+     "type": "concept"
+    },
+    {
+     "term": "προνοητικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "προδιοικητικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "τύχη",
+     "type": "concept"
+    },
+    {
+     "term": "σοφιστὴς",
+     "type": "concept"
+    },
+    {
+     "term": "σχολαστικός",
+     "type": "concept"
+    },
+    {
+     "term": "φιλοσοφούντων",
+     "type": "concept"
+    },
+    {
+     "term": "κατὰ φύσιν βίου",
+     "type": "concept"
+    },
+    {
+     "term": "κατὰ φύσιν ζῆν",
+     "type": "concept"
+    },
+    {
+     "term": "αταράχως",
+     "type": "concept"
+    },
+    {
+     "term": "ἐγκαρτερεῖν",
+     "type": "concept"
+    },
+    {
+     "term": "φιλοσοφίας",
+     "type": "concept"
+    },
+    {
+     "term": "συλλογισμοὺς",
+     "type": "concept"
+    },
+    {
+     "term": "ἄρχοντι",
+     "type": "office"
+    },
+    {
+     "term": "δορυφορήσεων",
+     "type": "office"
+    },
+    {
+     "term": "Σωκράτους",
+     "type": "name"
+    },
+    {
+     "term": "Μαξίμου",
+     "type": "name"
+    },
+    {
+     "term": "Ἀπολλώνιον",
+     "type": "name"
+    },
+    {
+     "term": "Ῥούστικον",
+     "type": "name"
+    },
+    {
+     "term": "Μάξιμον",
+     "type": "name"
+    },
+    {
+     "term": "Βενεδίκτης",
+     "type": "name"
+    },
+    {
+     "term": "Θεοδότου",
+     "type": "name"
+    },
+    {
+     "term": "Ῥουστίκῳ",
+     "type": "name"
+    },
+    {
+     "term": "Λωρίου",
+     "type": "name"
+    },
+    {
+     "term": "Λανουβίῳ",
+     "type": "name"
+    },
+    {
+     "term": "Τούσκλοις",
+     "type": "name"
+    },
+    {
+     "term": "Καιήτῃ",
+     "type": "name"
+    },
+    {
+     "term": "Κουάδοις",
+     "type": "name"
+    },
+    {
+     "term": "Γρανούᾳ",
+     "type": "name"
+    },
+    {
+     "term": "θεῶν βοηθῶν καὶ τύχης δεῖται",
+     "type": "formula"
+    }
+   ],
+   "5": [
+    {
+     "term": "φιλοσοφούντων",
+     "type": "concept"
+    },
+    {
+     "term": "ἰατρικῆς",
+     "type": "concept"
+    },
+    {
+     "term": "πάτρια",
+     "type": "concept"
+    },
+    {
+     "term": "θεωριῶν",
+     "type": "concept"
+    },
+    {
+     "term": "Σωκράτους",
+     "type": "name"
+    },
+    {
+     "term": "Μαξίμου",
+     "type": "name"
+    },
+    {
+     "term": "θεῶν",
+     "type": "name"
+    },
+    {
+     "term": "παλλακῇ",
+     "type": "office"
+    },
+    {
+     "term": "ἄρχοντι",
+     "type": "office"
+    },
+    {
+     "term": "αὐλῇ",
+     "type": "institution"
+    },
+    {
+     "term": "ῥητορικῇ",
+     "type": "concept"
+    },
+    {
+     "term": "ποιητικῇ",
+     "type": "concept"
+    },
+    {
+     "term": "Ἀπολλώνιον",
+     "type": "name"
+    },
+    {
+     "term": "Ῥούστικον",
+     "type": "name"
+    },
+    {
+     "term": "Μάξιμον",
+     "type": "name"
+    },
+    {
+     "term": "κατὰ φύσιν βίου",
+     "type": "concept"
+    },
+    {
+     "term": "Βενεδίκτης",
+     "type": "name"
+    },
+    {
+     "term": "Θεοδότου",
+     "type": "name"
+    },
+    {
+     "term": "Ῥουστίκῳ",
+     "type": "name"
+    },
+    {
+     "term": "φιλοσοφίας",
+     "type": "concept"
+    },
+    {
+     "term": "σοφιστὴν",
+     "type": "office"
+    },
+    {
+     "term": "ʽθεῶν βοηθῶν καὶ τύχης δεῖται.ʼ",
+     "type": "formula"
+    },
+    {
+     "term": "Λωρίου",
+     "type": "name"
+    },
+    {
+     "term": "Λανουβίῳ",
+     "type": "name"
+    },
+    {
+     "term": "Τούσκλοις",
+     "type": "name"
+    },
+    {
+     "term": "Καιήτῃ",
+     "type": "name"
+    },
+    {
+     "term": "Κουάδοις",
+     "type": "name"
+    },
+    {
+     "term": "Γρανούᾳ",
+     "type": "name"
+    }
+   ],
+   "6": [
+    {
+     "term": "ἀταράχως",
+     "type": "concept"
+    },
+    {
+     "term": "Σωκράτους",
+     "type": "name"
+    },
+    {
+     "term": "ἐγκαρτερεῖν",
+     "type": "concept"
+    },
+    {
+     "term": "ψυχὴν",
+     "type": "concept"
+    },
+    {
+     "term": "Μαξίμου",
+     "type": "name"
+    },
+    {
+     "term": "θεῶν",
+     "type": "concept"
+    },
+    {
+     "term": "ἄρχοντι",
+     "type": "office"
+    },
+    {
+     "term": "ἡγεμονικῶς",
+     "type": "concept"
+    },
+    {
+     "term": "ῥητορικῇ",
+     "type": "concept"
+    },
+    {
+     "term": "ποιητικῇ",
+     "type": "concept"
+    },
+    {
+     "term": "Ἀπολλώνιον",
+     "type": "name"
+    },
+    {
+     "term": "Ῥούστικον",
+     "type": "name"
+    },
+    {
+     "term": "Μάξιμον",
+     "type": "name"
+    },
+    {
+     "term": "κατὰ φύσιν βίου",
+     "type": "concept"
+    },
+    {
+     "term": "κατὰ φύσιν ζῆν",
+     "type": "concept"
+    },
+    {
+     "term": "Βενεδίκτης",
+     "type": "name"
+    },
+    {
+     "term": "Θεοδότου",
+     "type": "name"
+    },
+    {
+     "term": "Ῥουστίκῳ",
+     "type": "name"
+    },
+    {
+     "term": "Καιήτῃ",
+     "type": "name"
+    },
+    {
+     "term": "φιλοσοφίας",
+     "type": "concept"
+    },
+    {
+     "term": "σοφιστὴν",
+     "type": "office"
+    },
+    {
+     "term": "Κουάδοις",
+     "type": "name"
+    },
+    {
+     "term": "Γρανούᾳ",
+     "type": "name"
+    }
+   ],
+   "7": [
+    {
+     "term": "κατὰ φύσιν βίου",
+     "type": "concept"
+    },
+    {
+     "term": "κατὰ φύσιν ζῆν",
+     "type": "concept"
+    },
+    {
+     "term": "διαδόσεσι",
+     "type": "concept"
+    },
+    {
+     "term": "συλλήψεσι",
+     "type": "concept"
+    },
+    {
+     "term": "ἐπιπνοίαις",
+     "type": "concept"
+    },
+    {
+     "term": "ὑπομνήσεις",
+     "type": "concept"
+    },
+    {
+     "term": "διδασκαλίας",
+     "type": "concept"
+    },
+    {
+     "term": "φιλοσοφίας",
+     "type": "concept"
+    },
+    {
+     "term": "Ἀπολλώνιον",
+     "type": "name"
+    },
+    {
+     "term": "Ῥούστικον",
+     "type": "name"
+    },
+    {
+     "term": "Μάξιμον",
+     "type": "name"
+    },
+    {
+     "term": "Βενεδίκτης",
+     "type": "name"
+    },
+    {
+     "term": "Θεοδότου",
+     "type": "name"
+    },
+    {
+     "term": "Ῥουστίκῳ",
+     "type": "name"
+    },
+    {
+     "term": "Καιήτῃ",
+     "type": "name"
+    },
+    {
+     "term": "Κουάδοις",
+     "type": "name"
+    },
+    {
+     "term": "Γρανούᾳ",
+     "type": "name"
+    }
+   ]
+  },
+  "b": {
+   "0": [
+    {
+     "term": "Ad Se Ipsum",
+     "type": "formula"
+    },
+    {
+     "term": "Παρὰ τοῦ πάππου Οὐήρου",
+     "type": "name"
+    },
+    {
+     "term": "Οὐήρου",
+     "type": "name"
+    },
+    {
+     "term": "καλόηθες",
+     "type": "concept"
+    },
+    {
+     "term": "ἀόργητον",
+     "type": "concept"
+    },
+    {
+     "term": "αἰδῆμον",
+     "type": "concept"
+    },
+    {
+     "term": "ἀρρενικόν",
+     "type": "concept"
+    },
+    {
+     "term": "θεοσεβὲς",
+     "type": "concept"
+    },
+    {
+     "term": "μεταδοτικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "ἀφεκτικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "λιτὸν",
+     "type": "concept"
+    },
+    {
+     "term": "προπάππου",
+     "type": "office"
+    },
+    {
+     "term": "τροφέως",
+     "type": "office"
+    },
+    {
+     "term": "Πρασιανὸς",
+     "type": "name"
+    },
+    {
+     "term": "Βενετιανὸς",
+     "type": "name"
+    },
+    {
+     "term": "Παλμουλάριος",
+     "type": "name"
+    },
+    {
+     "term": "Σκουτάριος",
+     "type": "name"
+    },
+    {
+     "term": "φερέπονον",
+     "type": "concept"
+    },
+    {
+     "term": "ὀλιγοδεές",
+     "type": "concept"
+    },
+    {
+     "term": "αὐτουργικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "ἀπολύπραγμον",
+     "type": "concept"
+    },
+    {
+     "term": "Διογνήτου",
+     "type": "name"
+    },
+    {
+     "term": "ἀκενόσπουδον",
+     "type": "concept"
+    },
+    {
+     "term": "Βακχείου",
+     "type": "name"
+    },
+    {
+     "term": "Τανδάσιδος",
+     "type": "name"
+    },
+    {
+     "term": "Μαρκιανοῦ",
+     "type": "name"
+    },
+    {
+     "term": "Ῥουστίκου",
+     "type": "name"
+    },
+    {
+     "term": "Σινοέσσης",
+     "type": "name"
+    },
+    {
+     "term": "Ἐπικτητείοις ὑπομνήμασιν",
+     "type": "name"
+    },
+    {
+     "term": "Ἀπολλωνίου",
+     "type": "name"
+    },
+    {
+     "term": "Σέξτου",
+     "type": "name"
+    },
+    {
+     "term": "κατὰ φύσιν ζῆν",
+     "type": "concept"
+    },
+    {
+     "term": "Ἀλεξάνδρου τοῦ γραμματικοῦ",
+     "type": "name"
+    },
+    {
+     "term": "γραμματικοῦ",
+     "type": "office"
+    },
+    {
+     "term": "Φρόντωνος",
+     "type": "name"
+    },
+    {
+     "term": "εὐπατρίδαι",
+     "type": "name"
+    },
+    {
+     "term": "Ἀλεξάνδρου τοῦ Πλατωνικοῦ",
+     "type": "name"
+    },
+    {
+     "term": "Πλατωνικοῦ",
+     "type": "office"
+    },
+    {
+     "term": "Κατούλου",
+     "type": "name"
+    },
+    {
+     "term": "Δομιτίου",
+     "type": "name"
+    },
+    {
+     "term": "Ἀθηνοδότου",
+     "type": "name"
+    },
+    {
+     "term": "Σεουήρου",
+     "type": "name"
+    },
+    {
+     "term": "Θρασέαν",
+     "type": "name"
+    },
+    {
+     "term": "Ἑλβίδιον",
+     "type": "name"
+    },
+    {
+     "term": "Κάτωνα",
+     "type": "name"
+    },
+    {
+     "term": "Δίωνα",
+     "type": "name"
+    },
+    {
+     "term": "Βροῦτον",
+     "type": "name"
+    },
+    {
+     "term": "πολιτείας ἰσονόμου",
+     "type": "concept"
+    },
+    {
+     "term": "βασιλείας",
+     "type": "office"
+    },
+    {
+     "term": "Μαξίμου",
+     "type": "name"
+    }
+   ],
+   "1": [
+    {
+     "term": "ῥητορικῆς",
+     "type": "concept"
+    },
+    {
+     "term": "ποιητικῆς",
+     "type": "concept"
+    },
+    {
+     "term": "ἀστειολογίας",
+     "type": "concept"
+    },
+    {
+     "term": "στολῇ",
+     "type": "concept"
+    },
+    {
+     "term": "ἐπιστόλια",
+     "type": "concept"
+    },
+    {
+     "term": "Σινοέσσης",
+     "type": "name"
+    },
+    {
+     "term": "Ἐπικτητείοις ὑπομνήμασιν",
+     "type": "name"
+    },
+    {
+     "term": "λόγον",
+     "type": "concept"
+    },
+    {
+     "term": "ἀλγηδόσιν",
+     "type": "concept"
+    },
+    {
+     "term": "ἀποβολῇ τέκνου",
+     "type": "concept"
+    },
+    {
+     "term": "παραδείγματος",
+     "type": "concept"
+    },
+    {
+     "term": "κατὰ φύσιν ζῆν",
+     "type": "concept"
+    },
+    {
+     "term": "Ἀπολλωνίου",
+     "type": "name"
+    },
+    {
+     "term": "Σέξτου",
+     "type": "name"
+    },
+    {
+     "term": "γραμματικοῦ",
+     "type": "office"
+    },
+    {
+     "term": "Ἀλεξάνδρου τοῦ γραμματικοῦ",
+     "type": "name"
+    },
+    {
+     "term": "Φρόντωνος",
+     "type": "name"
+    },
+    {
+     "term": "Πλατωνικοῦ",
+     "type": "office"
+    },
+    {
+     "term": "Ἀλεξάνδρου τοῦ Πλατωνικοῦ",
+     "type": "name"
+    },
+    {
+     "term": "Κατούλου",
+     "type": "name"
+    },
+    {
+     "term": "Δομιτίου",
+     "type": "name"
+    },
+    {
+     "term": "Ἀθηνοδότου",
+     "type": "name"
+    },
+    {
+     "term": "Σεουήρου",
+     "type": "name"
+    },
+    {
+     "term": "Θρασέαν",
+     "type": "name"
+    },
+    {
+     "term": "Ἑλβίδιον",
+     "type": "name"
+    },
+    {
+     "term": "Κάτωνα",
+     "type": "name"
+    },
+    {
+     "term": "Δίωνα",
+     "type": "name"
+    },
+    {
+     "term": "Βροῦτον",
+     "type": "name"
+    },
+    {
+     "term": "Μαξίμου",
+     "type": "name"
+    },
+    {
+     "term": "Παρὰ Ἀπολλωνίου",
+     "type": "formula"
+    },
+    {
+     "term": "Παρὰ Σέξτου",
+     "type": "formula"
+    },
+    {
+     "term": "Παρὰ Ἀλεξάνδρου τοῦ γραμματικοῦ",
+     "type": "formula"
+    },
+    {
+     "term": "Παρὰ Φρόντωνος",
+     "type": "formula"
+    },
+    {
+     "term": "Παρὰ Ἀλεξάνδρου τοῦ Πλατωνικοῦ",
+     "type": "formula"
+    },
+    {
+     "term": "Παρὰ Κατούλου",
+     "type": "formula"
+    },
+    {
+     "term": "Παρὰ τοῦ ἀδελφοῦ μου Σεουήρου",
+     "type": "formula"
+    },
+    {
+     "term": "Παρὰ Μαξίμου",
+     "type": "formula"
+    },
+    {
+     "term": "Παρὰ τοῦ πατρὸς",
+     "type": "formula"
+    }
+   ],
+   "2": [],
+   "3": [
+    {
+     "term": "ὁμαλὲς",
+     "type": "concept"
+    },
+    {
+     "term": "ὁμότονον",
+     "type": "concept"
+    },
+    {
+     "term": "εὐποιητικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "εὐμετάδοτον",
+     "type": "concept"
+    },
+    {
+     "term": "εὔελπι",
+     "type": "concept"
+    },
+    {
+     "term": "πιστευτικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "ἀνεπίκρυπτον",
+     "type": "concept"
+    },
+    {
+     "term": "κρατεῖν ἑαυτοῦ",
+     "type": "concept"
+    },
+    {
+     "term": "εὔθυμον",
+     "type": "concept"
+    },
+    {
+     "term": "εὔκρατον",
+     "type": "concept"
+    },
+    {
+     "term": "μειλίχιον",
+     "type": "concept"
+    },
+    {
+     "term": "γεραρόν",
+     "type": "concept"
+    },
+    {
+     "term": "ἀθαύμαστον",
+     "type": "concept"
+    },
+    {
+     "term": "ἀνέκπληκτον",
+     "type": "concept"
+    },
+    {
+     "term": "εὐεργετικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "συγγνωμονικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "ἀψευδές",
+     "type": "concept"
+    },
+    {
+     "term": "εὐχαριεντίζεσθαι",
+     "type": "concept"
+    },
+    {
+     "term": "ἥμερον",
+     "type": "concept"
+    },
+    {
+     "term": "μενετικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "ἀκενόδοξον",
+     "type": "concept"
+    },
+    {
+     "term": "φιλόπονον",
+     "type": "concept"
+    },
+    {
+     "term": "ἐνδελεχές",
+     "type": "concept"
+    },
+    {
+     "term": "ἀκουστικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "ἀπαρατρέπτως",
+     "type": "concept"
+    },
+    {
+     "term": "κοινονοημοσύνη",
+     "type": "concept"
+    },
+    {
+     "term": "ἀδιαστρόφου",
+     "type": "concept"
+    },
+    {
+     "term": "ἀνὴρ πέπειρος",
+     "type": "concept"
+    },
+    {
+     "term": "ἀκολάκευτος",
+     "type": "concept"
+    },
+    {
+     "term": "εὐόμιλον",
+     "type": "concept"
+    },
+    {
+     "term": "εὔχαρι",
+     "type": "concept"
+    },
+    {
+     "term": "ἀήττητον ψυχὴν",
+     "type": "concept"
+    },
+    {
+     "term": "ἄρχοντι",
+     "type": "office"
+    },
+    {
+     "term": "πατρὶ",
+     "type": "office"
+    },
+    {
+     "term": "πάππους",
+     "type": "office"
+    },
+    {
+     "term": "γονέας",
+     "type": "office"
+    },
+    {
+     "term": "ἀδελφήν",
+     "type": "office"
+    },
+    {
+     "term": "διδασκάλους",
+     "type": "office"
+    },
+    {
+     "term": "οἰκείους",
+     "type": "office"
+    },
+    {
+     "term": "συγγενεῖς",
+     "type": "office"
+    },
+    {
+     "term": "φίλους",
+     "type": "office"
+    },
+    {
+     "term": "παλλακῇ",
+     "type": "office"
+    },
+    {
+     "term": "αὐλῇ",
+     "type": "office"
+    },
+    {
+     "term": "ἀρχῇ",
+     "type": "office"
+    },
+    {
+     "term": "Παρὰ Μαξίμου",
+     "type": "formula"
+    },
+    {
+     "term": "Παρὰ τοῦ πατρὸς",
+     "type": "formula"
+    },
+    {
+     "term": "Παρὰ τῶν θεῶν",
+     "type": "formula"
+    },
+    {
+     "term": "Μαξίμου",
+     "type": "name"
+    },
+    {
+     "term": "Σωκράτους",
+     "type": "name"
+    },
+    {
+     "term": "Λωρίου",
+     "type": "name"
+    },
+    {
+     "term": "Λανουβίῳ",
+     "type": "name"
+    },
+    {
+     "term": "Τούσκλοις",
+     "type": "name"
+    }
+   ],
+   "4": [
+    {
+     "term": "Σωκράτους",
+     "type": "name"
+    },
+    {
+     "term": "Μαξίμου",
+     "type": "name"
+    },
+    {
+     "term": "Ἀπολλώνιον",
+     "type": "name"
+    },
+    {
+     "term": "Ῥούστικον",
+     "type": "name"
+    },
+    {
+     "term": "Μάξιμον",
+     "type": "name"
+    },
+    {
+     "term": "Βενεδίκτης",
+     "type": "name"
+    },
+    {
+     "term": "Θεοδότου",
+     "type": "name"
+    },
+    {
+     "term": "Ῥουστίκῳ",
+     "type": "name"
+    },
+    {
+     "term": "Λωρίου",
+     "type": "name"
+    },
+    {
+     "term": "Λανουβίῳ",
+     "type": "name"
+    },
+    {
+     "term": "Τούσκλοις",
+     "type": "name"
+    },
+    {
+     "term": "Καιήτῃ",
+     "type": "name"
+    },
+    {
+     "term": "Κουάδοις",
+     "type": "name"
+    },
+    {
+     "term": "Γρανούᾳ",
+     "type": "name"
+    },
+    {
+     "term": "Παρὰ τῶν θεῶν",
+     "type": "formula"
+    },
+    {
+     "term": "ἕως ἱδρῶτος",
+     "type": "formula"
+    },
+    {
+     "term": "θεῶν βοηθῶν καὶ τύχης δεῖται",
+     "type": "formula"
+    }
+   ],
+   "5": [
+    {
+     "term": "φιλοσοφούντων",
+     "type": "concept"
+    },
+    {
+     "term": "τιμητικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "εὐόμιλον",
+     "type": "concept"
+    },
+    {
+     "term": "εὔχαρι",
+     "type": "concept"
+    },
+    {
+     "term": "ἰδίου σώματος ἐπιμελητικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "φιλόζωος",
+     "type": "concept"
+    },
+    {
+     "term": "καλλωπισμὸν",
+     "type": "concept"
+    },
+    {
+     "term": "παραχωρητικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "ἀβασκάνως",
+     "type": "concept"
+    },
+    {
+     "term": "πάτρια",
+     "type": "concept"
+    },
+    {
+     "term": "εὐμετακίνητον",
+     "type": "concept"
+    },
+    {
+     "term": "ῥιπταστικόν",
+     "type": "concept"
+    },
+    {
+     "term": "κεφαλαλγίας",
+     "type": "concept"
+    },
+    {
+     "term": "ἔμφρον",
+     "type": "concept"
+    },
+    {
+     "term": "μεμετρημένον",
+     "type": "concept"
+    },
+    {
+     "term": "ἀωρὶ λούστης",
+     "type": "concept"
+    },
+    {
+     "term": "φιλοικοδόμος",
+     "type": "concept"
+    },
+    {
+     "term": "ἀπηνὲς",
+     "type": "concept"
+    },
+    {
+     "term": "ἀδυσώπητον",
+     "type": "concept"
+    },
+    {
+     "term": "λάβρον",
+     "type": "concept"
+    },
+    {
+     "term": "ἀταράχως",
+     "type": "concept"
+    },
+    {
+     "term": "τεταγμένως",
+     "type": "concept"
+    },
+    {
+     "term": "ἐρρωμένως",
+     "type": "concept"
+    },
+    {
+     "term": "συμφώνως",
+     "type": "concept"
+    },
+    {
+     "term": "ἰσχύειν",
+     "type": "concept"
+    },
+    {
+     "term": "ἐγκαρτερεῖν",
+     "type": "concept"
+    },
+    {
+     "term": "ἐννήφειν",
+     "type": "concept"
+    },
+    {
+     "term": "ἄρχοντι",
+     "type": "office"
+    },
+    {
+     "term": "πατρὶ",
+     "type": "office"
+    },
+    {
+     "term": "αὐλῇ",
+     "type": "office"
+    },
+    {
+     "term": "δορυφορήσεων",
+     "type": "office"
+    },
+    {
+     "term": "ἰδιώτου",
+     "type": "office"
+    },
+    {
+     "term": "ἡγεμονικῶς",
+     "type": "office"
+    },
+    {
+     "term": "τροφέας",
+     "type": "office"
+    },
+    {
+     "term": "ἀξιώματι",
+     "type": "office"
+    },
+    {
+     "term": "ῥητορικῇ",
+     "type": "office"
+    },
+    {
+     "term": "ποιητικῇ",
+     "type": "office"
+    },
+    {
+     "term": "Παρὰ τῶν θεῶν",
+     "type": "formula"
+    },
+    {
+     "term": "τῶν θεῶν εὐποιία",
+     "type": "formula"
+    },
+    {
+     "term": "θεῶν βοηθῶν καὶ τύχης δεῖται",
+     "type": "formula"
+    },
+    {
+     "term": "Σωκράτους",
+     "type": "name"
+    },
+    {
+     "term": "Μαξίμου",
+     "type": "name"
+    },
+    {
+     "term": "Μάξιμου",
+     "type": "name"
+    },
+    {
+     "term": "Ἀπολλώνιον",
+     "type": "name"
+    },
+    {
+     "term": "Ῥούστικον",
+     "type": "name"
+    },
+    {
+     "term": "Βενεδίκτης",
+     "type": "name"
+    },
+    {
+     "term": "Θεοδότου",
+     "type": "name"
+    },
+    {
+     "term": "Ῥουστίκῳ",
+     "type": "name"
+    },
+    {
+     "term": "Λωρίου",
+     "type": "name"
+    },
+    {
+     "term": "Λανουβίῳ",
+     "type": "name"
+    },
+    {
+     "term": "Τούσκλοις",
+     "type": "name"
+    },
+    {
+     "term": "Καιήτῃ",
+     "type": "name"
+    },
+    {
+     "term": "Κουάδοις",
+     "type": "name"
+    },
+    {
+     "term": "Γρανούᾳ",
+     "type": "name"
+    }
+   ],
+   "6": [
+    {
+     "term": "Σωκράτους",
+     "type": "name"
+    },
+    {
+     "term": "Μαξίμου",
+     "type": "name"
+    },
+    {
+     "term": "Μάξιμου",
+     "type": "name"
+    },
+    {
+     "term": "Ἀπολλώνιον",
+     "type": "name"
+    },
+    {
+     "term": "Ῥούστικον",
+     "type": "name"
+    },
+    {
+     "term": "Βενεδίκτης",
+     "type": "name"
+    },
+    {
+     "term": "Θεοδότου",
+     "type": "name"
+    },
+    {
+     "term": "Ῥουστίκῳ",
+     "type": "name"
+    },
+    {
+     "term": "Καιήτῃ",
+     "type": "name"
+    },
+    {
+     "term": "Κουάδοις",
+     "type": "name"
+    },
+    {
+     "term": "Γρανούᾳ",
+     "type": "name"
+    },
+    {
+     "term": "ἄρχοντι",
+     "type": "office"
+    },
+    {
+     "term": "πατρὶ",
+     "type": "office"
+    },
+    {
+     "term": "αὐλῇ",
+     "type": "office"
+    },
+    {
+     "term": "ἀξιώματι",
+     "type": "office"
+    },
+    {
+     "term": "τροφέας",
+     "type": "office"
+    },
+    {
+     "term": "κατὰ φύσιν βίου",
+     "type": "concept"
+    },
+    {
+     "term": "κατὰ φύσιν ζῆν",
+     "type": "concept"
+    },
+    {
+     "term": "ψυχὴν ἄρτιον καὶ ἀήττητον",
+     "type": "concept"
+    },
+    {
+     "term": "ἰσχύειν",
+     "type": "concept"
+    },
+    {
+     "term": "ἐγκαρτερεῖν",
+     "type": "concept"
+    },
+    {
+     "term": "ἐννήφειν",
+     "type": "concept"
+    },
+    {
+     "term": "ἀπέχεσθαι",
+     "type": "concept"
+    },
+    {
+     "term": "ἀπολαύειν",
+     "type": "concept"
+    },
+    {
+     "term": "τεταγμένως",
+     "type": "concept"
+    },
+    {
+     "term": "ἐρρωμένως",
+     "type": "concept"
+    },
+    {
+     "term": "συμφώνως ἑαυτοῖς",
+     "type": "concept"
+    },
+    {
+     "term": "Παρὰ τῶν θεῶν",
+     "type": "formula"
+    },
+    {
+     "term": "τῶν θεῶν δὲ εὐποιία",
+     "type": "formula"
+    },
+    {
+     "term": "πάντα γὰρ ταῦτα ʽθεῶν βοηθῶν καὶ τύχης δεῖται.ʼ",
+     "type": "formula"
+    }
+   ],
+   "7": [
+    {
+     "term": "κατὰ φύσιν βίου",
+     "type": "concept"
+    },
+    {
+     "term": "κατὰ φύσιν ζῆν",
+     "type": "concept"
+    },
+    {
+     "term": "ἐπιμέλειαν ἐμαυτοῦ",
+     "type": "concept"
+    },
+    {
+     "term": "ἤθους",
+     "type": "concept"
+    },
+    {
+     "term": "τιμῇ καὶ στοργῇ",
+     "type": "concept"
+    },
+    {
+     "term": "σωμάτιον διάστροφα",
+     "type": "concept"
+    },
+    {
+     "term": "ῥητορικῇ",
+     "type": "concept"
+    },
+    {
+     "term": "ποιητικῇ",
+     "type": "concept"
+    },
+    {
+     "term": "ἐπιτηδεύμασιν",
+     "type": "concept"
+    },
+    {
+     "term": "θεοῖς",
+     "type": "concept"
+    },
+    {
+     "term": "διαδόσεσι",
+     "type": "concept"
+    },
+    {
+     "term": "συλλήψεσι",
+     "type": "concept"
+    },
+    {
+     "term": "ἐπιπνοίαις",
+     "type": "concept"
+    },
+    {
+     "term": "αἰτίαν",
+     "type": "concept"
+    },
+    {
+     "term": "ὑπομνήσεις",
+     "type": "concept"
+    },
+    {
+     "term": "διδασκαλίας",
+     "type": "concept"
+    },
+    {
+     "term": "σῶμα",
+     "type": "concept"
+    },
+    {
+     "term": "βίῳ",
+     "type": "concept"
+    },
+    {
+     "term": "ἐρωτικοῖς πάθεσι",
+     "type": "concept"
+    },
+    {
+     "term": "ὑγιᾶναι",
+     "type": "concept"
+    },
+    {
+     "term": "πενομένῳ",
+     "type": "concept"
+    },
+    {
+     "term": "χρήματα",
+     "type": "concept"
+    },
+    {
+     "term": "πειθήνιον",
+     "type": "concept"
+    },
+    {
+     "term": "φιλόστοργον",
+     "type": "concept"
+    },
+    {
+     "term": "ἀφελῆ",
+     "type": "concept"
+    },
+    {
+     "term": "ὀνειράτων",
+     "type": "concept"
+    },
+    {
+     "term": "βοηθήματα",
+     "type": "concept"
+    },
+    {
+     "term": "φιλοσοφίας",
+     "type": "concept"
+    },
+    {
+     "term": "σοφιστὴν",
+     "type": "concept"
+    },
+    {
+     "term": "μετεωρολογικὰ",
+     "type": "concept"
+    },
+    {
+     "term": "ἀξιώματι",
+     "type": "office"
+    },
+    {
+     "term": "τροφέας",
+     "type": "office"
+    },
+    {
+     "term": "θεῶν βοηθῶν καὶ τύχης δεῖται",
+     "type": "formula"
+    },
+    {
+     "term": "Ἀπολλώνιον",
+     "type": "name"
+    },
+    {
+     "term": "Ῥούστικον",
+     "type": "name"
+    },
+    {
+     "term": "Μάξιμον",
+     "type": "name"
+    },
+    {
+     "term": "Βενεδίκτης",
+     "type": "name"
+    },
+    {
+     "term": "Θεοδότου",
+     "type": "name"
+    },
+    {
+     "term": "Ῥουστίκῳ",
+     "type": "name"
+    },
+    {
+     "term": "Καιήτῃ",
+     "type": "name"
+    },
+    {
+     "term": "Κουάδοις",
+     "type": "name"
+    },
+    {
+     "term": "Γρανούᾳ",
+     "type": "name"
+    }
+   ]
+  },
+  "c": {
+   "0": [],
+   "1": [],
+   "2": [
+    {
+     "term": "ἀπάθεια",
+     "type": "concept"
+    },
+    {
+     "term": "φιλοστοργία",
+     "type": "concept"
+    },
+    {
+     "term": "εὔφημον",
+     "type": "concept"
+    },
+    {
+     "term": "ἀνεπίπληκτον",
+     "type": "concept"
+    },
+    {
+     "term": "σόλοικόν",
+     "type": "concept"
+    },
+    {
+     "term": "ἀπηχὲς",
+     "type": "concept"
+    },
+    {
+     "term": "ἐπιδεξίως",
+     "type": "concept"
+    },
+    {
+     "term": "τυραννικὴ βασκανία",
+     "type": "concept"
+    },
+    {
+     "term": "ποικιλία",
+     "type": "concept"
+    },
+    {
+     "term": "ὑπόκρισις",
+     "type": "concept"
+    },
+    {
+     "term": "ἀστοργότεροί",
+     "type": "concept"
+    },
+    {
+     "term": "ἄσχολός",
+     "type": "concept"
+    },
+    {
+     "term": "φιλοίκειον",
+     "type": "concept"
+    },
+    {
+     "term": "φιλάληθες",
+     "type": "concept"
+    },
+    {
+     "term": "φιλοδίκαιον",
+     "type": "concept"
+    },
+    {
+     "term": "ἰσονόμου πολιτεία",
+     "type": "concept"
+    },
+    {
+     "term": "ἡγεμονία",
+     "type": "concept"
+    },
+    {
+     "term": "ἐλευθερία",
+     "type": "concept"
+    },
+    {
+     "term": "ὁμαλὲς",
+     "type": "concept"
+    },
+    {
+     "term": "ὁμότονον",
+     "type": "concept"
+    },
+    {
+     "term": "εὐποιητικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "εὐμετάδοτον",
+     "type": "concept"
+    },
+    {
+     "term": "εὔελπι",
+     "type": "concept"
+    },
+    {
+     "term": "πιστευτικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "ἀνεπίκρυπτον",
+     "type": "concept"
+    },
+    {
+     "term": "καταγνώσεως",
+     "type": "concept"
+    },
+    {
+     "term": "στοχασμός",
+     "type": "concept"
+    },
+    {
+     "term": "κρατεῖν ἑαυτοῦ",
+     "type": "concept"
+    },
+    {
+     "term": "περίφορον",
+     "type": "concept"
+    },
+    {
+     "term": "εὐθυμία",
+     "type": "concept"
+    },
+    {
+     "term": "νόσος",
+     "type": "concept"
+    },
+    {
+     "term": "εὔκρατος",
+     "type": "concept"
+    },
+    {
+     "term": "μειλίχιον",
+     "type": "concept"
+    },
+    {
+     "term": "γεραρόν",
+     "type": "concept"
+    },
+    {
+     "term": "συγγνώμη",
+     "type": "concept"
+    },
+    {
+     "term": "ἀψευδής",
+     "type": "concept"
+    },
+    {
+     "term": "ἀδιαστρόφου",
+     "type": "concept"
+    },
+    {
+     "term": "ἔμπειρος",
+     "type": "concept"
+    },
+    {
+     "term": "ἐνέργεια",
+     "type": "concept"
+    },
+    {
+     "term": "ἀνέσις",
+     "type": "concept"
+    },
+    {
+     "term": "φιλόπονος",
+     "type": "concept"
+    },
+    {
+     "term": "ἐνδελεχής",
+     "type": "concept"
+    },
+    {
+     "term": "κοινωφελής",
+     "type": "concept"
+    },
+    {
+     "term": "ἀπονέμημα",
+     "type": "concept"
+    },
+    {
+     "term": "ἀκουστικός",
+     "type": "concept"
+    },
+    {
+     "term": "ἔμπειρος",
+     "type": "concept"
+    },
+    {
+     "term": "προνοία",
+     "type": "concept"
+    },
+    {
+     "term": "φυλακτικός",
+     "type": "concept"
+    },
+    {
+     "term": "ταμίευσις",
+     "type": "concept"
+    },
+    {
+     "term": "ἀναγκαῖος",
+     "type": "concept"
+    },
+    {
+     "term": "δεισιδαιμονία",
+     "type": "concept"
+    },
+    {
+     "term": "δημοκοπία",
+     "type": "concept"
+    },
+    {
+     "term": "ἀρέσκευτικός",
+     "type": "concept"
+    },
+    {
+     "term": "ὀχλοχαρής",
+     "type": "concept"
+    },
+    {
+     "term": "νῆφος",
+     "type": "concept"
+    },
+    {
+     "term": "βέβαιος",
+     "type": "concept"
+    },
+    {
+     "term": "ἀπειρόκαλος",
+     "type": "concept"
+    },
+    {
+     "term": "καινοτόμος",
+     "type": "concept"
+    },
+    {
+     "term": "χρηστικός",
+     "type": "concept"
+    },
+    {
+     "term": "ἄτυφος",
+     "type": "concept"
+    },
+    {
+     "term": "ἀπροφασίστως",
+     "type": "concept"
+    },
+    {
+     "term": "ἀνήρ πέπειρος",
+     "type": "concept"
+    },
+    {
+     "term": "τέλειος",
+     "type": "concept"
+    },
+    {
+     "term": "ἀκολάκευτος",
+     "type": "concept"
+    },
+    {
+     "term": "τιμητικός",
+     "type": "concept"
+    },
+    {
+     "term": "φιλόσοφος",
+     "type": "concept"
+    },
+    {
+     "term": "εὐόμιλος",
+     "type": "concept"
+    },
+    {
+     "term": "εὔχαρι",
+     "type": "concept"
+    },
+    {
+     "term": "σῶμα",
+     "type": "concept"
+    },
+    {
+     "term": "ἐπιμέλεια",
+     "type": "concept"
+    },
+    {
+     "term": "φιλόζωος",
+     "type": "concept"
+    },
+    {
+     "term": "καλλωπισμός",
+     "type": "concept"
+    },
+    {
+     "term": "ὀλιγώρως",
+     "type": "concept"
+    },
+    {
+     "term": "παραχωρητικός",
+     "type": "concept"
+    },
+    {
+     "term": "ἀβασκάνως",
+     "type": "concept"
+    },
+    {
+     "term": "φραστική",
+     "type": "concept"
+    },
+    {
+     "term": "ἱστορία",
+     "type": "concept"
+    },
+    {
+     "term": "νόμος",
+     "type": "concept"
+    },
+    {
+     "term": "ἦθος",
+     "type": "concept"
+    },
+    {
+     "term": "συσπουδαστικός",
+     "type": "concept"
+    },
+    {
+     "term": "προτερήματα",
+     "type": "concept"
+    },
+    {
+     "term": "εὐδοκιμία",
+     "type": "concept"
+    },
+    {
+     "term": "πατρίς",
+     "type": "concept"
+    },
+    {
+     "term": "μηχανή",
+     "type": "concept"
+    },
+    {
+     "term": "ῥιπταστικός",
+     "type": "concept"
+    },
+    {
+     "term": "ἐνδιατριπτικός",
+     "type": "concept"
+    },
+    {
+     "term": "κεφαλαλγία",
+     "type": "concept"
+    },
+    {
+     "term": "νεαρός",
+     "type": "concept"
+    },
+    {
+     "term": "ἀκμαῖος",
+     "type": "concept"
+    },
+    {
+     "term": "ἄπορρητα",
+     "type": "concept"
+    },
+    {
+     "term": "ἔμφρων",
+     "type": "concept"
+    },
+    {
+     "term": "μετρία",
+     "type": "concept"
+    },
+    {
+     "term": "θεωρία",
+     "type": "concept"
+    },
+    {
+     "term": "ἔργον",
+     "type": "concept"
+    },
+    {
+     "term": "διανομή",
+     "type": "concept"
+    },
+    {
+     "term": "δέον",
+     "type": "concept"
+    },
+    {
+     "term": "εὐδοξία",
+     "type": "concept"
+    },
+    {
+     "term": "λουστής",
+     "type": "concept"
+    },
+    {
+     "term": "φιλοικοδόμος",
+     "type": "concept"
+    },
+    {
+     "term": "ἐδωδάς",
+     "type": "concept"
+    },
+    {
+     "term": "ἑσθῆς",
+     "type": "concept"
+    },
+    {
+     "term": "χρόα",
+     "type": "concept"
+    },
+    {
+     "term": "ὥρα",
+     "type": "concept"
+    },
+    {
+     "term": "Λωρίου",
+     "type": "name"
+    },
+    {
+     "term": "Λανουβίῳ",
+     "type": "name"
+    },
+    {
+     "term": "Τούσκλοις",
+     "type": "name"
+    },
+    {
+     "term": "Ἀλεξάνδρου τοῦ γραμματικοῦ",
+     "type": "name"
+    },
+    {
+     "term": "Ἀλεξάνδρου τοῦ Πλατωνικοῦ",
+     "type": "name"
+    },
+    {
+     "term": "Φρόντωνος",
+     "type": "name"
+    },
+    {
+     "term": "Κατούλου",
+     "type": "name"
+    },
+    {
+     "term": "Σεουήρου",
+     "type": "name"
+    },
+    {
+     "term": "Θρασέαν",
+     "type": "name"
+    },
+    {
+     "term": "Ἑλβίδιον",
+     "type": "name"
+    },
+    {
+     "term": "Κάτωνα",
+     "type": "name"
+    },
+    {
+     "term": "Δίωνα",
+     "type": "name"
+    },
+    {
+     "term": "Βροῦτον",
+     "type": "name"
+    },
+    {
+     "term": "Μαξίμου",
+     "type": "name"
+    }
+   ],
+   "3": [
+    {
+     "term": "τὸ ὁμαλὲς",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ ὁμότονον",
+     "type": "concept"
+    },
+    {
+     "term": "τῇ τιμῇ",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ εὐποιητικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ εὐμετάδοτον",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ εὔελπι",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ πιστευτικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "τοῦ ὑπὸ τῶν φίλων φιλεῖσθαι",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ ἀνεπίκρυπτον",
+     "type": "concept"
+    },
+    {
+     "term": "τοῖς καταγνώσεως ὑπ’ αὐτοῦ τυγχάνοντας",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ μὴ δεῖσθαι στοχασμοῦ",
+     "type": "concept"
+    },
+    {
+     "term": "τοὺς φίλους αὐτοῦ",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ κρατεῖν ἑαυτοῦ",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ εὔθυμον",
+     "type": "concept"
+    },
+    {
+     "term": "τὰς ἄλλαις περιστάσεσι",
+     "type": "concept"
+    },
+    {
+     "term": "ταῖς νόσοις",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ εὔκρατον τοῦ ἤθους",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ μειλίχιον",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ γεραρόν",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ οὐ σχετλίως κατεργαστικὸν τῶν προκειμένων",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ πάντας αὐτῷ πιστεύειν",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ ἀθαύμαστον",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ ἀνέκπληκτον",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ μηδαμοῦ ἐπειγόμενον",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ εὐεργετικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ συγγνωμονικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ ἀψευδές",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ ἀδιαστρόφου μᾶλλον ἢ διορθουμένου φαντασίαν παρέχειν",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ εὐχαριεντίζεσθαι",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ ἥμερον",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ μενετικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "τὰς ἐξητασμένως κριθέντων",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ ἀκενόδοξον",
+     "type": "concept"
+    },
+    {
+     "term": "τὰς δοκούσας τιμάς",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ φιλόπονον",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ ἐνδελεχές",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ ἀκουστικὸν τῶν ἐχόντων τι κοινωφελὲς εἰσφέρειν",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ ἀπαρατρέπτως τοῦ κατ’ ἀξίαν ἀπονεμητικὸν ἑκάστῳ",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ ἔμπειρον",
+     "type": "concept"
+    },
+    {
+     "term": "ποῦ μὲν χρεία ἐντάσεως",
+     "type": "concept"
+    },
+    {
+     "term": "ποῦ δὲ ἀνέσεως",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ παῦσαι τὰ περὶ τοὺς ἔρωτας τῶν μειρακίων",
+     "type": "concept"
+    },
+    {
+     "term": "ἡ κοινονοημοσύνη",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ ἐφεῖσθαι τοῖς φίλοις",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ ζητητικὸν ἀκριβῶς ἐν τοῖς συμβουλίοις",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ διατηρητικὸν τῶν φίλων",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ αὔταρκες ἐν παντὶ",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ φαιδρόν",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ πόρρωθεν προνοητικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "τῶν ἐλαχίστων προδιοικητικὸν ἀτραγῴδως",
+     "type": "concept"
+    },
+    {
+     "term": "τὰς ἐπιβοήσεις καὶ πᾶσαν κολακείαν ἐπ’ αὐτοῦ συσταλῆναν",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ φυλακτικὸν ἀεὶ τῶν ἀναγκαίων τῇ ἀρχῇ",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ ταμιευτικὸν τῆς χορηγίας",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ ὑπομενετικὸν τῆς ἐπὶ τῶν τοιούτων τινῶν καταιτιάσεως",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ μήτε περὶ θεοὺς δεισίδαιμον",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ μήτε περὶ ἀνθρώπους δημοκοπικὸν ἢ ἀρεσκευτικὸν ἢ ὀχλοχαρές",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ τοῖς εἰς εὐμάρειαν βίου φέρουσί τι",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ μηδὲ ἄν τινα εἰπεῖν μήτε ὅτι σοφιστὴς μήτε ὅτι οὐερνάκλος μήτε ὅτι σχολαστικός",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ τιμητικὸν τῶν ἀληθῶς φιλοσοφούντων",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ εὐόμιλον",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ εὔχαρι",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ τοῦ ἰδίου σώματος ἐπιμελητικὸν ἐμμέτρως",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ παραχωρητικὸν ἀβασκάνως τοῖς δύναμίν τινα κεκτημένοις",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ συσπουδαστικὸν αὐτοῖς",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ μὴ εὐμετακίνητον",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ ῥιπταστικόν",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ ἐνδιατριπτικόν τοῖς αὐτοῖς τόποις καὶ πράγμασι",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ μετὰ τοὺς παροξυσμοὺς τῆς κεφαλαλγίας νεαρὸν εὐθὺς καὶ ἀκμαῖον",
+     "type": "concept"
+    },
+    {
+     "term": "τὰ συνήθη ἔργα",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ μὴ εἶναι αὐτῷ πολλὰ τὰ ἀπόρρητα",
+     "type": "concept"
+    },
+    {
+     "term": "τὰ ὑπὲρ τῶν κοινῶν μόνων",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ ἔμφρον",
+     "type": "concept"
+    },
+    {
+     "term": "τὸ μεμετρημένον",
+     "type": "concept"
+    },
+    {
+     "term": "ἐν τε θεωριῶν ἐπιτελέσει",
+     "type": "concept"
+    },
+    {
+     "term": "καὶ ἔργων κατασκευαῖς",
+     "type": "concept"
+    },
+    {
+     "term": "καὶ διανομαῖς",
+     "type": "concept"
+    },
+    {
+     "term": "καὶ τοῖς τοιούτοις",
+     "type": "concept"
+    },
+    {
+     "term": "ὅ ἐστιν ἀνθρώπου πρὸς αὐτὸ τὸ δέον πραχθῆναι δεδορκότος",
+     "type": "concept"
+    },
+    {
+     "term": "οὐ πρὸς τὴν ἐπὶ τοῖς πραχθεῖσιν εὐδοξίαν",
+     "type": "concept"
+    },
+    {
+     "term": "Μαξίμου",
+     "type": "name"
+    },
+    {
+     "term": "Λωρίου",
+     "type": "name"
+    },
+    {
+     "term": "Λανουβίῳ",
+     "type": "name"
+    },
+    {
+     "term": "Τούσκλοις",
+     "type": "name"
+    },
+    {
+     "term": "Σωκράτους",
+     "type": "name"
+    }
+   ],
+   "4": [],
+   "5": [
+    {
+     "term": "τιμητικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "ἀληθῶς φιλοσοφούντων",
+     "type": "concept"
+    },
+    {
+     "term": "εὐόμιλον",
+     "type": "concept"
+    },
+    {
+     "term": "εὔχαρι",
+     "type": "concept"
+    },
+    {
+     "term": "τοῦ ἰδίου σώματος ἐπιμελητικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "ἰατρικῆς",
+     "type": "concept"
+    },
+    {
+     "term": "φαρμάκων",
+     "type": "concept"
+    },
+    {
+     "term": "ἐπιθεμάτων",
+     "type": "concept"
+    },
+    {
+     "term": "παραχωρητικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "φραστικὴν",
+     "type": "concept"
+    },
+    {
+     "term": "ἱστορίας νόμων",
+     "type": "concept"
+    },
+    {
+     "term": "ἐθῶν",
+     "type": "concept"
+    },
+    {
+     "term": "συσπουδαστικὸν",
+     "type": "concept"
+    },
+    {
+     "term": "προτερήματα",
+     "type": "concept"
+    },
+    {
+     "term": "πάτρια",
+     "type": "concept"
+    },
+    {
+     "term": "εὐμετακίνητον",
+     "type": "concept"
+    },
+    {
+     "term": "ῥιπταστικόν",
+     "type": "concept"
+    },
+    {
+     "term": "ἐνδιατριπτικόν",
+     "type": "concept"
+    },
+    {
+     "term": "παροξυσμοὺς τῆς κεφαλαλγίας",
+     "type": "concept"
+    },
+    {
+     "term": "νεαρὸν εὐθὺς καὶ ἀκμαῖον",
+     "type": "concept"
+    },
+    {
+     "term": "ἀπόρρητα",
+     "type": "concept"
+    },
+    {
+     "term": "ἔμφρον",
+     "type": "concept"
+    },
+    {
+     "term": "μεμετρημένον",
+     "type": "concept"
+    },
+    {
+     "term": "θεωριῶν",
+     "type": "concept"
+    },
+    {
+     "term": "ἔργων κατασκευαῖς",
+     "type": "concept"
+    },
+    {
+     "term": "διανομαῖς",
+     "type": "concept"
+    },
+    {
+     "term": "ἀπὸ Λωρίου στολὴ",
+     "type": "name"
+    },
+    {
+     "term": "Λανουβίῳ",
+     "type": "name"
+    },
+    {
+     "term": "Τούσκλοις",
+     "type": "name"
+    },
+    {
+     "term": "Σωκράτους",
+     "type": "name"
+    },
+    {
+     "term": "θεῶν",
+     "type": "name"
+    },
+    {
+     "term": "πάππους",
+     "type": "name"
+    },
+    {
+     "term": "γονέας",
+     "type": "name"
+    },
+    {
+     "term": "ἀδελφήν",
+     "type": "name"
+    },
+    {
+     "term": "διδασκάλους",
+     "type": "name"
+    },
+    {
+     "term": "οἰκείους",
+     "type": "name"
+    },
+    {
+     "term": "συγγενεῖς",
+     "type": "name"
+    },
+    {
+     "term": "φίλους",
+     "type": "name"
+    },
+    {
+     "term": "Καιήτῃ",
+     "type": "name"
+    },
+    {
+     "term": "Κουάδοις",
+     "type": "name"
+    },
+    {
+     "term": "Γρανούᾳ",
+     "type": "name"
+    },
+    {
+     "term": "Ἀπολλώνιον",
+     "type": "name"
+    },
+    {
+     "term": "Ῥούστικον",
+     "type": "name"
+    },
+    {
+     "term": "Μάξιμον",
+     "type": "name"
+    }
+   ],
+   "6": [
+    {
+     "term": "θεῶν",
+     "type": "name"
+    },
+    {
+     "term": "Σωκράτους",
+     "type": "name"
+    },
+    {
+     "term": "νόσῳ",
+     "type": "name"
+    },
+    {
+     "term": "Μαξίμου",
+     "type": "name"
+    },
+    {
+     "term": "θεῶν",
+     "type": "name"
+    },
+    {
+     "term": "Απολλώνιον",
+     "type": "name"
+    },
+    {
+     "term": "Ῥούστικον",
+     "type": "name"
+    },
+    {
+     "term": "Μάξιμον",
+     "type": "name"
+    },
+    {
+     "term": "Βενεδίκτης",
+     "type": "name"
+    },
+    {
+     "term": "Θεοδότου",
+     "type": "name"
+    },
+    {
+     "term": "Ῥουστίκῳ",
+     "type": "name"
+    },
+    {
+     "term": "Καιήτῃ",
+     "type": "name"
+    },
+    {
+     "term": "Κουάδοις",
+     "type": "name"
+    },
+    {
+     "term": "Γρανούᾳ",
+     "type": "name"
+    }
+   ],
+   "7": [
+    {
+     "term": "ἐπιμέλειαν",
+     "type": "concept"
+    },
+    {
+     "term": "στοργῇ",
+     "type": "concept"
+    },
+    {
+     "term": "ῥητορικῇ",
+     "type": "concept"
+    },
+    {
+     "term": "ποιητικῇ",
+     "type": "concept"
+    },
+    {
+     "term": "ἐπιτηδεύμασιν",
+     "type": "concept"
+    },
+    {
+     "term": "ἀξιώματι",
+     "type": "office"
+    },
+    {
+     "term": "θεοῖς",
+     "type": "formula"
+    },
+    {
+     "term": "τῶν θεῶν",
+     "type": "formula"
+    },
+    {
+     "term": "Ἀπολλώνιον",
+     "type": "name"
+    },
+    {
+     "term": "Ῥούστικον",
+     "type": "name"
+    },
+    {
+     "term": "Μάξιμον",
+     "type": "name"
+    },
+    {
+     "term": "κατὰ φύσιν βίου",
+     "type": "concept"
+    },
+    {
+     "term": "θεῶν ὑπομνήσεις",
+     "type": "formula"
+    },
+    {
+     "term": "Βενεδίκτης",
+     "type": "name"
+    },
+    {
+     "term": "Θεοδότου",
+     "type": "name"
+    },
+    {
+     "term": "Ῥουστίκῳ",
+     "type": "name"
+    },
+    {
+     "term": "Καιήτῃ",
+     "type": "name"
+    },
+    {
+     "term": "φιλοσοφίας",
+     "type": "concept"
+    },
+    {
+     "term": "θεῶν βοηθῶν",
+     "type": "formula"
+    },
+    {
+     "term": "Κουάδοις",
+     "type": "name"
+    },
+    {
+     "term": "Γρανούᾳ",
+     "type": "name"
+    }
+   ]
+  }
+ },
+ "selected": [
+  {
+   "key": [
+    "πατρι"
+   ],
+   "term": "πάτρια",
+   "type": "concept",
+   "models": 3,
+   "freq": 3,
+   "df": 2,
+   "score": 31.73205080756888
+  },
+  {
+   "key": [
+    "παππ"
+   ],
+   "term": "πάππους",
+   "type": "office",
+   "models": 2,
+   "freq": 3,
+   "df": 2,
+   "score": 21.73205080756888
+  },
+  {
+   "key": [
+    "αδελφ"
+   ],
+   "term": "ἀδελφήν",
+   "type": "office",
+   "models": 2,
+   "freq": 3,
+   "df": 3,
+   "score": 21.73205080756888
+  },
+  {
+   "key": [
+    "διδασκαλ"
+   ],
+   "term": "διδασκάλους",
+   "type": "office",
+   "models": 2,
+   "freq": 3,
+   "df": 3,
+   "score": 21.73205080756888
+  },
+  {
+   "key": [
+    "σωμα"
+   ],
+   "term": "σῶμα",
+   "type": "concept",
+   "models": 2,
+   "freq": 3,
+   "df": 2,
+   "score": 21.73205080756888
+  },
+  {
+   "key": [
+    "ρουστικ"
+   ],
+   "term": "Ῥούστικον",
+   "type": "name",
+   "models": 3,
+   "freq": 3,
+   "df": 2,
+   "score": 31.73205080756888
+  },
+  {
+   "key": [
+    "μαξιμ"
+   ],
+   "term": "Μαξίμου",
+   "type": "name",
+   "models": 3,
+   "freq": 3,
+   "df": 3,
+   "score": 31.73205080756888
+  },
+  {
+   "key": [
+    "θεων"
+   ],
+   "term": "θεῶν",
+   "type": "name",
+   "models": 2,
+   "freq": 4,
+   "df": 2,
+   "score": 22.0
+  }
+ ],
+ "votes": {
+  "a": {
+   "0": {
+    "rendering": "ancestral customs",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "1": {
+    "rendering": "grandfather",
+    "ambiguous": false,
+    "is_term": false
+   },
+   "2": {
+    "rendering": "sister",
+    "ambiguous": false,
+    "is_term": false
+   },
+   "3": {
+    "rendering": "teachers",
+    "ambiguous": false,
+    "is_term": false
+   },
+   "4": {
+    "rendering": "body (soma)",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "5": {
+    "rendering": "Rusticus",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "6": {
+    "rendering": "Maximus",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "7": {
+    "rendering": "gods",
+    "ambiguous": false,
+    "is_term": true
+   }
+  },
+  "b": {
+   "0": {
+    "rendering": "ancestral customs",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "1": {
+    "rendering": "grandfathers",
+    "ambiguous": false,
+    "is_term": false
+   },
+   "2": {
+    "rendering": "sister",
+    "ambiguous": false,
+    "is_term": false
+   },
+   "3": {
+    "rendering": "teachers",
+    "ambiguous": false,
+    "is_term": false
+   },
+   "4": {
+    "rendering": "body",
+    "ambiguous": false,
+    "is_term": false
+   },
+   "5": {
+    "rendering": "Rusticus",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "6": {
+    "rendering": "Maximus",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "7": {
+    "rendering": "gods",
+    "ambiguous": false,
+    "is_term": false
+   }
+  },
+  "c": {
+   "0": {
+    "rendering": "ancestral",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "1": {
+    "rendering": "grandfather",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "2": {
+    "rendering": "sister",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "3": {
+    "rendering": "teachers",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "4": {
+    "rendering": "body",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "5": {
+    "rendering": "Rusticus",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "6": {
+    "rendering": "Maximus",
+    "ambiguous": false,
+    "is_term": true
+   },
+   "7": {
+    "rendering": "the gods",
+    "ambiguous": false,
+    "is_term": true
+   }
+  }
+ },
+ "decisions": {
+  "0": {
+   "rendering": "ancestral customs",
+   "how": "vote 2/3",
+   "ambiguous": false
+  },
+  "1": {
+   "rendering": "",
+   "how": "dropped: majority judged it an ordinary word"
+  },
+  "2": {
+   "rendering": "",
+   "how": "dropped: majority judged it an ordinary word"
+  },
+  "3": {
+   "rendering": "",
+   "how": "dropped: majority judged it an ordinary word"
+  },
+  "4": {
+   "rendering": "body",
+   "how": "vote 3/3",
+   "ambiguous": false
+  },
+  "5": {
+   "rendering": "Rusticus",
+   "how": "vote 3/3",
+   "ambiguous": false,
+   "dual_use": false
+  },
+  "6": {
+   "rendering": "Maximus",
+   "how": "vote 3/3",
+   "ambiguous": false,
+   "dual_use": false
+  },
+  "7": {
+   "rendering": "gods",
+   "how": "vote 3/3",
+   "ambiguous": false,
+   "dual_use": true
+  }
+ },
+ "critic": {
+  "a": {
+   "0": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "4": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "5": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "6": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "7": {
+    "ok": false,
+    "better": "",
+    "why": "The term 'θεῶν' (gods) is a common noun/concept in this context, not a proper name."
+   }
+  },
+  "b": {
+   "0": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "4": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "5": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "6": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "7": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   }
+  },
+  "c": {
+   "0": {
+    "ok": false,
+    "better": "ancestral tradition(s)",
+    "why": "πάτρια in these contexts refers to the inherited customs or traditions of one's ancestors, not merely \"customs\"; a more precise rendering is \"ancestral tradition(s)\"."
+   },
+   "4": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "5": {
+    "ok": false,
+    "better": "Rusticus",
+    "why": "The established English form of the Greek name Ῥούστικον is \"Rusticus\" (without the final -n), following standard classical usage."
+   },
+   "6": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   },
+   "7": {
+    "ok": true,
+    "better": "",
+    "why": ""
+   }
+  }
+ },
+ "collisions_done": [],
+ "dual_use": {
+  "a": {
+   "5": [
+    true,
+    true
+   ],
+   "6": [
+    true,
+    true,
+    true
+   ],
+   "7": [
+    true,
+    true
+   ]
+  },
+  "b": {
+   "5": [
+    true,
+    true
+   ],
+   "6": [
+    true,
+    true,
+    true
+   ],
+   "7": [
+    false,
+    false
+   ]
+  },
+  "c": {
+   "5": [
+    true,
+    true
+   ],
+   "6": [
+    true,
+    true,
+    false
+   ],
+   "7": [
+    false,
+    false
+   ]
+  }
+ },
+ "conventions": {
+  "5": {
+   "old": "Rusticus",
+   "proposed": "Roustikon",
+   "accepted": false
+  },
+  "6": {
+   "old": "Maximus",
+   "proposed": "Maximou",
+   "accepted": false
+  },
+  "7": {
+   "old": "gods",
+   "proposed": "theon",
+   "accepted": false
+  }
+ }
+}

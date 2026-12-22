@@ -1,0 +1,28 @@
+{
+ "chunks": 64,
+ "pairwise": {
+  "vs works/_greek/pilot_tlg0562_medium": {
+   "tie": 98,
+   "win": 73,
+   "loss": 21
+  }
+ },
+ "review": {
+  "passed": 59,
+  "first_review_pass": 3,
+  "mech_hard": 0,
+  "dismissed_issues": 91,
+  "flagged": 5,
+  "open_issues_by_agreement": {
+   "2": 5,
+   "1": 4
+  }
+ },
+ "consensus": {
+  "vs works/_greek/pilot_tlg0562_medium": {
+   "tie": 24,
+   "win": 34,
+   "loss": 6
+  }
+ }
+}

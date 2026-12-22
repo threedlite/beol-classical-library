@@ -1,0 +1,196 @@
+# Built by the models (glossary.py); provenance in glossary_build.json. Do not hand-edit.
+source	key	target	accept	mode	type
+العمران	عمران	civilization	civilizati	soft	concept
+الملك	ملك	kingship / kingdom	kingsh;kingd	soft	concept
+الأمصار	امصار	metropolises	metropolis	soft	concept
+الصنائع	صنائع	arts	arts	soft	concept
+العصبيّة	عصبية	ʿaṣabiyya	asabiy	soft	concept
+السّلطان	سلطان	the sultan	sult	soft	office
+الدولة	دولة	state	state	soft	concept
+الصناعة	صناعة	art	art	hard	concept
+الدين	دين	religion	religi	hard	concept
+ملكة	ملكة	faculty	facul	soft	concept
+الملوك	ملوك	kings	kings	hard	office
+الترف	ترف	luxury	luxu	hard	concept
+الحضارة	حضارة	civilization (ḥaḍāra)	civilizati	soft	concept
+الخلافة	خلافة	caliphate	calipha	hard	office
+الملة	ملة	religion	religi	soft	concept
+السلف	سلف	predecessors (salaf)	predecesso	soft	concept
+البلاغة	بلاغة	eloquence	eloquen	soft	concept
+البداوة	بداوة	bedouinism	bedouini	hard	concept
+البيان	بيان	exposition	expositi	soft	concept
+الخلفاء	خلفاء	caliphs	calip	hard	office
+الخليفة	خليفة	caliph	cali	soft	office
+الوحي	وحي	revelation (waḥy)	revelati	hard	concept
+القاضي	قاضي	judge	judge	soft	office
+الكتابة	كتابة	writing	writi	hard	concept
+الرؤيا	رؤيا	vision (ruʾyā)	visi	hard	concept
+السحر	سحر	magic	magic	soft	concept
+رضي الله عنه	رضي له عنه	may God be pleased with him	may;god;pleas	count	formula
+الحضر	حضر	sedentary life	sedenta;life	soft	concept
+القبيل	قبيل	kinship group	kinsh;group	soft	concept
+الاستبداد	استبداد	arbitrary rule	arbitra;rule	soft	concept
+الدعة	دعة	ease	ease	hard	concept
+الضّروريّ	ضروري	necessary	necessa	hard	concept
+الحامية	حامية	garrison (al-ḥāmiyah)	garris	hard	concept
+العبارة	عبارة	expression	expressi	soft	concept
+المطابقة	مطابقة	correspondence (al-muṭābaqah)	corresponden	hard	concept
+الإجماع	اجماع	consensus (ijmāʿ)	consens	hard	concept
+عليه السّلام	عليه سلام	peace be upon him	peace;upon	count	formula
+الخيال	خيال	imagination (al-khayāl)	imaginati	hard	concept
+المعجزة	معجزة	miracle	mirac	hard	concept
+و الله سبحانه و تعالى أعلم	له سبحانه تعالي اعلم	and God, Glorified and Exalted, knows best	god;glorifi;exalt;knows;best	count	formula
+الأمراء	امراء	emirs	emirs	hard	office
+الرفه	رفه	affluence	affluen	hard	concept
+رحمه الله	رحمه له	may God have mercy on him	may;god;have;mercy	count	formula
+الطلسمات	طلسمات	talismans	talisma	hard	concept
+الأحكام الشّرعيّة	احكام شرعية	shari'a rulings	shar;rulin	hard	concept
+الخطيب	خطيب	Ibn al-Khaṭīb	ibn;khat	soft	office
+علم الكلام	علم كلام	scholastic theology	scholast;theolo	hard	concept
+الأسانيد	اسانيد	chains of transmission (asānīd)	chai;transmissi	hard	concept
+التعبير	تعبير	expression	expressi	hard	concept
+النفس	نفس	self	self	soft	concept
+الأحوال	احوال	conditions	conditio	hard	concept
+العهد	عهد	period	peri	soft	concept
+اللسان	لسان	speech	spee	soft	concept
+حال	حال	state	state	hard	concept
+العمّال	عمال	officials	officia	soft	office
+النفس الإنسانية	نفس انسانية	human soul (al-nafs al-insāniyya)	human;soul	hard	concept
+العقائد الإيمانية	عقائد ايمانية	tenets of faith	tene;faith	soft	concept
+النبؤة	نبؤة	prophethood (al-nubuwwa)	prophetho	hard	concept
+بالقوة	قوة	in potentiality	potentiali	soft	concept
+الوزراء	وزراء	viziers	vizie	hard	office
+النّعرة	نعرة	group zeal	group;zeal	hard	concept
+الحجابة	حجابة	chamberlainship	chamberlainsh	soft	office
+الإكسير	اكسير	elixir	elix	hard	concept
+الدول	دول	states	stat	soft	concept
+اللغة	لغة	language	langua	soft	concept
+الكماليّ	كمالي	perfective	perfecti	soft	concept
+الثّغر	ثغر	frontier post	fronti;post	soft	concept
+العلوم الشرعية	علوم شرعية	religious sciences	religio;scienc	hard	concept
+العصمة	عصمة	infallibility (ʿiṣma)	infallibili	hard	concept
+التضعيف	تضعيف	doubling	doubli	soft	concept
+طبيعة العمران	طبيعة عمران	the nature of civilization (ṭabīʿat al-ʿumrān)	natu;civilizati	hard	concept
+الحاجيّ	حاجي	requisite	requisi	soft	concept
+الحس المشترك	حس مشترك	common sense (al-ḥiss al-mushtarak)	comm;sense	hard	concept
+المغالبة	مغالبة	overpowering	overpoweri	hard	concept
+الأدلة العقلية	ادلة عقلية	rational proofs	ration;proo	hard	concept
+البديع	بديع	badīʿ (rhetorical embellishment) / al-Badīʿ (proper name)	badi;badi	soft	concept
+الممانعة	ممانعة	resistance	resistan	hard	concept
+المصنوع	مصنوع	artifact / artificial	artifa;artifici	soft	concept
+الفعل	فعل	action	acti	hard	concept
+رضي الله عنها	رضي له عنها	may God be pleased with her	may;god;pleas	count	formula
+الأبدال	ابدال	al-Abdāl	abdal	hard	concept
+الروح القلبي	روح قلبي	cardiac spirit	cardi;spir	hard	concept
+علم المعاني	علم معاني	the science of meanings (ʿilm al-maʿānī)	scien;meanin	hard	concept
+الإدراك	ادراك	perception	percepti	hard	concept
+المراتب السلطانية	مراتب سلطانية	Sultanic ranks (al-marātib al-sulṭāniyya)	sultan;ranks	hard	concept
+مصر	مصر	Egypt	egypt	soft	name
+العرب	عرب	the Arabs	arabs	soft	name
+المغرب	مغرب	al-Maghrib	maghr	hard	name
+الأندلس	اندلس	Al-Andalus	andal	hard	name
+عمر	عمر	ʿUmar	umar	soft	name
+الحسن	حسن	good	good	soft	name
+المشرق	مشرق	the East	east	hard	name
+القرآن	قران	al-Qurʾān	quran	soft	name
+التّرك	ترك	the Turks	turks	soft	name
+العجم	عجم	the non-Arabs	non;arabs	soft	name
+الشّام	شام	al-Shām	sham	hard	name
+إفريقية	افريقية	Ifriqiya	ifriqi	hard	name
+العبّاس	عباس	al-ʿAbbās	abbas	soft	name
+العراق	عراق	Iraq	iraq	hard	name
+المهدي	مهدي	al-Mahdī	mahdi	soft	name
+الصحابة	صحابة	the Companions	companio	hard	name
+الفرس	فرس	the Persians	persia	soft	name
+الروم	روم	the Romans	roma	hard	name
+فارس	ارس	Persia	pers	soft	name
+البربر	بربر	the Berbers	berbe	hard	name
+يزيد	يزيد	Yazīd	yazid	soft	name
+الأبواب	ابواب	the Gates / departments	gates;departmen	soft	name
+مضر	مضر	Muḍar	mudar	soft	name
+الحجاز	حجاز	al-Ḥijāz	hijaz	hard	name
+الرّشيد	رشيد	al-Rashīd	rash	soft	name
+الشّيعة	شيعة	al-Shīʿa	shia	hard	name
+بني العبّاس	ني عباس	Banī al-ʿAbbās	bani;abbas	hard	name
+السّند	سند	al-Sind / chain	sind;chain	soft	name
+المأمون	مامون	al-Maʾmūn	mamun	hard	name
+قريش	قريش	Quraysh	quray	hard	name
+معاوية	معاوية	Muʿāwiya	muawi	hard	name
+بني أميّة	ني امية	Banū Umayya	banu;umay	hard	name
+داود	داود	Dāwūd	dawud	hard	name
+الحاكم	حاكم	al-Ḥākim / the ruler	hakim;ruler	soft	name
+جعفر	جعفر	Jaʿfar	jafar	hard	name
+موسى	موسي	Mūsā	musa	hard	name
+فاس	اس	Fes	fes	soft	name
+إسرائيل	اسرائيل	Israel	isra	hard	name
+سيف	سيف	Sayf	sayf	soft	name
+زناتة	زناتة	Zanāta	zana	hard	name
+عبد الملك	عبد ملك	ʿAbd al-Malik	abd;malik	hard	name
+المنصور	منصور	al-Manṣūr	mans	soft	name
+المتصوفة	متصوفة	al-mutaṣawwifah	mutasawwif	soft	name
+بابل	ابل	Babylon	babyl	soft	name
+القيروان	قيروان	al-Qayrawān	qayraw	soft	name
+سليمان	سليمان	Sulaymān	sulaym	hard	name
+أبو بكر	ابو كر	Abū Bakr	abu;bakr	soft	name
+بغداد	غداد	Baghdad	baghd	soft	name
+خراسان	خراسان	Khurāsān	khuras	hard	name
+الحسين	حسين	al-Ḥusayn	husa	hard	name
+الكوفة	كوفة	al-Kūfa	kufa	hard	name
+صنهاجة	صنهاجة	Ṣanhāja	sanha	hard	name
+بيت المقدس	يت مقدس	Bayt al-Maqdis	bayt;maqd	hard	name
+المسعوديّ	مسعودي	al-Masʿūdī	masu	hard	name
+كسرى	سري	Kisrā	kisra	soft	name
+سعد	سعد	Saʿd	sad	soft	name
+أبي بكر	ابي كر	Abū Bakr	abu;bakr	hard	name
+حمير	حمير	Ḥimyar	himy	hard	name
+مسلمة	مسلمة	Maslama	masla	soft	name
+يعقوب	يعقوب	Yaʿqūb	yaqub	soft	name
+ابن الزّبير	ابن زبير	Ibn al-Zubayr	ibn;zuba	soft	name
+الدّيلم	ديلم	al-Daylam	dayl	hard	name
+العلويّة	علوية	the Alids	alids	soft	name
+بني إسرائيل	ني اسرائيل	the Children of Israel	childr;isra	soft	name
+القبط	قبط	the Copts	copts	soft	name
+جابر	جابر	Jābir	jabir	hard	name
+الحبشة	حبشة	Abyssinia	abyssin	hard	name
+يونان	يونان	the Greeks	gree	soft	name
+التّوراة	توراة	the Torah (al-Tawrāh)	torah	hard	name
+لمتونة	متونة	Lamtūna	lamtu	hard	name
+الدّولة العبّاسيّة	دولة عباسية	the Abbasid state	abbas;state	hard	name
+النّاصر	ناصر	al-Nāṣir	nasir	hard	name
+أحمد بن حنبل	احمد بن حنبل	Aḥmad ibn Hanbal	ahmad;ibn;hanb	hard	name
+سفيان	سفيان	Sufyān	sufy	soft	name
+الغزالي	غزالي	al-Ghazālī	ghaza	soft	name
+ملوك الطّوائف	ملوك طوائف	the Taifa kings	taifa;kings	hard	name
+القادسيّة	قادسية	al-Qādisiyyah	qadisiyy	hard	name
+القلعة	قلعة	al-Qalʿa	qala	soft	name
+الطبراني	طبراني	al-Ṭabarānī	tabara	hard	name
+ربيعة	ربيعة	Rabīʿa	rabia	hard	name
+السّلجوقيّة	سلجوقية	the Seljuqs	selju	hard	name
+الذهبي	ذهبي	Al-Dhahabī	dhaha	hard	name
+المهدية	مهدية	Al-Mahdiyya	mahdiy	soft	name
+بجاية	جاية	Bijāya	bija	hard	name
+النبط	نبط	the Nabataeans (Nabṭ)	nabataea	hard	name
+التّيه	تيه	al-Tīh	tih	soft	name
+بنو العبّاس	نو عباس	the Abbasids (Banu al-ʿAbbās)	abbasi	hard	name
+الزمخشري	زمخشري	al-Zamakhsharī	zamakhsha	hard	name
+ما وراء النّهر	ما راء نهر	mā warāʾ al-Nahr (Transoxiana)	wara;nahr	hard	name
+هرقل	هرقل	Heraclius (Hirakliūs)	heracli	hard	name
+النسائي	نسائي	al-Nasāʾī	nasai	hard	name
+يحيى بن معين	يحيي بن معين	Yaḥyā ibn Maʿīn	yahya;ibn;main	hard	name
+قرطبة	قرطبة	Qurṭuba	qurtu	hard	name
+خوارزم	خوارزم	Khwārizm	khwari	hard	name
+السّفّاح	سفاح	al-Saffāḥ	saff	hard	name
+عبد المطلب	عبد مطلب	ʿAbd al-Muṭṭalib	abd;muttal	hard	name
+عراق العجم	عراق عجم	ʿIrāq al-ʿAjam	iraq;ajam	hard	name
+العراقين	عراقين	al-ʿIrāqayn	iraqa	hard	name
+يثرب	يثرب	Yathrib	yathr	hard	name
+الكلدانيّين	كلدانيين	the Chaldeans	chaldea	hard	name
+الموحّدون	موحدون	the Muwaḥḥidūn	muwahhid	hard	name
+جعفر بن يحيى	جعفر بن يحيي	Jaʿfar ibn Yaḥyā	jafar;ibn;yahya	hard	name
+محمد بن الحنفية	محمد بن حنفية	Muḥammad ibn al-Ḥanafiyya	muhamm;ibn;hanafiy	hard	name
+ابن مالك	ابن مالك	Ibn Mālik	ibn;malik	hard	name
+يهوذا	يهوذا	Judah	judah	hard	name
+الطّرطوشيّ	طرطوشي	al-Ṭarṭūshī	tartus	hard	name
+ابن معين	ابن معين	Ibn Maʿīn	ibn;main	hard	name
+الثوري	ثوري	al-Thawrī	thaw	hard	name
+المقتدر	مقتدر	al-Muqtadir	muqtad	hard	name

@@ -1,0 +1,14 @@
+{
+  "title": "TITLE OF THE WORK",
+  "author": "AUTHOR",
+  "source_lang": "ar",
+  "source_lang_name": "Arabic",
+  "target_lang_name": "English",
+  "source": {
+    "adapter": "text",
+    "files": ["src/book1.txt"],
+    "heading_regex": "^CHAPTER [IVXLC]+$",
+    "notes": "Edition used, and why it is public domain."
+  },
+  "output_name": "translation.md"
+}

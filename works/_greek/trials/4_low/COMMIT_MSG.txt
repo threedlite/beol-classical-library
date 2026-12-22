@@ -1,0 +1,9 @@
+Add kit-eng1 machine translation: Meditations (Marcus Aurelius)
+
+urn:cts:greekLit:tlg0562.tlg001.kit-eng1: 42 passages, 2435 English words
+
+Mode: development. translate_kit 1.3.0 fd41898-dirty; models gemma4:31b 17ba34c06c80
+Greek source: /home/claude/data-sources/canonical-greekLit commit 282e6f5a3ec12e6ca67e44cd4fa3487526e3b421
+No published translation used as input. Files:
+  /home/claude/data-sources/canonical-greekLit/data/tlg0562/tlg001/tlg0562.tlg001.kit-eng1.xml
+  /home/claude/data-sources/canonical-greekLit/data/tlg0562/tlg001/__cts__.xml

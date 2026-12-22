@@ -1,0 +1,379 @@
+{
+ "mode": "development",
+ "catalog": "works/_greek/candidates.tsv",
+ "works_dir": "works",
+ "queue_md": "works/_greek/QUEUE.md",
+ "repos": {
+  "perseus": "~/data-sources/canonical-greekLit",
+  "first1k": "~/data-sources/First1KGreek",
+  "pta": "~/data-sources/pta_data"
+ },
+ "pins": {
+  "models": {},
+  "kit_commit": null,
+  "clones": {}
+ },
+ "chunk_target_words": 300,
+ "registers": {
+  "verse": "Formal, plain scholarly {TGT}; one {TGT} line for each {SRC} line, no rhyme or metre; no archaism, no contractions.",
+  "drama": "Formal, plain scholarly {TGT}; speaker labels are copied, not translated; lyric lines one {TGT} line per {SRC} line; no archaism, no contractions."
+ },
+ "eval_sample": {
+  "threshold_words": 100000,
+  "large": 16,
+  "small": 8
+ },
+ "gate": {
+  "open_33_per_1000_words": 0.51,
+  "p_max": 0.05,
+  "basis": "independent",
+  "reference": "independent reading of works/muqaddimah: 125 open all-reviewer issues in 245,252 source words (2026-12-01)"
+ },
+ "export": {
+  "enabled": true,
+  "label": "kit-eng1",
+  "on_gate_fail": "export",
+  "label_by_effort": {
+   "medium": "kit-eng1-medium",
+   "high": "kit-eng1-high"
+  }
+ },
+ "viewer": {
+  "enabled": true,
+  "container": "scaife-viewer",
+  "url": "http://localhost:8000",
+  "cache_dir": "/opt/scaife-viewer/src/cts_resolver_cache",
+  "indexer": [
+   "python",
+   "manage.py",
+   "indexer",
+   "--max-workers=4"
+  ],
+  "index_scope": "exported",
+  "index": "scaife-viewer"
+ },
+ "disk_min_gb": 20,
+ "input_checks": {
+  "latin_share": 0.05,
+  "digit_share": 0.02,
+  "min_greek_words": 50,
+  "ms_sigla_per_unit": 5,
+  "word_count_tolerance": 0.02
+ },
+ "ollama_wait_minutes": 30,
+ "passes": [
+  "low",
+  "high"
+ ],
+ "ollama_options": {
+  "num_predict": 8192
+ },
+ "pace_words_per_hour": {
+  "low": 100000,
+  "medium": 3800,
+  "high": 1900
+ },
+ "sample_passes": [
+  "medium",
+  "high"
+ ],
+ "deadline": "2026-11-20",
+ "sample": [
+  {
+   "name": "tlg0019-acharnians",
+   "urns": [
+    "urn:cts:greekLit:tlg0019.tlg001"
+   ],
+   "why": "Attic comedy, line-cited drama with lyric"
+  },
+  {
+   "name": "tlg2003-misopogon",
+   "urns": [
+    "urn:cts:greekLit:tlg2003.tlg012"
+   ],
+   "why": "late imperial prose (Julian)"
+  },
+  {
+   "name": "tlg0005-epigrams",
+   "urns": [
+    "urn:cts:greekLit:tlg0005.tlg002"
+   ],
+   "why": "short verse (Theocritus)"
+  },
+  {
+   "name": "tlg2022-orat28",
+   "urns": [
+    "urn:cts:greekLit:tlg2022.tlg008"
+   ],
+   "why": "patristic theological prose (Gregory of Nazianzus)"
+  },
+  {
+   "name": "tlg0061-amores",
+   "urns": [
+    "urn:cts:greekLit:tlg0061.tlg002"
+   ],
+   "why": "prose dialogue (Pseudo-Lucian)"
+  },
+  {
+   "name": "tlg0081-decomp",
+   "urns": [
+    "urn:cts:greekLit:tlg0081.tlg013"
+   ],
+   "why": "rhetorical treatise, First1K text (Dionysius)"
+  },
+  {
+   "name": "tlg0554-chariton",
+   "urns": [
+    "urn:cts:greekLit:tlg0554.tlg001"
+   ],
+   "why": "novel (Chariton)"
+  },
+  {
+   "name": "tlg0545-varia",
+   "urns": [
+    "urn:cts:greekLit:tlg0545.tlg002"
+   ],
+   "why": "miscellany (Aelian, Varia Historia)"
+  },
+  {
+   "name": "tlg0005-idylls",
+   "urns": [
+    "urn:cts:greekLit:tlg0005.tlg001"
+   ],
+   "why": "bucolic verse (Theocritus)"
+  },
+  {
+   "name": "tlg0060-diodorus",
+   "urns": [
+    "urn:cts:greekLit:tlg0060.tlg001"
+   ],
+   "why": "Hellenistic historical prose; the catalogue's largest Perseus work, run one book at a time as soon as the sample's high runs end, exempt from the deadline (the user's decision, 2026-11-18)",
+   "levels": [
+    "high"
+   ],
+   "split_level": 1,
+   "not_before": "2026-11-18"
+  },
+  {
+   "name": "tlg0562-meditations",
+   "urns": [
+    "urn:cts:greekLit:tlg0562.tlg001"
+   ],
+   "why": "imperial philosophical prose (Marcus Aurelius); after Diodorus, exempt from the deadline (the user's decision, 2026-11-17); medium added 2026-12-01 so the served medium edition, made in the high run's directory, is re-run in a directory of its own",
+   "levels": [
+    "medium",
+    "high"
+   ],
+   "not_before": "2026-11-18"
+  },
+  {
+   "name": "tlg5026-iliad-scholia",
+   "urns": [
+    "urn:cts:greekLit:tlg5026.tlg001"
+   ],
+   "why": "Homer scholia (Dindorf's Scholia in Iliadem, First1K text), 714k words of entries keyed to the poem's lines; the user's decision 2026-12-04: on high after the Suda, exempt from the deadline; one run per volume (split_level 1, as Diodorus) so each volume is served and read as it ends; the Iliad first (user, 2026-12-04)",
+   "levels": [
+    "high"
+   ],
+   "split_level": 1,
+   "not_before": "2026-12-04"
+  },
+  {
+   "name": "tlg5026-odyssey-scholia",
+   "urns": [
+    "urn:cts:greekLit:tlg5026.tlg007"
+   ],
+   "why": "Homer scholia (Dindorf's Scholia in Odysseam, First1K text), 161k words of entries keyed to the poem's lines; the user's decision 2026-12-04: on high after the Suda, exempt from the deadline; one run per volume (split_level 1, as Diodorus) so each volume is served and read as it ends; after the Iliad scholia (user, 2026-12-04)",
+   "levels": [
+    "high"
+   ],
+   "split_level": 1,
+   "not_before": "2026-12-04"
+  },
+  {
+   "levels": [
+    "high"
+   ],
+   "name": "tlg0086-athpol",
+   "not_before": "2026-12-06",
+   "urns": [
+    "urn:cts:greekLit:tlg0086.tlg003"
+   ],
+   "why": "Aristotle, Constitution of the Athenians (Kenyon, First1K text, 18k words in two files); the user's decision 2026-12-06: the Perseus works with no English at all (no Perseus translation, no kit file) run on high after the Odyssey scholia and before the Suda, Aristotle and Dionysius first, then the rest smallest first; exempt from the deadline"
+  },
+  {
+   "levels": [
+    "high"
+   ],
+   "name": "tlg0081-demosthenes",
+   "not_before": "2026-12-06",
+   "urns": [
+    "urn:cts:greekLit:tlg0081.tlg006"
+   ],
+   "why": "Dionysius of Halicarnassus, De Demosthene (Usener-Radermacher, First1K text, 22k words); the user's decision 2026-12-06: the Perseus works with no English at all (no Perseus translation, no kit file) run on high after the Odyssey scholia and before the Suda, Aristotle and Dionysius first, then the rest smallest first; exempt from the deadline"
+  },
+  {
+   "levels": [
+    "high"
+   ],
+   "name": "tlg0081-oratores",
+   "not_before": "2026-12-06",
+   "urns": [
+    "urn:cts:greekLit:tlg0081.tlg007"
+   ],
+   "why": "Dionysius of Halicarnassus, remains of the second book on the ancient orators (Usener-Radermacher, First1K text, 177 words of testimonia); the user's decision 2026-12-06: the Perseus works with no English at all (no Perseus translation, no kit file) run on high after the Odyssey scholia and before the Suda, Aristotle and Dionysius first, then the rest smallest first; exempt from the deadline; the catalogue had quarantined it at 11 % Latin-script words until the adapter's reference rules (sources._references, REF_LEAD) of 2026-12-06 read the editor's source lines out of it"
+  },
+  {
+   "levels": [
+    "high"
+   ],
+   "name": "tlg0035-fragmenta",
+   "not_before": "2026-12-06",
+   "urns": [
+    "urn:cts:greekLit:tlg0035.tlg005"
+   ],
+   "why": "Moschus, fragments (Edmonds, Perseus text, 264 words of verse); the user's decision 2026-12-06: the Perseus works with no English at all (no Perseus translation, no kit file) run on high after the Odyssey scholia and before the Suda, Aristotle and Dionysius first, then the rest smallest first; exempt from the deadline"
+  },
+  {
+   "levels": [
+    "high"
+   ],
+   "name": "tlg0557-gnomology-1-2",
+   "not_before": "2026-12-06",
+   "urns": [
+    "urn:cts:greekLit:tlg0557.tlg004"
+   ],
+   "why": "Epictetus, Gnomologium from Stobaeus books 1-2 (Schenkl, First1K text, 290 words); the user's decision 2026-12-06: the Perseus works with no English at all (no Perseus translation, no kit file) run on high after the Odyssey scholia and before the Suda, Aristotle and Dionysius first, then the rest smallest first; exempt from the deadline"
+  },
+  {
+   "levels": [
+    "high"
+   ],
+   "name": "tlg0555-baptized",
+   "not_before": "2026-12-06",
+   "urns": [
+    "urn:cts:greekLit:tlg0555.tlg008"
+   ],
+   "why": "Clement of Alexandria, To the Newly Baptized (Butterworth, Perseus text, 678 words); the user's decision 2026-12-06: the Perseus works with no English at all (no Perseus translation, no kit file) run on high after the Odyssey scholia and before the Suda, Aristotle and Dionysius first, then the rest smallest first; exempt from the deadline"
+  },
+  {
+   "levels": [
+    "high"
+   ],
+   "name": "tlg0036-fragmenta",
+   "not_before": "2026-12-06",
+   "urns": [
+    "urn:cts:greekLit:tlg0036.tlg003"
+   ],
+   "why": "Bion, fragments (Edmonds, Perseus text, 861 words of verse); the user's decision 2026-12-06: the Perseus works with no English at all (no Perseus translation, no kit file) run on high after the Odyssey scholia and before the Suda, Aristotle and Dionysius first, then the rest smallest first; exempt from the deadline"
+  },
+  {
+   "levels": [
+    "high"
+   ],
+   "name": "tlg0557-gnomology-3-4",
+   "not_before": "2026-12-06",
+   "urns": [
+    "urn:cts:greekLit:tlg0557.tlg005"
+   ],
+   "why": "Epictetus, Gnomologium from Stobaeus books 3-4 (Schenkl, First1K text, 1.9k words); the user's decision 2026-12-06: the Perseus works with no English at all (no Perseus translation, no kit file) run on high after the Odyssey scholia and before the Suda, Aristotle and Dionysius first, then the rest smallest first; exempt from the deadline"
+  },
+  {
+   "levels": [
+    "high"
+   ],
+   "name": "tlg0557-fragments",
+   "not_before": "2026-12-06",
+   "urns": [
+    "urn:cts:greekLit:tlg0557.tlg003"
+   ],
+   "why": "Epictetus, fragments (Schenkl, Perseus text, 1.9k words); the user's decision 2026-12-06: the Perseus works with no English at all (no Perseus translation, no kit file) run on high after the Odyssey scholia and before the Suda, Aristotle and Dionysius first, then the rest smallest first; exempt from the deadline"
+  },
+  {
+   "levels": [
+    "high"
+   ],
+   "name": "tlg0533-epigrams",
+   "not_before": "2026-12-06",
+   "urns": [
+    "urn:cts:greekLit:tlg0533.tlg004"
+   ],
+   "why": "Callimachus, epigrams and fragments (Mair, Perseus text, 2.0k words of verse); the user's decision 2026-12-06: the Perseus works with no English at all (no Perseus translation, no kit file) run on high after the Odyssey scholia and before the Suda, Aristotle and Dionysius first, then the rest smallest first; exempt from the deadline"
+  },
+  {
+   "levels": [
+    "high"
+   ],
+   "name": "tlg0627-diaeta-acutorum",
+   "not_before": "2026-12-06",
+   "urns": [
+    "urn:cts:greekLit:tlg0627.tlg005"
+   ],
+   "why": "Hippocrates, De diaeta acutorum, spurious (Littré, First1K text, 5.3k words); the user's decision 2026-12-06: the Perseus works with no English at all (no Perseus translation, no kit file) run on high after the Odyssey scholia and before the Suda, Aristotle and Dionysius first, then the rest smallest first; exempt from the deadline"
+  },
+  {
+   "levels": [
+    "high"
+   ],
+   "name": "tlg0555-quis-dives",
+   "not_before": "2026-12-06",
+   "urns": [
+    "urn:cts:greekLit:tlg0555.tlg006"
+   ],
+   "why": "Clement of Alexandria, Quis dives salvetur (Stählin, First1K text, 9.2k words); the user's decision 2026-12-06: the Perseus works with no English at all (no Perseus translation, no kit file) run on high after the Odyssey scholia and before the Suda, Aristotle and Dionysius first, then the rest smallest first; exempt from the deadline"
+  },
+  {
+   "levels": [
+    "high"
+   ],
+   "name": "tlg0555-protrepticus",
+   "not_before": "2026-12-06",
+   "urns": [
+    "urn:cts:greekLit:tlg0555.tlg001"
+   ],
+   "why": "Clement of Alexandria, Protrepticus (Stählin, First1K text, 23k words); the user's decision 2026-12-06: the Perseus works with no English at all (no Perseus translation, no kit file) run on high after the Odyssey scholia and before the Suda, Aristotle and Dionysius first, then the rest smallest first; exempt from the deadline"
+  },
+  {
+   "levels": [
+    "high"
+   ],
+   "name": "tlg0363-tetrabiblos",
+   "not_before": "2026-12-06",
+   "urns": [
+    "urn:cts:greekLit:tlg0363.tlg007"
+   ],
+   "why": "Ptolemy, Tetrabiblos (Boll-Boer, First1K text, 38k words); the user's decision 2026-12-06: the Perseus works with no English at all (no Perseus translation, no kit file) run on high after the Odyssey scholia and before the Suda, Aristotle and Dionysius first, then the rest smallest first; exempt from the deadline"
+  },
+  {
+   "levels": [
+    "high"
+   ],
+   "name": "tlg3135-zonaras",
+   "not_before": "2026-12-06",
+   "urns": [
+    "urn:cts:greekLit:tlg3135.tlg001"
+   ],
+   "why": "Zonaras, Epitome historiarum (Dindorf, First1K's whole text, 348k words; Perseus holds only volume 1, 94k, and the catalogue takes the longer text); one run per book (split_level 1, as Diodorus) so each is served as it ends; the user's decision 2026-12-06 (and, as the First1K whole text, last of all, after the Suda): the Perseus works with no English at all (no Perseus translation, no kit file) run on high after the Odyssey scholia and before the Suda, Aristotle and Dionysius first, then the rest smallest first; exempt from the deadline",
+   "split_level": 1
+  },
+  {
+   "name": "tlg9010-suda",
+   "urns": [
+    "urn:cts:greekLit:tlg9010.tlg001"
+   ],
+   "why": "Byzantine lexicon (Suda), 473k words of short entries, First1K text; the user's decision 2026-12-01: on high once everything scheduled before it is done, exempt from the deadline; the kit's first reviewed run on an entry-based text. Stopped by the user 2026-12-06 at 23 % (48.6 h in, review round 0; its files are kept aside in works/_greek/stopped/) and moved to the end of the queue: it runs after the Odyssey scholia, fetched and chunked afresh so it gets every adapter, chunker and pipeline change made meanwhile (user, 2026-12-06); pushed back again behind the fourteen Perseus works without any English, since its low-effort edition is already served (user, 2026-12-06); moved behind Zonaras, last of all, with its low level added (user, 2026-12-09: the served low edition predates the entries rule of kit.py entry_rules and is made again, then the high run)",
+   "levels": [
+    "low",
+    "high"
+   ],
+   "not_before": "2026-12-01"
+  }
+ ],
+ "stop_after": [],
+ "sample_order": "first",
+ "pass_repos": {
+  "high": [
+   "perseus"
+  ]
+ }
+}

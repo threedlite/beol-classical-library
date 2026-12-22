@@ -1,0 +1,304 @@
+{
+ "tlg0019-acharnians": {
+  "medium": {
+   "status": "trial",
+   "note": "open 3/3 issues 5.959 per 1,000 words in the independent reading (reference 0.51)",
+   "gate": "FAIL",
+   "hours": 5.88,
+   "finished": "2026-12-02 15:23"
+  },
+  "high": {
+   "status": "trial",
+   "note": "open 3/3 issues 2.980 per 1,000 words in the independent reading (reference 0.51)",
+   "hours": 4.31,
+   "finished": "2026-11-16 17:11",
+   "gate": "FAIL"
+  }
+ },
+ "tlg2003-misopogon": {
+  "medium": {
+   "status": "trial",
+   "note": "open 3/3 issues 3.368 per 1,000 words in the independent reading (reference 0.51)",
+   "gate": "FAIL",
+   "hours": 5.45,
+   "finished": "2026-12-02 18:18"
+  },
+  "high": {
+   "status": "trial",
+   "note": "open 3/3 issues 2.045 per 1,000 words in the independent reading (reference 0.51)",
+   "hours": 3.82,
+   "finished": "2026-11-16 17:55",
+   "gate": "FAIL"
+  }
+ },
+ "tlg0005-epigrams": {
+  "high": {
+   "status": "trial",
+   "note": "open 3/3 issues 7.412 per 1,000 words in the independent reading (reference 0.51)",
+   "hours": 1.07,
+   "finished": "2026-11-17 00:16",
+   "gate": "FAIL"
+  },
+  "medium": {
+   "status": "trial",
+   "note": "vs draft a: 6/0/1, p = 0.125; open 3/3 issues 8.552 per 1,000 words in the independent reading (reference 0.51)",
+   "hours": 0.84,
+   "finished": "2026-11-17 00:15",
+   "gate": "FAIL"
+  }
+ },
+ "tlg2022-orat28": {
+  "medium": {
+   "status": "trial",
+   "note": "open 3/3 issues 1.226 per 1,000 words in the independent reading (reference 0.51)",
+   "gate": "FAIL",
+   "hours": 5.09,
+   "finished": "2026-12-02 21:02"
+  },
+  "high": {
+   "status": "trial",
+   "note": "open 3/3 issues 0.953 per 1,000 words in the independent reading (reference 0.51)",
+   "hours": 2.68,
+   "finished": "2026-11-16 23:33",
+   "gate": "FAIL"
+  }
+ },
+ "tlg0061-amores": {
+  "medium": {
+   "status": "trial",
+   "note": "open 3/3 issues 3.653 per 1,000 words in the independent reading (reference 0.51)",
+   "gate": "FAIL",
+   "hours": 5.3,
+   "finished": "2026-12-02 23:53"
+  },
+  "high": {
+   "status": "trial",
+   "note": "open 3/3 issues 0.783 per 1,000 words in the independent reading (reference 0.51)",
+   "hours": 3.58,
+   "finished": "2026-11-17 05:56",
+   "gate": "FAIL"
+  }
+ },
+ "tlg0081-decomp": {
+  "medium": {
+   "status": "trial",
+   "note": "open 3/3 issues 1.862 per 1,000 words in the independent reading (reference 0.51)",
+   "gate": "FAIL",
+   "hours": 5.55,
+   "finished": "2026-12-03 02:50"
+  },
+  "high": {
+   "status": "trial",
+   "note": "open 3/3 issues 0.931 per 1,000 words in the independent reading (reference 0.51)",
+   "gate": "FAIL",
+   "hours": 2.62,
+   "finished": "2026-11-17 11:04"
+  }
+ },
+ "tlg0554-chariton": {
+  "medium": {
+   "status": "trial",
+   "note": "open 3/3 issues 2.447 per 1,000 words in the independent reading (reference 0.51)",
+   "gate": "FAIL",
+   "hours": 13.44,
+   "finished": "2026-12-03 10:12"
+  },
+  "high": {
+   "status": "trial",
+   "note": "",
+   "gate": "pass",
+   "hours": 15.77,
+   "finished": "2026-12-01 18:36"
+  }
+ },
+ "tlg0545-varia": {
+  "medium": {
+   "status": "trial",
+   "note": "open 3/3 issues 1.532 per 1,000 words in the independent reading (reference 0.51)",
+   "gate": "FAIL",
+   "hours": 14.59,
+   "finished": "2026-12-03 18:13"
+  },
+  "high": {
+   "status": "trial",
+   "note": "open 3/3 issues 0.545 per 1,000 words in the independent reading (reference 0.51)",
+   "gate": "FAIL",
+   "hours": 18.62,
+   "finished": "2026-12-04 03:24"
+  }
+ },
+ "tlg0005-idylls": {
+  "medium": {
+   "status": "trial",
+   "note": "open 3/3 issues 10.508 per 1,000 words in the independent reading (reference 0.51)",
+   "gate": "FAIL",
+   "hours": 11.22,
+   "finished": "2026-12-04 09:38"
+  },
+  "high": {
+   "status": "trial",
+   "note": "open 3/3 issues 5.889 per 1,000 words in the independent reading (reference 0.51)",
+   "gate": "FAIL",
+   "hours": 12.48,
+   "finished": "2026-11-19 10:03"
+  }
+ },
+ "tlg0060-diodorus-1": {
+  "high": {
+   "status": "trial",
+   "note": "",
+   "gate": "pass",
+   "hours": 8.74,
+   "finished": "2026-11-19 18:41"
+  }
+ },
+ "tlg0060-diodorus-2": {
+  "high": {
+   "status": "trial",
+   "note": "",
+   "gate": "pass",
+   "hours": 5.79,
+   "finished": "2026-11-20 00:00"
+  }
+ },
+ "tlg0060-diodorus-3": {
+  "high": {
+   "status": "trial",
+   "note": "",
+   "gate": "pass",
+   "hours": 15.13,
+   "finished": "2026-11-29 17:23"
+  }
+ },
+ "tlg0060-diodorus-4": {
+  "high": {
+   "status": "trial",
+   "note": "",
+   "gate": "pass",
+   "hours": 9.35,
+   "finished": "2026-11-20 17:46"
+  }
+ },
+ "tlg0060-diodorus-5": {
+  "high": {
+   "status": "trial",
+   "note": "",
+   "gate": "pass",
+   "hours": 13.07,
+   "finished": "2026-11-29 23:45"
+  }
+ },
+ "tlg0060-diodorus-11": {
+  "high": {
+   "status": "trial",
+   "note": "",
+   "gate": "pass",
+   "hours": 7.08,
+   "finished": "2026-11-21 06:56"
+  }
+ },
+ "tlg0060-diodorus-12": {
+  "high": {
+   "status": "trial",
+   "note": "",
+   "gate": "pass",
+   "hours": 5.95,
+   "finished": "2026-11-21 12:25"
+  }
+ },
+ "tlg0060-diodorus-13": {
+  "high": {
+   "status": "trial",
+   "note": "",
+   "gate": "pass",
+   "hours": 10.31,
+   "finished": "2026-11-21 21:53"
+  }
+ },
+ "tlg0060-diodorus-14": {
+  "high": {
+   "status": "trial",
+   "note": "",
+   "gate": "pass",
+   "hours": 9.83,
+   "finished": "2026-11-22 06:53"
+  }
+ },
+ "tlg0060-diodorus-15": {
+  "high": {
+   "status": "trial",
+   "note": "",
+   "gate": "pass",
+   "hours": 7.17,
+   "finished": "2026-11-22 13:28"
+  }
+ },
+ "tlg0060-diodorus-16": {
+  "high": {
+   "status": "trial",
+   "note": "",
+   "gate": "pass",
+   "hours": 8.18,
+   "finished": "2026-11-22 21:00"
+  }
+ },
+ "tlg0060-diodorus-17": {
+  "high": {
+   "status": "trial",
+   "note": "",
+   "gate": "pass",
+   "hours": 16.36,
+   "finished": "2026-11-30 07:13"
+  }
+ },
+ "tlg0060-diodorus-18": {
+  "high": {
+   "status": "trial",
+   "note": "",
+   "gate": "pass",
+   "hours": 7.0,
+   "finished": "2026-11-23 12:20"
+  }
+ },
+ "tlg0060-diodorus-19": {
+  "high": {
+   "status": "trial",
+   "note": "",
+   "gate": "pass",
+   "hours": 17.29,
+   "finished": "2026-11-30 14:53"
+  }
+ },
+ "tlg0060-diodorus-20": {
+  "high": {
+   "status": "trial",
+   "note": "",
+   "gate": "pass",
+   "hours": 8.9,
+   "finished": "2026-11-24 05:11"
+  }
+ },
+ "tlg0562-meditations": {
+  "high": {
+   "status": "trial",
+   "note": "open 3/3 issues 0.650 per 1,000 words in the independent reading (reference 0.51)",
+   "gate": "FAIL",
+   "hours": 14.69,
+   "finished": "2026-11-30 20:03"
+  },
+  "medium": {
+   "status": "trial",
+   "note": "open 3/3 issues 1.950 per 1,000 words in the independent reading (reference 0.51)",
+   "gate": "FAIL",
+   "hours": 5.84,
+   "finished": "2026-12-04 15:29"
+  }
+ },
+ "tlg5026-iliad-scholia-1": {
+  "high": {
+   "status": "redo",
+   "hours": 63.58,
+   "last": true
+  }
+ }
+}

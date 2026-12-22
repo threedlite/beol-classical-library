@@ -1,0 +1,23 @@
+{
+ "chunks": 1068,
+ "source_words": 245252,
+ "reviewers": 3,
+ "final_sha": "453290b85c7da070",
+ "agreed": {
+  "first": 103,
+  "second": 598,
+  "matched": 77,
+  "jaccard": 0.123
+ },
+ "all_reviewers": {
+  "first": 13,
+  "second": 125,
+  "matched": 8,
+  "rate_first": 0.053,
+  "rate_second": 0.51
+ },
+ "passed": {
+  "first": 993,
+  "second": 725
+ }
+}

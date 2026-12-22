@@ -1,0 +1,25 @@
+# Built by the models (glossary.py); provenance in glossary_build.json. Do not hand-edit.
+source	key	target	accept	mode	type
+στρατηγός	στρατηγ	general (strategos)	gener	soft	office
+δῆμος	δημ	the people	peop	hard	concept
+διαβολήν	διαβολ	slander	sland	soft	concept
+γυμνάσιον	γυμνασι	gymnasium	gymnasi	hard	concept
+ἄρχοντες	αρχ	magistrates	magistrat	hard	office
+δικαστήριον	δικαστηρι	court	court	hard	concept
+ζηλοτυπίαν	ζηλοτυπι	jealousy	jealou	hard	concept
+ἐκκομιδὴν	εκκομιδ	funeral procession	funer;processi	hard	concept
+πόλις	πολ	city	city	soft	concept
+θεραπαινίδων	θεραπαινιδ	maidservants	maidservan	soft	concept
+μοιχόν	μοιχ	adulterer	adulter	hard	concept
+ἀπολογίας	απολογι	defense	defen	hard	concept
+ἔρωτα	ερωτ	love	love	hard	concept
+κώμου	κωμ	revel	revel	hard	concept
+ἐνταφίων	ενταφι	funeral rites	funer;rites	hard	concept
+Ἑρμοκράτης	ερμοκρατ	Hermocrates	hermocrat	soft	name
+Συρακουσίων	συρακουσι	Syracusans	syracusa	hard	name
+Ἔρως	ερωσ	Eros	eros	hard	name
+Σικελίας	σικελι	Sicily	sici	hard	name
+Ἀφροδίτης	αφροδιτ	Aphrodite	aphrodi	hard	name
+Ἀκραγαντῖνος	ακραγαντιν	Akragantinos	akragantin	soft	name
+Θήρων	θηρ	Theron	ther	hard	name
+Ἀρίστωνος	αριστων	Ariston	arist	soft	name

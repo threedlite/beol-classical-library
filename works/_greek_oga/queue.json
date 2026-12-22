@@ -1,0 +1,107 @@
+{
+ "mode": "development",
+ "catalog": "works/_greek_oga/candidates.tsv",
+ "works_dir": "works_oga",
+ "queue_md": "works/_greek_oga/QUEUE.md",
+ "repos": {
+  "perseus": "~/data-sources/oga-corpora/canonical-greekLit",
+  "first1k": "~/data-sources/oga-corpora/First1KGreek",
+  "pta": "~/data-sources/oga-corpora/pta_data"
+ },
+ "pins": {
+  "models": {},
+  "kit_commit": null,
+  "clones": {}
+ },
+ "chunk_target_words": 300,
+ "registers": {
+  "verse": "Formal, plain scholarly {TGT}; one {TGT} line for each {SRC} line, no rhyme or metre; no archaism, no contractions.",
+  "drama": "Formal, plain scholarly {TGT}; speaker labels are copied, not translated; lyric lines one {TGT} line per {SRC} line; no archaism, no contractions."
+ },
+ "eval_sample": {
+  "threshold_words": 100000,
+  "large": 16,
+  "small": 8
+ },
+ "gate": {
+  "open_33_per_1000_words": 0.51,
+  "p_max": 0.05,
+  "basis": "independent",
+  "reference": "independent reading of works/muqaddimah: 125 open all-reviewer issues in 245,252 source words (2026-12-01)"
+ },
+ "export": {
+  "enabled": true,
+  "label": "kit-eng1",
+  "on_gate_fail": "export",
+  "label_by_effort": {
+   "medium": "kit-eng1-medium",
+   "high": "kit-eng1-high"
+  }
+ },
+ "viewer": {
+  "enabled": true,
+  "container": "scaife-viewer",
+  "url": "http://localhost:8000",
+  "cache_dir": "/opt/scaife-viewer/src/cts_resolver_cache",
+  "indexer": [
+   "python",
+   "manage.py",
+   "indexer",
+   "--max-workers=4"
+  ],
+  "index_scope": "exported",
+  "index": "scaife-viewer-oga",
+  "pdf_out": "/sv-data/pdf/oga-{effort}"
+ },
+ "disk_min_gb": 20,
+ "input_checks": {
+  "latin_share": 0.05,
+  "digit_share": 0.02,
+  "min_greek_words": 50,
+  "ms_sigla_per_unit": 5,
+  "word_count_tolerance": 0.02
+ },
+ "ollama_wait_minutes": 30,
+ "passes": [
+  "low"
+ ],
+ "ollama_options": {
+  "num_predict": 8192
+ },
+ "pace_words_per_hour": {
+  "low": 100000,
+  "medium": 3800,
+  "high": 1900
+ },
+ "sample_passes": [
+  "medium",
+  "high"
+ ],
+ "deadline": null,
+ "sample": [
+  {
+   "name": "tlg2003-misopogon",
+   "urns": [
+    "urn:cts:greekLit:tlg2003.tlg012"
+   ],
+   "levels": [
+    "medium"
+   ],
+   "why": "the OGA set's medium check (user, 2026-12-08): late imperial prose (Julian), 8,313 words, a Perseus edition; the same work is a Perseus-queue sample, so the two sets' runs can be compared"
+  },
+  {
+   "name": "tlg0081-decomp",
+   "urns": [
+    "urn:cts:greekLit:tlg0081.tlg013"
+   ],
+   "levels": [
+    "high"
+   ],
+   "why": "the OGA set's high check (user, 2026-12-08): rhetorical prose (Dionysius of Halicarnassus, De compositione), 9,667 words, a First1K edition; a Perseus-queue sample too"
+  }
+ ],
+ "stop_after": [
+  "pass:low"
+ ],
+ "sample_order": "after_passes"
+}

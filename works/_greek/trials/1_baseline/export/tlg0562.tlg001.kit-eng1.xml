@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader xml:lang="eng">
+<fileDesc>
+<titleStmt>
+<title>Meditations (development)</title>
+<author>Marcus Aurelius</author>
+<editor role="translator">translate_kit 1.3.0 (fd41898-dirty) with gemma4:31b, granite4.1:30b, muse-glimmer:latest</editor>
+<respStmt><persName>gemma4:31b</persName><resp>drafter A; synthesis, revision, terminology conformance, fluency, repair edits, glossary adjudication</resp><note>Ollama model digest 17ba34c06c80; Ollama 0.32.11; pulled from registry.ollama.ai/library/gemma4</note></respStmt><respStmt><persName>muse-glimmer:latest</persName><resp>drafter B; reviewer; verification and evaluation judge</resp><note>Ollama model digest de878ce33ad8; Ollama 0.32.11; pulled from registry.ollama.ai/library/muse-glimmer</note></respStmt><respStmt><persName>granite4.1:30b</persName><resp>drafter C; reviewer; verification and evaluation judge</resp><note>Ollama model digest 3f3e5df8a021; Ollama 0.32.11; pulled from registry.ollama.ai/library/granite4.1</note></respStmt><respStmt><resp>Machine translation</resp><name>no human wrote or edited any part; no published translation was used as input</name></respStmt>
+</titleStmt>
+<publicationStmt>
+<publisher>the owner of this repository fork</publisher>
+<date when="2026-11-06">2026-11-06</date>
+<idno type="urn">urn:cts:greekLit:tlg0562.tlg001.kit-eng1</idno>
+<availability><licence target="https://creativecommons.org/licenses/by-sa/4.0/">Available under a Creative Commons Attribution-ShareAlike 4.0 International License</licence></availability>
+</publicationStmt>
+<sourceDesc>
+<biblStruct>
+<monogr>
+<author xml:lang="lat">Marcus Aurelius</author>
+<title xml:lang="lat">M. Antoninus Imperator Ad Se Ipsum</title>
+<editor>Jan Hendrik Leopold</editor>
+<imprint>
+<publisher>Teubner</publisher>
+<pubPlace>Leipzig</pubPlace>
+<date>1908</date>
+</imprint>
+</monogr>
+ <ref target="https://archive.org/details/mantoninusimpera00marcuoft/page/n6">Internet Archive</ref>
+ 
+ <ref target="https://hdl.handle.net/2027/uc1.b3218103" type="alternate">HathiTrust</ref>
+</biblStruct>
+
+<bibl type="digital-source">Greek text: canonical-greekLit, file tlg0562.tlg001.perseus-grc2.xml, edition urn:cts:greekLit:tlg0562.tlg001.perseus-grc2, clone commit 282e6f5a3ec12e6ca67e44cd4fa3487526e3b421, SHA-256 9752103971dbbfcee8d483e926c4e926f78e8304abdff795f88e9f8766c178dc, fetched 2026-11-06; licence CC BY-SA 4.0.</bibl>
+<bibl type="report">translate_kit QUALITY_REPORT.md and EVAL.md of this run; no published translation was used as input to any model in any role.</bibl>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<refsDecl n="CTS">
+   <cRefPattern n="section" matchPattern="(\w+).(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2']/tei:div[@n='$3'])">
+    <p>This pointer pattern extracts book, chapter, and section.</p></cRefPattern>
+   <cRefPattern n="chapter" matchPattern="(\w+).(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1']/tei:div[@n='$2'])">
+    <p>This pointer pattern extracts book and chapter.</p></cRefPattern>
+   <cRefPattern n="book" matchPattern="(\w+)" replacementPattern="#xpath(/tei:TEI/tei:text/tei:body/tei:div/tei:div[@n='$1'])">
+    <p>This pointer pattern extracts book.</p></cRefPattern>
+  </refsDecl>
+  
+<projectDesc><p>Machine translation by translate_kit 1.3.0 (fd41898-dirty): three local models each draft every passage, one synthesises, all three cross-review, the text is revised, checked for fluency against the source, and repaired where reviewers agree; see METHOD.md in the translate_kit repository. Passages the reviewers still dispute carry a note of type kit-uncertain.</p></projectDesc>
+</encodingDesc>
+<profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc>
+<revisionDesc><change when="2026-11-06">translate_kit 1.3.0 (fd41898-dirty); Ollama 0.32.11; models gemma4:31b 17ba34c06c80; granite4.1:30b 3f3e5df8a021; muse-glimmer:latest de878ce33ad8; inputs units 84a396d445201347, chunks 5be4baa91a3890ab, glossary 633c75fa0fcacc91; run in development mode with network available; not a release; exported 2026-11-06.</change></revisionDesc>
+</teiHeader>
+<text>
+<body xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1">
+<div n="urn:cts:greekLit:tlg0562.tlg001.kit-eng1" type="translation" xml:lang="eng">
+<div type="textpart" subtype="book" n="1" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1">
+<div type="textpart" subtype="chapter" n="1" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.1">
+<head>Ad Se Ipsum</head>
+<p>From my grandfather Verus, good character and freedom from anger.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="2" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.2">
+<p>From the reputation and memory of him who begot me, modesty and manliness.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="3" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.3">
+<p>From my mother, piety and generosity and the ability to forgo not only doing wrong, but also having such an intention; furthermore, simplicity in diet and distance from a luxurious way of life.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="4" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.4">
+<p>From my great-grandfather, the fact of not attending public associations and the use of good teachers at home and the knowledge that one must devote oneself intensely to such things.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="5" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.5">
+<p>From my tutor, the fact of becoming neither a Prasianus nor a Venetian nor a Palmularis or a Scutarius; and the endurance of toil and frugality; and the being self-reliant and free from meddling; and the being unreceptive to slander.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="6" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.6">
+<p>From Diognetus, the lack of vain ambition; and the distrust of those things said by wonder-workers and sorcerers concerning spells and concerning the expulsion of demons and such things; and the not rearing quails nor being agitated about such matters; and the enduring plain speaking; and the becoming accustomed to philosophy and the hearing first from Baccheius, then from Tandasid and Marcianus; and the writing dialogues in childhood; and the desiring the cloak and the staff and whatever such things are contained in the Greek education.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="7" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.7">
+<p>From Rusticus, the receiving of the notion that there is a need for correction and healing of the character; and the not being diverted into sophistic zeal, nor the writing about theories, or speaking exhortatory discourses, or ostentatiously displaying the ascetic or the active man;</p>
+<note type="kit-uncertain">*Uncertain passage: automatic check: Citation markers must be copied unchanged, once each, in the same order as the Greek: missing ⟦#⟧. See QUALITY_REPORT.md.*</note>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.7">
+<p>and the departing from rhetoric and poetry and wit; and the not walking about at home in formal attire nor doing such things; and the writing letters simply, such as that which was written by this same man from Sinoessa to my mother;</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.7">
+<p>and the being disposed toward those who have been harsh and have offended to be readily reconcilable and conciliatory, once they themselves wish to return as quickly as possible; and the reading accurately and not being satisfied with grasping the whole generally nor quickly agreeing with those who talk around; and the coming across the notes of Epictetus, which he provided from his own home.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="8" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.8">
+<p>From Apollonius, the freedom and undoubtedly not playing dice and the not looking toward anything else nor for a moment except toward the Logos; and the always being the same, in acute pains, in the loss of a child, in long illnesses; and the seeing clearly by a living example that the same man is able to be most intense and yet detached;</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.8">
+<p>and the not being irritable in the explanations; and the seeing a man clearly considering the least of his own good things to be his experience and his skill regarding the handing over of the theorems; and the learning how one must receive the apparent favors from friends, neither being overawed because of these nor insensitively sending them back.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="9" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.9">
+<p>From Sextus, the benevolence; and the example of the house managed according to ancestral custom; and the notion of living according to nature; and the dignity without affectation; and the thoughtful care for friends in a guardian manner; and the tolerance of private persons and those who think themselves unobserved;</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.9">
+<p>and the being agreeable to all, so that his conversation was more gracious than all flattery, while for those people it was a matter of the utmost reverence to be with him at that time; and the being comprehensive and in a way inventive and orderly regarding the doctrines necessary for life;</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.9">
+<p>and never to provide an appearance of anger or any other passion, but to be at once most impassive and most affectionate; and the well-spoken silently and the learned without ostentation.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="10" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.10">
+<p>From Alexander the grammarian the being blameless and the not taking hold in a reproaching manner of those who had brought forward something barbaric or solecistic or incorrect, but rather skillfully bringing forward only that which ought to be said in a manner of answering or confirming or sharing an understanding concerning the matter itself, not concerning the word, or through any other such careful reminder.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="11" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.11">
+<p>From Fronton to know what the tyrannical envy and artfulness and hypocrisy are, and that almost all those called by us aristocrats are in some way less affectionate.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="12" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.12">
+<p>From Alexander the Platonist the not saying often nor without necessity to someone or writing in a letter that I am busy, nor through this manner continuously avoiding the duties according to the relations toward those living with one, with the surrounding things being put forward.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="13" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.13">
+<p>From Catullus the not being narrow-minded toward a friend accusing of something, even if he happens to accuse unreasonably, but attempting to restore him to the usual state; and the cheerfully well-spoken concerning teachers, such as those things remembered concerning Domitius and Athenodotus; and the truly loving concerning children.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="14" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.14">
+<p>From my brother Severus the being fond of kin and lover of truth and lover of justice; and the coming to know through him Thraseas, Helvidius, Cato, Dion, Brutus, and receiving a conception of a commonwealth governed according to equality and equal right of speech, and of a kingship honoring above all things the freedom of those being ruled.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.14">
+<p>And further from the same, the being even and harmonious in the honor of the ·; and the being beneficial and communicative extensively, and the being hopeful and trusting regarding being loved by friends; and the being open toward those who happen to receive recognition from him; and the fact that his friends do not need to guess concerning what he wants or what he does not want, but it is clear.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="15" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.15">
+<p>From Maximus, the mastering of himself and being in no way ostentatious; and the being cheerful both in other circumstances and in illnesses; and the well-temperedness of character, and more gentle and venerable; and the not working haphazardly at the things before him;</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.15">
+<p>and the fact that all trust him regarding the things he says, that he thinks thus, and regarding the things he does, that he does not act badly. And the being unamazed and unstartled and nowhere hurrying or hesitating or being at a loss or downcast or overly talkative, or again being angry or apprehensive;</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.15">
+<p>and the being beneficial and forgiving and truthful; and the appearing rather as one unaltered than as one corrected; and that no one ever thought himself overlooked by him nor would anyone have remained supposing himself better than him; and the being gracious.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="16" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.16">
+<p>From my father, the being mild and steadfastly unshaken toward those things judged after careful examination; and the being devoid of vanity regarding apparent honors; and the being industrious and diligent; and the being attentive to those having something beneficial for the common good to contribute; and the unswervingly distributing to each according to merit; and experienced in where there is need of tension and where of relaxation;</p>
+<note type="kit-uncertain">*Uncertain passage: possible mistranslation at «the being open toward those who happen to receive recognition from him» (flagged by 2 of 3 reviewers). See QUALITY_REPORT.md.*</note>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.16">
+<p>and the ceasing from the matters concerning the loves of youths; and the common-mindedness and the taking care of friends, neither always dining with him nor necessarily traveling together with him, but always being found the same by those who were left behind for certain needs; and the being precisely inquiring in councils and persistent, but not one who has withdrawn from the investigation, being satisfied with the ready-at-hand impressions; and the being preservative of friends and nowhere hasty nor arrogant; and the being self-sufficient in everything and cheerful;</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.16">
+<p>and the being far-sighted and the pre-arranging of the smallest things unpretentiously; and the having the shouts and all flattery toward him restrained, and the always guarding of the things necessary for the administration, and being a steward of the funding, and enduring the blame resulting from such duties; and the being neither superstitious concerning the gods nor, concerning men, demagogic or seeking to gratify or crowd-pleasing, but sober in all things and steadfast and nowhere unsightly nor an innovator;</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.16">
+<p>and the being, toward those who bring something toward the ease of life, whom fortune had provided abundance, useful without ostentation and at the same time without pretext, so as to touch them without greed when they are present, and not to need them when they are absent; and the not saying of anyone neither that he is a sophist nor that he is a wind-bag nor that he is a scholar, but that he is a man experienced, complete, unflattering, capable of presiding over both his own affairs and those of others.</p>
+<note type="kit-uncertain">*Uncertain passage: possible mistranslation at «the taking care of friends» (flagged by 2 of 3 reviewers). See QUALITY_REPORT.md.*</note>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.16">
+<p>In addition to these things, also the being respectful toward those who truly philosophize, and toward others not being reproachful nor indeed easily led by them; furthermore, the being affable and graceful but not excessively; and the caring for one's own body in due measure, neither as if one were fond of life nor for the sake of adornment nor indeed carelessly, but so that through his own attention he might have need of the fewest things of medicine or of drugs and poultices from without;</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.16">
+<p>and most of all, the yielding without envy to those who have acquired certain abilities, such as that of speaking or that from the history of laws or customs or other matters, and being diligent toward them, so that each may be well-approved according to his own distinctions; and doing all things according to the ancestral customs, and not appearing to be practicing even this very thing, the preserving of the ancestral customs.</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.16">
+<p>Furthermore, the not being easily moved and flighty, but rather remaining in the same places and activities; and the being immediately fresh and vigorous toward the usual tasks after the paroxysms of headache; and the not having many secrets, but the fewest and rarest, and these only for the sake of the common good; and the being prudent and measured both in the execution of contemplations and in the arrangement and distribution of works and such things, which is the mark of a man who has looked toward that which must be done, not toward the reputation resulting from the things done.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.16">
+<p>Not an untimely bather, not a lover of building, not a designer concerning foods, not concerning the weaves and colors of garments, not concerning the bloom of bodies. The attire from Lorium reaching up from the lower tunic; the tunic for the most part at Lanuvium; using the cloak in the Tusculan manner as he did, and the whole of such a way of life.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.16">
+<p>Nothing harsh, nor indeed implacable, nor fierce, nor so as for anyone to ever say "to the point of sweating"; but everything having been carefully considered and calculated as if in leisure, calmly, orderly, vigorously, in harmony with themselves. And one could apply to him that which is remembered concerning Socrates, that he was able both to abstain from and to enjoy those things from which the many are weak in their abstentions and submissive in their enjoyments.</p>
+</div>
+<div type="textpart" subtype="section" n="10" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.16">
+<p>But to be strong and to exercise self-control and to be sober in both is of a man having a balanced and unconquered soul, as in the illness of Maximus.</p>
+</div>
+</div>
+<div type="textpart" subtype="chapter" n="17" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1">
+<div type="textpart" subtype="section" n="1" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.17">
+<p>From the gods, to have good grandfathers, good parents, a good sister, good teachers, good household members, relatives, and almost all friends; and that I did not happen to fall into committing any offense against any of them, although having such a disposition from which, if it happened, I might even have done such a thing; and the kindness of the gods that no coincidence of circumstances came to pass which was destined to convict me.</p>
+</div>
+<div type="textpart" subtype="section" n="2" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.17">
+<p>And not to have been nursed further by the concubine of the grandfather, and to have preserved the appointed time, and not to have been made a man before the time, but rather to have seized the time.</p>
+</div>
+<div type="textpart" subtype="section" n="3" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.17">
+<p>To have submitted to my ruler and father, who was destined to remove all my vanity and to bring me to the understanding that it is possible, living in a court, neither to need bodyguards nor distinctive clothing nor torches nor such-and-such statues and similar adornment, but that it is possible to contract oneself closer to an ordinary person and not for this reason to be more humble or more sluggish toward those things which must be done in a ruling capacity for the common good.</p>
+</div>
+<div type="textpart" subtype="section" n="4" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.17">
+<p>That I happened to have such a brother, who was able through character to rouse me toward care for myself, while at the same time gladdening me with both honor and affection; that my children did not turn out unnatural for me nor perverse according to their little bodies. That I did not advance further in rhetoric and poetry and other pursuits, in which I might perhaps have been detained, if I had felt myself progressing successfully.</p>
+</div>
+<div type="textpart" subtype="section" n="5" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.17">
+<p>That I reached the point of placing the guardians in an office which they seemed to me to desire, and did not defer it on the hope that I, since they were still young, would do it later. That I knew Apollonius, Rusticus, Maximus.</p>
+</div>
+<div type="textpart" subtype="section" n="6" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.17">
+<p>That I came to imagine clearly and many times what kind of thing is the life according to nature, so that, as far as depends on the gods and the distributions and comprehensions and inspirations from there, nothing prevents me already from living according to nature, but that I still fall short of this through my own fault and through not maintaining the reminders and simply the teachings from the gods;</p>
+</div>
+<div type="textpart" subtype="section" n="7" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.17">
+<p>That the body held out for me for so long in such a life; that I had contact with neither Benedictus nor Theodotus, but even later, having been in erotic passions, recovered; that, having often been in difficulty with Rusticus, I did nothing more than what I would now change; that the mother who bore me, though about to die young, nevertheless dwelt with me during the final years.</p>
+</div>
+<div type="textpart" subtype="section" n="8" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.17">
+<p>That whenever I wished to help someone in need or wanting something else, one never heard me say that I have no money from which it might come, and that I myself did not fall into a similar need, as to obtain it from another; that my wife was such, in this way obedient, in this way affectionate, in this way simple; that I was well-provided with suitable guardians for the children.</p>
+</div>
+<div type="textpart" subtype="section" n="9" xml:base="urn:cts:greekLit:tlg0562.tlg001.kit-eng1:1.17">
+<p>That I was given aids through dreams, both others and how not to spit blood and not to suffer vertigo, and that I used this in Caeta as was necessary; that as I desired philosophy, I did not fall into some sophist nor settle upon writing or analyzing syllogisms or engaging in matters concerning meteorology. For all these things "require the help of the gods and chance."</p>
+<p>The things that happened in the Quadi concerning Grannus.</p>
+<note type="kit-uncertain">*Uncertain passage: possible mistranslation at «that I had contact with neither Benedictus nor Theodotus» (flagged by 2 of 3 reviewers); possible mistranslation at «what I would now change» (flagged by 2 of 3 reviewers). See QUALITY_REPORT.md.*</note>
+</div>
+</div>
+</div>
+</div>
+</body>
+</text>
+</TEI>

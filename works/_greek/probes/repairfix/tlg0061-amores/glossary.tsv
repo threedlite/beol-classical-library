@@ -1,0 +1,64 @@
+# Built by the models (glossary.py); provenance in glossary_build.json. Do not hand-edit.
+source	key	target	accept	mode	type
+ἡδονῆς	ηδον	pleasure	pleasu	soft	concept
+φύσις	φυσ	nature	natu	soft	concept
+ἀρετῆς	αρετ	virtue	virt	soft	concept
+πάθους	παθ	passion	passi	soft	concept
+λογισμοῦ	λογισμ	reasoning (logismos)	reasoni	soft	concept
+πόθου	ποθ	longing	longi	hard	concept
+φιλόσοφοι	φιλοσοφ	philosophers	philosophe	soft	concept
+τρυφὴ	τρυφ	luxury	luxu	hard	concept
+φρονήσεως	φρονησ	prudence (phronesis)	pruden	hard	concept
+Γάμους	γαμ	marriage	marria	hard	concept
+δικαστὴς	δικαστ	judge	judge	hard	office
+παιδεραστεῖν	παιδεραστ	practice pederasty	practi;pederas	soft	concept
+παλαῖστραι	παλαιστρ	palaestrae	palaestr	hard	concept
+παιδικοὺς ἔρωτας	παιδικ ερωτ	pederastic loves	pederast;loves	hard	concept
+τεμένους	τεμεν	sanctuary	sanctua	hard	concept
+ζάκορος	ζακορ	temple attendant	temp;attenda	hard	office
+πρόνοια	προνοι	providence	providen	hard	concept
+ἐφήβους	εφηβ	ephebes	epheb	hard	concept
+φιλοσοφίας	φιλοσοφι	philosophy	philosop	hard	concept
+ἄρρενα	αρρεν	male	male	soft	concept
+καλὸν	καλ	the beautiful	beautif	soft	concept
+ψυχῆς	ψυχ	soul	soul	soft	concept
+σπουδήν	σπουδ	seriousness	seriousne	soft	concept
+θῆλυ	θηλυ	women	women	soft	concept
+κάλλος	καλλ	beauty	beau	soft	concept
+ἐρωτικὸς	ερωτικ	erotic	erot	hard	concept
+δαίμων	δαιμ	daimon	daim	hard	concept
+βίος	βιοσ	life	life	hard	concept
+φιλίας	φιλι	friendship	friendsh	soft	concept
+θεὸς	θεοσ	god or goddess	god;godde	soft	concept
+ἐραστὰς	εραστ	lover	lover	soft	concept
+ἐπιθυμίας	επιθυμι	desire	desi	soft	concept
+νεανίαν	νεανι	youth	youth	hard	office
+κόσμου	κοσμ	world	world	soft	concept
+τράπεζα	τραπεζ	table	table	hard	concept
+ἀνάγκη	αναγκ	necessity	necessi	hard	concept
+διαδοχῆς	διαδοχ	succession	successi	hard	concept
+εὔνοιαν	ευνοι	goodwill	goodwi	hard	concept
+γῆρας	γηρ	old age	old;age	hard	concept
+θυσίαν	θυσι	sacrifice	sacrifi	hard	concept
+νὴ Δία	νη δια	by Zeus	zeus	count	formula
+ἡρωϊκὰ	ηρωικ	heroic (herōika)	hero	hard	concept
+εὐμορφίας	ευμορφι	beauty	beau	soft	concept
+διδάσκαλοι	διδασκαλ	teachers	teache	hard	office
+χρόνος	χρον	time	time	soft	concept
+Ἀφροδίτη	αφροδιτ	Aphrodite	aphrodi	soft	name
+Ἔρωτα	ερωτ	Eros	eros	soft	name
+Χαρικλέους	χαρικλε	Charikles	charikl	soft	name
+Χαρίκλεις	χαρικλ	Charicles	charicl	soft	name
+Καλλικρατίδας	καλλικρατιδ	Kallikratidas	kallikratid	hard	name
+Ἔρως	ερωσ	love	love	soft	name
+Δία	δια	Zeus	zeus	soft	name
+Θεόμνηστε	θεομνηστ	Theomneste	theomnes	hard	name
+Κνίδῳ	κνιδ	Knidos	knid	soft	name
+Ἀθηναῖον	αθηναι	Athenian	atheni	hard	name
+Φαίδρου	φαιδρ	Phaedrus	phaedr	soft	name
+Ἡλίου	ηλι	Helios / sun	heli;sun	soft	name
+Πυλάδῃ	πυλαδ	Pylades	pylad	hard	name
+Πραξιτέλους	πραξιτελ	Praxiteles	praxitel	hard	name
+Θεανῶ	θεαν	Theano	thea	soft	name
+Ὀρέστην	ορεστ	Orestes	orest	hard	name
+Σωκράτης	σωκρατ	Socrates	socrat	hard	name

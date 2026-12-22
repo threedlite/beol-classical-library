@@ -1,0 +1,113 @@
+# Built by the models (glossary.py); provenance in glossary_build.json. Do not hand-edit.
+source	key	target	accept	mode	type
+λόγος	λογ	technical principle	technic;princip	soft	concept
+κόσμον	κοσμ	cosmos	cosm	soft	concept
+πρᾶξις	πραξ	action	acti	soft	concept
+λογικόν	λογικ	rational	ration	soft	concept
+ἡγεμονικόν	ηγεμονικ	ruling faculty (hegemonikon)	ruli;facul	soft	concept
+ψυχὴν	ψυχ	soul	soul	soft	concept
+φαντασίαν	φαντασι	impression (phantasia)	impressi	soft	concept
+διάνοια	διανοι	reasoning faculty	reasoni;facul	soft	concept
+κατὰ φύσιν	κατα φυσ	according to nature (kata physin)	accordi;natu	soft	concept
+ὑπόληψιν	υποληψ	opinion	opini	soft	concept
+ψυχή	ψυχη	soul	soul	soft	concept
+οὐσία	ουσι	substance	substan	hard	concept
+ἡδονῆς	ηδον	pleasure	pleasu	hard	concept
+μεταβολῇ	μεταβολ	change	chan	hard	concept
+ἐνέργεια	ενεργει	activity	activi	soft	concept
+δίκαιον	δικαι	just	just	soft	concept
+νοερόν	νοερ	rational	ration	soft	concept
+δόγματα	δογ	beliefs	belie	soft	concept
+κοινωνικόν	κοινωνικ	social	soci	soft	concept
+πόλις	πολ	city	city	soft	concept
+τῶν ὅλων φύσει	των ολων φυσ	nature of the whole	natu;whole	hard	concept
+ἀλήθεια	αληθει	truth	truth	soft	concept
+αἰών	αιων	aeon	aeon	hard	concept
+ἀρετῆς	αρετ	virtue	virt	soft	concept
+δικαιοσύνης	δικαιοσυν	justice	justi	soft	concept
+πολιτικόν	πολιτικ	social	soci	soft	concept
+νόμος	νομ	law	law	hard	concept
+στοιχεῖα	στοιχει	elements	elemen	soft	concept
+δόξης	δοξ	reputation	reputati	soft	concept
+δαίμων	δαιμ	daimon	daim	hard	concept
+κοινὴν φύσιν	κοιν φυσ	common nature	comm;natu	hard	concept
+τέλος	τελ	goal	goal	soft	concept
+κακίαν	κακι	vice	vice	hard	concept
+νοῦν	νουν	mind (nous)	mind	hard	concept
+πρόνοια	προνοι	providence (pronoia)	providen	hard	concept
+ἄρχοντος	αρχ	office	offi	soft	office
+φιλοσοφία	φιλοσοφι	philosophy	philosop	hard	concept
+θεὸς	θεοσ	god	god	soft	concept
+πάθος	παθ	passion	passi	soft	concept
+θεοί	θεοι	gods	gods	hard	concept
+πνευμάτιον	πνευματι	spirit	spir	hard	concept
+θεῷ	θεω	God	god	soft	concept
+σκοπός	σκοπ	aim	aim	hard	concept
+ὑλικόν	υλικ	material	materi	hard	concept
+ἐλεύθερον	ελευθερ	free	free	soft	concept
+λόγῳ	λογω	rational law	ration;law	soft	concept
+κρίσις	κρισ	judgment	judgme	hard	concept
+διαλύσεως	διαλυσ	dissolution	dissoluti	hard	concept
+νοῦς	νουσ	mind (nous)	mind	soft	concept
+ἄτομοι	ατομ	atoms	atoms	hard	concept
+παρὰ φύσιν	παρα φυσ	contrary to nature	contra;natu	hard	concept
+κοινωνία	κοινωνι	community	communi	hard	concept
+φυσικὸς	φυσικ	natural	natur	hard	concept
+ποιητικῇ	ποιητικ	poetry	poet	soft	concept
+εἱμαρμένην	ειμαρμεν	fate	fate	hard	concept
+φιλόσοφοι	φιλοσοφ	philosophers	philosophe	soft	concept
+ἀδιάφορα	αδιαφορ	indifferents (adiaphora)	indifferen	hard	concept
+γενέσεως	γενεσ	birth	birth	hard	concept
+αὐλῇ	αυλη	court	court	hard	concept
+σεμνόν	σεμν	dignified	dignifi	hard	concept
+πράξεις κοινωνικαί	πραξ κοινωνικ	social actions	soci;actio	hard	concept
+ἕνωσις	ενωσ	union	union	hard	concept
+καθῆκον	καθηκ	duty	duty	hard	concept
+ἔννοια	εννοι	conception	concepti	hard	concept
+ὁρμή	ορμη	impulse	impul	hard	concept
+μοῖρα	μοιρ	lot	lot	hard	concept
+ἀνδρείας	ανδρει	courage	coura	hard	concept
+πίστεως	πιστ	fidelity	fideli	hard	concept
+ὅσιον	οσι	pious	pious	hard	concept
+αἰδώς	αιδωσ	reverence	reveren	hard	concept
+κοινωνικῶς	κοινωνικωσ	socially	social	hard	concept
+σκεδασμός	σκεδασμ	dispersion	dispersi	hard	concept
+ὄρεξις	ορεξ	desire	desi	hard	concept
+ἔμφρων	εμφρ	prudent	prude	hard	concept
+πάτρια	πατρι	ancestral customs	ancestr;custo	hard	concept
+σωφροσύνης	σωφροσυν	temperance	temperan	hard	concept
+αἰτιῶδες	αιτιωδεσ	causal	caus	hard	concept
+εὐμενές	ευμενεσ	benevolent	benevole	hard	concept
+φρονήσεως	φρονησ	reason	reas	soft	concept
+λογικοῦ ζῴου	λογικ ζωου	rational animal	ration;anim	hard	concept
+λογικῆς ψυχῆς	λογικ ψυχ	rational soul	ration;soul	hard	concept
+σώφρονα	σωφρ	temperate	tempera	hard	concept
+θεωρία	θεωρι	contemplation	contemplati	hard	concept
+μεγαλοφροσύνης	μεγαλοφροσυν	magnanimity	magnanimi	soft	concept
+κυκεὼν	κυκε	chaos	chaos	hard	concept
+νόησιν	νοησ	understanding	understandi	hard	concept
+ὁσιότητα	οσιοτητ	piety	piety	hard	concept
+Δίκη	δικη	Righteousness	righteousne	hard	concept
+ἀγαθὸν	αγαθ	good	good	soft	concept
+Δία	δια	Zeus	zeus	soft	name
+θεῶν	θεων	the gods	gods	soft	name
+Σωκράτης	σωκρατ	Socrates	socrat	hard	name
+Ἀλέξανδρος	αλεξανδρ	Alexander	alexand	hard	name
+Ἀντωνίνου	αντωνιν	Antoninus	antonin	soft	name
+Γάιος	γαι	Gaius	gaius	soft	name
+Ἁδριανοῦ	αδριαν	Hadrian	hadri	soft	name
+Μαξίμου	μαξιμ	Maximus	maxim	hard	name
+Πομπήιος	πομπηι	Pompey	pomp	soft	name
+Ἡράκλειτον	ηρακλειτ	Heraclitus	heraclit	hard	name
+Ἐπίκτητος	επικτητ	Epictetus	epictet	hard	name
+Κράτης	κρατ	Crates	crat	soft	name
+Οὐήρου	ουηρ	Verus	verus	hard	name
+Ῥούστικον	ρουστικ	Rusticus	rustic	hard	name
+Ῥωμαίου	ρωμαι	Roman	roman	soft	name
+Διός	διοσ	Zeus	zeus	hard	name
+Ἀθηναῖοι	αθηναι	Athenians	athenia	hard	name
+Ἀσκληπιὸς	ασκληπι	Asclepius	asclepi	hard	name
+Πλάτωνος	πλατων	Plato	plato	hard	name
+θεούς	θεουσ	gods	gods	soft	name
+Ἥλιος	ηλι	sun	sun	soft	name
+Φεύγων	φευγ	fleeing	fleei	soft	name

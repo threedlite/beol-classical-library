@@ -1,0 +1,17 @@
+effort low: drafters ['a'], reviewers [], review rounds 0, polish off, repair rounds 0, names off
+draft_a.txt       180/180
+final_0.txt       180/180
+review_0.json     0/180
+fluency_list.txt  0/180
+polish.json       0/180
+names.json        no
+eval_other_c 64/64 (100.0%) U009.012 | elapsed 0:01:04 | stage ETA 0:00:00 | run ETA 0:00:00 (~09:05)
+planned stages left for `all`: 0, about 0:00:00 (~09:05; the running stage is counted whole)
+
+model calls (work/calls.jsonl): 565 calls, 1.4 call-hours (summed over concurrent calls) in 0.6 h wall-clock
+stage            model                   calls gen tok/call  tok/s  hours  share cut off
+eval_other_b     muse-glimmer:latest       128         1563     58   0.98    68%       0
+draft_a          gemma4:31b                180          292    109   0.23    16%       0
+eval_other_a     gemma4:31b                128            2      4   0.18    12%       0
+eval_other_c     granite4.1:30b            128            2     12   0.05     4%       0
+synth            gemma4:31b                  1          334    163   0.00     0%       0

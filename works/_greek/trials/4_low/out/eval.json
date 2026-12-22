@@ -1,0 +1,20 @@
+{
+ "chunks": 8,
+ "pairwise": {
+  "vs works/_greek/trials/3_predict8192": {
+   "loss": 19,
+   "win": 1,
+   "tie": 4
+  }
+ },
+ "review": {
+  "unreviewed": 8,
+  "open_issues_by_agreement": {}
+ },
+ "consensus": {
+  "vs works/_greek/trials/3_predict8192": {
+   "loss": 7,
+   "tie": 1
+  }
+ }
+}

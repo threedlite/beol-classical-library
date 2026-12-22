@@ -1,0 +1,104 @@
+# Built by the models (glossary.py); provenance in glossary_build.json. Do not hand-edit.
+source	key	target	accept	mode	type
+συλλαβαί	συλλαβ	syllable	syllab	soft	concept
+σύνθεσις	συνθεσ	composition	compositi	soft	concept
+ῥυθμοὺς	ρυθμ	rhythm	rhyt	soft	concept
+ἁρμονίαν	αρμονι	harmony	harmo	soft	concept
+γράμματα	γραμ	letters	lette	soft	concept
+μέτρα	μετρ	meter	meter	soft	concept
+κῶλον	κωλ	colon	colon	soft	concept
+μακραὶ	μακρ	long	long	soft	concept
+περιόδους	περιοδ	periods	perio	soft	concept
+φύσις	φυσ	nature	natu	soft	concept
+φωνηέντων	φωνηεντ	vowels	vowe	hard	concept
+σχήμασί	σχη	forms	forms	hard	concept
+μορίων	μορι	parts	parts	soft	concept
+ἡμιφώνων	ημιφων	semivowels	semivowe	hard	concept
+μέλος	μελ	melody (melos)	melo	hard	concept
+ἀφώνων	αφων	mute (aphōnon)	mute	hard	concept
+μεταβολὴ	μεταβολ	variation	variati	soft	concept
+ἐκλογὴ	εκλογ	selection	selecti	hard	concept
+βραχεῖαι	βραχει	short syllables	short;syllabl	hard	concept
+χάριν	χαρ	grace	grace	hard	concept
+πάθος	παθ	emotion	emoti	soft	concept
+κῶλα	κωλα	cola	cola	hard	concept
+στίχοι	στιχ	lines	lines	hard	concept
+ἔμμετρος	εμμετρ	metrical	metric	soft	concept
+ἡδονὴ	ηδον	pleasure	pleasu	hard	concept
+πρέπον	πρεπ	decorum	decor	soft	concept
+ποιητής	ποιητ	poet	poet	hard	office
+ποιητικὴ	ποιητικ	poetry	poet	hard	concept
+διανοίας	διανοι	intellect	intelle	soft	concept
+παραθέσει	παραθεσ	juxtaposition	juxtapositi	hard	concept
+τέχνης	τεχν	art (techne)	art	hard	concept
+θεώρημα	θεωρη	theorem	theor	hard	concept
+εὔφωνα	ευφων	euphonic	euphon	hard	concept
+στοιχεῖα	στοιχει	elements	elemen	hard	concept
+ῥήτορα	ρητορ	orator	orat	hard	office
+ἄμετρος	αμετρ	unmetrical	unmetric	hard	concept
+πεζὴ λέξις	πεζη λεξ	prose	prose	hard	concept
+συζυγίαν	συζυγι	pairing	pairi	hard	concept
+προσθήκας	προσθηκ	additions	additio	hard	concept
+μουσική	μουσικ	music (mousikē)	music	hard	concept
+διπλᾶ	διπλ	double consonants	doub;consonan	hard	concept
+συριγμός	συριγμ	whistling	whistli	soft	concept
+μιμητικὰ	μιμητικ	imitative	imitati	hard	concept
+κινήσεως	κινησ	movement	moveme	hard	concept
+πόδα	ποδα	foot (pous)	foot	hard	concept
+σπονδείοις	σπονδει	spondees	sponde	hard	concept
+μέλη	μελη	melodies	melodi	hard	concept
+αὐστηράν	αυστηρ	austere	auste	hard	concept
+εὔρυθμον	ευρυθμ	eurythmic	eurythm	hard	concept
+μετασκευὰς	μετασκευ	reworking	reworki	hard	concept
+σχηματισμὸν	σχηματισμ	formulation	formulati	hard	concept
+ἀφαιρέσεις	αφαιρεσ	omissions	omissio	hard	concept
+ὥραν	ωραν	appropriateness	appropriatene	soft	concept
+βάρος	βαρ	weight	weig	hard	concept
+διὰ πέντε	δια πεντ	fifth (dia pente)	fifth	soft	concept
+διάτονον	διατον	diatonic	diaton	hard	concept
+προσῳδίαι	προσωδι	prosodies (prosōdia)	prosodi	hard	concept
+πτώσεις	πτωσ	cases	cases	hard	concept
+ἐμμελῆ	εμμελ	melodic	melod	hard	concept
+ῥωθώνων	ρωθων	uvulae	uvul	hard	concept
+δάκτυλος	δακτυλ	dactyl	dact	hard	concept
+ποικιλίαν	ποικιλι	variety	varie	hard	concept
+ἐναρμονίους	εναρμονι	enharmonic (enarmonioi)	enharmon	soft	concept
+γλαφυρὰν	γλαφυρ	polished	polish	hard	concept
+ἀνθηράν	ανθηρ	florid	flor	hard	concept
+ἔρρυθμον	ερρυθμ	rhythmic	rhythm	hard	concept
+χρόνοις	χρον	intervals	interva	soft	concept
+παράδειγμα	παραδειγ	example	examp	hard	concept
+διαφοραὶ	διαφορ	varieties	varieti	soft	concept
+ἀκοὴν	ακο	ear	ear	hard	concept
+ἐπιστήμη	επιστημ	knowledge	knowled	hard	concept
+δισύλλαβοι	δισυλλαβ	disyllabic	disyllab	hard	concept
+ἀντίτυπον	αντιτυπ	antithetic	antithet	hard	concept
+βραχέα	βραχε	short vowels	short;vowe	hard	concept
+νοήματα	νοη	thoughts	though	hard	concept
+ἀκρόασιν	ακροασ	hearing	heari	hard	concept
+μαλακή	μαλακ	soft	soft	hard	concept
+ἀξιωματικοὺς	αξιωματικ	stately	state	hard	concept
+κάλλος	καλλ	beauty	beau	hard	concept
+ἐπιτηδεία	επιτηδει	fitting	fitti	hard	concept
+πολιτική	πολιτικ	political	politic	hard	concept
+κόρον	κορ	satiety	satie	soft	concept
+ψόφους	ψοφ	noises	nois	hard	concept
+διχρόνων	διχρον	double-length	doub;leng	soft	concept
+ἑρμηνείας	ερμηνει	style	style	hard	concept
+μελοποιῶν	μελοποι	lyric poets	lyric;poets	hard	office
+μονοσύλλαβοι	μονοσυλλαβ	monosyllables	monosyllabl	hard	concept
+Δημοσθένης	δημοσθεν	Demosthenes	demosthen	hard	name
+Ὅμηρος	ομηρ	Homer	homer	hard	name
+Ἀθηναίων	αθηναι	Athenians	athenia	soft	name
+Ἡρόδοτος	ηροδοτ	Herodotus	herodot	hard	name
+Θουκυδίδου	θουκυδιδ	Thucydides	thucydid	hard	name
+Ἰσοκράτους	ισοκρατ	Isocrates	isocrat	hard	name
+Πίνδαρος	πινδαρ	Pindar	pind	hard	name
+Διὸς	διοσ	Zeus	zeus	soft	name
+Πλάτωνος	πλατων	Plato	plato	soft	name
+Σαπφὼ	σαπφ	Sappho	sapp	hard	name
+διθυράμβων	διθυραμβ	dithyramb	dithyra	soft	name
+Ἀφροδίτα	αφροδιτ	charm	charm	soft	name
+Μοῦσαί	μουσ	Muses	muses	soft	name
+χορόν	χορ	chorus	chor	soft	name
+Δία	δια	through	throu	soft	name

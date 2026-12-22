@@ -1,0 +1,9 @@
+# Built by the models (glossary.py); provenance in glossary_build.json. Do not hand-edit.
+source	key	target	accept	mode	type
+πάτρια	πατρι	ancestral customs	ancestr;custo	hard	concept
+διδασκάλους	διδασκαλ	teachers	teache	soft	office
+πάππους	παππ	grandfather	grandfath	hard	office
+ἤθους	ηθουσ	character (ethos)	charact	soft	concept
+Ῥούστικον	ρουστικ	Rusticus	rustic	hard	name
+Μαξίμου	μαξιμ	Maximus	maxim	soft	name
+θεῶν	θεων	the gods	gods	soft	name

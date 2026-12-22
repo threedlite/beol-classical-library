@@ -1,0 +1,94 @@
+# Built by the models (glossary.py); provenance in glossary_build.json. Do not hand-edit.
+source	key	target	accept	mode	type
+ἄρχων	αρχ	ruler	ruler	soft	office
+σωφροσύνης	σωφροσυν	temperance	temperan	soft	concept
+δῆμος	δημ	the people	peop	soft	office
+τέμενος	τεμεν	sacred precinct	sacr;precin	soft	concept
+ἀγροικίας	αγροικι	rusticity	rustici	soft	concept
+παιδαγωγὸς	παιδαγωγ	pedagogue	pedagog	soft	office
+πολῖται	πολιτ	citizens	citize	soft	concept
+ἀγορὰν	αγορ	marketplace	marketpla	soft	office
+καῖσαρ	καισαρ	Caesar	caes	hard	office
+βουλῆς	βουλ	boule	boule	hard	office
+ἐλευθερία	ελευθερι	freedom	freed	hard	concept
+δήμῳ	δημω	the people	peop	hard	office
+σκωμμάτων	σκωμ	object of ridicule	obje;ridicu	hard	concept
+μίμων	μιμ	mimes	mimes	hard	office
+βασιλέα	βασιλε	king	king	hard	office
+ἱερά	ιερα	shrines	shrin	soft	concept
+ἀνδρείᾳ	ανδρει	courage	coura	hard	concept
+ὕπαρχος	υπαρχ	governor	govern	hard	office
+δεσπότης	δεσποτ	master	mast	soft	office
+ἐπώνυμον	επωνυμ	eponym	epon	soft	concept
+ἰδιώτην	ιδιωτ	private citizen	priva;citiz	hard	concept
+φρονήσεως	φρονησ	prudence (phronesis)	pruden	soft	concept
+πολιοῦχοι	πολιουχ	city-protectors	city;protecto	hard	office
+ἱερεύς	ιερευσ	priest	prie	hard	office
+ἀθεότητος	αθεοτητ	impiety (atheotēs)	impie	hard	concept
+ἄρχοντας	αρχοντ	magistrates	magistrat	hard	office
+γένος	γεν	stock	stock	soft	concept
+νόμος	νομ	law	law	hard	office
+ἡδονῆς	ηδον	pleasure	pleasu	soft	concept
+ἐλεύθερον	ελευθερ	free	free	hard	concept
+αἰτία	αιτι	cause	cause	soft	concept
+ὀρχησταί	ορχηστ	dancers	dance	hard	concept
+ἑορτάς	εορτ	festival	festiv	soft	concept
+ἐπιτηδευμάτων	επιτηδευ	habits	habi	soft	concept
+ἀδικῶν	αδικ	wronging	wrongi	hard	concept
+ἀγαθά	αγαθ	good things	good;thin	hard	concept
+μὰ Δία	μα δια	by Zeus	zeus	soft	formula
+ἱεροῖς	ιερ	temples	templ	hard	office
+πάτρια	πατρι	ancestral traditions	ancestr;traditio	soft	concept
+ἀπεχθείας	απεχθει	hatred	hatr	hard	concept
+φύσις	φυσ	nature	natu	hard	concept
+πλήθη	πληθ	crowds	crow	hard	concept
+τιμῆς	τιμ	honor	honor	hard	concept
+δίκαια	δικαι	justice	justi	soft	concept
+εὐνοίας	ευνοι	goodwill	goodwi	hard	concept
+πλουσίᾳ	πλουσι	the wealthy	wealt	hard	concept
+τρυφῆς	τρυφ	luxury (tryphē)	luxu	hard	concept
+δίκην	δικ	retribution	retributi	soft	concept
+λοιδορίᾳ	λοιδορι	invective	invecti	hard	concept
+ἱερεῖα	ιερει	sacrificial animals	sacrifici;anima	soft	office
+ἀναπαίστων	αναπαιστ	lampoons	lampoo	soft	concept
+σωφρονεῖν	σωφρον	to be temperate	tempera	soft	concept
+ποιητῇ	ποιητ	poet	poet	hard	office
+μουσικὴν	μουσικ	music	music	hard	concept
+θηρίων	θηρι	wild beasts	wild;beas	soft	concept
+σκαιότητα	σκαιοτητ	clumsiness	clumsine	hard	concept
+κολακεύειν	κολακευ	to flatter	flatt	hard	concept
+ἦθος	ηθοσ	character	charact	hard	concept
+ἔχθραν	εχθρ	enmity	enmi	hard	concept
+σώφρονες	σωφρ	temperate	tempera	hard	concept
+ἀνόητος	ανοητ	senseless	sensele	soft	concept
+αὐχμοῦ	αυχμ	shagginess	shaggine	soft	concept
+ἀκόλαστον	ακολαστ	dissolute	dissolu	hard	concept
+πρᾳότης	πραοτ	mildness	mildne	hard	concept
+δυσκολίαν	δυσκολι	obstinacy	obstina	hard	concept
+φόρον	φορ	tribute	tribu	hard	office
+ἤθεσιν	ηθεσ	mores	mores	hard	concept
+ἀμαθίαν	αμαθι	ignorance	ignoran	hard	concept
+ἀρετῆς	αρετ	virtue	virt	hard	concept
+ἄγροικον	αγροικ	rustic	rust	hard	concept
+εὐδαίμονα	ευδαιμ	happy	happy	hard	concept
+κατάλογον	καταλογ	roll	roll	hard	concept
+ἀνθρώπον	ανθρωπ	human being	human;being	soft	concept
+δεινῆς	δειν	skilled	skill	soft	concept
+ὢν	ων	being	being	soft	formula
+νῦν	νυν	now	now	soft	concept
+θεοὶ	θεοι	gods	gods	soft	name
+Κελτοὶ	κελτ	Celts	celts	soft	name
+Διὸς	διοσ	Zeus	zeus	hard	name
+Ὅμηρος	ομηρ	Homer	homer	hard	name
+Τύχης	τυχ	Tyche	tyche	soft	name
+Κάτων	κατ	Cato	cato	soft	name
+Ἑλλήνων	ελλην	Greeks	gree	hard	name
+Δάφνης	δαφν	Daphne	daph	soft	name
+Ἀθηναίους	αθηναι	Athenians	athenia	hard	name
+Ῥωμαίοις	ρωμαι	Romans	roma	hard	name
+Πλάτωνος	πλατων	Plato	plato	hard	name
+Δύσκολον	δυσκολ	Dyskolos	dyskol	soft	name
+Σύρων	συρ	Syrians	syria	soft	name
+Χριστόν	χριστ	Christ	chri	hard	name
+Κωνστάντιον	κωνσταντι	Constantius	constanti	hard	name
+μούσας	μουσ	Muses	muses	soft	name

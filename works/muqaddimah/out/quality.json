@@ -1,0 +1,16 @@
+{
+ "source_words": 245252,
+ "chunks": 1068,
+ "translated": 1068,
+ "reviewed": 1068,
+ "passed_review": 747,
+ "open_issues": {
+  "3": 13,
+  "2": 90,
+  "1": 598
+ },
+ "dismissed": 438,
+ "reviewers": 3,
+ "effort": "high",
+ "final_sha": "453290b85c7da070"
+}
