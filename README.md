@@ -4,3 +4,5 @@ Sentence-aligned, local model AI-generated translations of OGA dataset (https://
 
 PDF and TEI formats included
 
+
+To get the files after cloning, run `./download.sh` (downloads the zip from the latest release).
