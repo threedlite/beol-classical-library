@@ -117,11 +117,17 @@ DEFAULT_CONFIG = {
                "pdf_budget": 180,            # seconds a refresh's PDF step may start new builds for (`build_pdfs --budget`): the step holds the queue
                                              # (GPU idle), so a code change's rebuild of the whole set is deferred run by run or built beside the
                                              # queue (scaife-local README "PDF export"); None: no limit
-               "pdf_out": None},             # a directory in the container, `{effort}` expanded (e.g. "/sv-data/pdf/oga-{effort}"): after a refresh the
+               "pdf_out": None,              # a directory in the container, `{effort}` expanded (e.g. "/sv-data/pdf/oga-{effort}"): after a refresh the
                                              # viewer's `build_pdfs --all-kit --label <export label> --exact --urns - --update --out` collects there the
                                              # facing-page PDF of every edition this queue exported (QUEUE.md's rows) carrying that effort's export
                                              # label, so the set grows as the translations land and holds nothing else (scaife-local README "PDF
                                              # export"); None: no PDFs
+               "pdf_backlog": None},         # a command (argv) the refresh runs when its budgeted PDF step left books deferred (more stale or missing
+                                             # books than the budget allowed: a change to the viewer's build code makes every book stale), `{label}`,
+                                             # `{out}` and `{urns}` (this queue's exported_urns.txt) expanded, `~` too: it builds the backlog beside the
+                                             # queue so the GPU is not held, e.g. ["bash", "~/data-sources/scaife-local/scripts/pdf-backlog.sh",
+                                             # "{label}", "{out}", "{urns}"] (side containers on the viewer's volume; a launch while they run adds
+                                             # nothing). None: deferred books wait for later refreshes
     "stop_after": [],                        # batch or sample names, one part of a split sample (`<entry>-<ref>`), or `pass:<effort>` (a whole full
                                              # pass); the queue exits (rc 0) after the last run of any of them finishes
     "sample_order": "after_passes",          # or "first": the sampled passes run before the full passes (a new set's medium and high checks
@@ -1282,6 +1288,14 @@ def viewer_refresh(urns, cfg, log, effort=None):
                           + ["--all-kit", "--label", label, "--exact", "--urns", "-", "--update", "--out", out] + budget, 6 * 3600, stdin=mine)
         last = next((l for l in reversed(lines) if l.startswith("collected into")), "")
         pdfs.append(f"PDFs {out}: " + (last.split(":", 1)[1].strip() if good and last else "the build command failed; next refresh tries again"))
+        deferred = re.search(r"(\d+) deferred", last) if good and last else None
+        if deferred and int(deferred.group(1)) and v.get("pdf_backlog"):
+            # more stale or missing books than the budget allowed (a build-code change makes every book stale): the backlog is
+            # built beside the queue (scaife-local scripts/pdf-backlog.sh: side containers on the viewer's volume), launched
+            # here so the GPU is not held; the launcher adds nothing while a backlog already runs
+            cmd = [os.path.expanduser(a.replace("{label}", label).replace("{out}", out).replace("{urns}", exported_urns_path(cfg))) for a in v["pdf_backlog"]]
+            okb, blines = run(cmd, 600)
+            pdfs.append(f"backlog {'launched' if okb else 'launch failed'} for {out}" + (f" ({blines[-1][:160]})" if blines else ""))
     return "; ".join([f"refreshed ({'ok' if ok else 'with errors'})", lib] + pdfs)
 
 def queue_line(cfg, batch, words, hours, q, ok, status, exported, note, effort="high"):

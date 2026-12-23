@@ -580,6 +580,40 @@ class SampleAndDeadline(unittest.TestCase):
         try: self.assertEqual(Q.served_index("scaife-viewer"), "scaife-viewer-oga")
         finally: Q.subprocess.run = saved[2]
 
+    def test_books_the_budget_left_deferred_launch_the_backlog_build_beside_the_queue(self):
+        d = tempfile.mkdtemp()
+        c = cfg(); c["queue_md"] = os.path.join(d, "QUEUE.md"); c["viewer"]["pdf_out"] = "/sv-data/pdf/oga-{effort}"
+        c["viewer"]["pdf_backlog"] = ["bash", "~/scaife-local/scripts/pdf-backlog.sh", "{label}", "{out}", "{urns}"]
+        a = "urn:cts:greekLit:tlg9999.tlg001.kit-eng1"
+        saved = (Q.docker_ok, Q.served_index, Q.subprocess.run, Q.time.sleep, Q.urllib.request.urlopen)
+        Q.docker_ok, Q.time.sleep, Q.served_index = lambda container: True, lambda s: None, lambda container: None
+        deferred, cmds = [7], []
+        class R:
+            returncode = 0; stderr = ""
+            def __init__(self, cmd):
+                self.stdout = (f"x\ncollected into /sv-data/pdf/oga-low: 2 built, 0 failed, 0 skipped, 1 kept, 0 removed, {deferred[0]} deferred\n" if "build_pdfs" in cmd
+                               else "2026-12-22 19:00:00 [pdf-backlog] 4 container(s) building /sv-data/pdf/oga-low\n" if any("pdf-backlog.sh" in x for x in cmd) else "")
+        class Body:
+            def __enter__(self): return self
+            def __exit__(self, *x): return False
+            def read(self): return a.encode()
+        Q.subprocess.run = lambda cmd, **k: (cmds.append(cmd), R(cmd))[1]
+        Q.urllib.request.urlopen = lambda url, timeout=0: Body()
+        try:
+            note = Q.viewer_refresh([a], c, lambda m: None, "low")
+            back = [cmd for cmd in cmds if any("pdf-backlog.sh" in x for x in cmd)]
+            self.assertEqual(back, [["bash", os.path.expanduser("~/scaife-local/scripts/pdf-backlog.sh"), "kit-eng1", "/sv-data/pdf/oga-low", Q.exported_urns_path(c)]])
+            self.assertGreater(cmds.index(back[0]), max(i for i, cmd in enumerate(cmds) if "build_pdfs" in cmd))   # after the budgeted build
+            self.assertIn("7 deferred", note); self.assertIn("backlog launched for /sv-data/pdf/oga-low (2026-12-22 19:00:00 [pdf-backlog] 4 container(s)", note)
+            cmds.clear(); deferred[0] = 0                                                  # nothing deferred: no backlog
+            note = Q.viewer_refresh([a], c, lambda m: None, "low")
+            self.assertFalse([cmd for cmd in cmds if any("pdf-backlog.sh" in x for x in cmd)]); self.assertNotIn("backlog", note)
+            cmds.clear(); deferred[0] = 3; c["viewer"]["pdf_backlog"] = None               # no launcher configured: the deferred books wait for later refreshes
+            note = Q.viewer_refresh([a], c, lambda m: None, "low")
+            self.assertFalse([cmd for cmd in cmds if any("pdf-backlog.sh" in x for x in cmd)]); self.assertIn("3 deferred", note)
+        finally:
+            Q.docker_ok, Q.served_index, Q.subprocess.run, Q.time.sleep, Q.urllib.request.urlopen = saved
+
     def test_a_pending_refresh_is_remembered_and_rides_along_with_the_next_one_that_runs(self):
         d = tempfile.mkdtemp()
         c = cfg(); c["viewer"]["index"] = "scaife-viewer-oga"; c["queue_md"] = os.path.join(d, "QUEUE.md")

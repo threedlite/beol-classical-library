@@ -1592,9 +1592,18 @@ copying it out (`localpdf/collect.py`, tests/test_localpdf_collect.py), and the 
 read from a finished row, not from its first row: Bacchylides' batch, whose first row the input checks quarantined,
 read as finished "at high" and its Dithyrambs were missing from the 15:07 archive of 2026-12-22, found by counting
 the finished rows against the archive; tests/test_queue.py, archive remade 16:34). The medium check
-(about 2.5 h) and the high check (5–6 h) follow, so the Perseus queue takes the GPU back the evening of
-2026-12-22. Open: D32's remaining part, what follows the low pass for the OGA
-set beyond the two checks. The PDFs are audited as they land (the build report beside each: a
+(about 2.5 h) finished and the high check (5–6 h) is the batch in hand on the evening of 2026-12-22.
+**The GPU queues are paused by the user's order of 2026-12-22 ("we will keep the gpu queue paused until
+further notice"): a STOP file beside the OGA queue ends it after the high check, nothing restarts it or
+the Perseus queue, and the armed hand-over (which switches the viewer to the clones set and starts the
+Perseus queue) acts only after a restart.** The same evening every PDF was re-rendered to the half-inch
+margin rule (4.10 below: `printrules.MARGIN_MIN_IN`, measured on every file) through the pipeline's
+backlog launcher, in three runs (each check found faults the next run's rules removed: two-line running
+heads, unbreakable words, a fullwidth parenthesis, a head with no form that fits); the low set as it
+stands, 1,695 books and 152 volume parts, passes `check-pdf-set.py` whole, with the least ink-to-trim
+distance inside 0.507 in (gutter 0.5), outside 0.500, top 0.528, bottom 0.665, and the review archive
+(`~/deliveries/oga-low-2026-12-22.zip`, 10,417 files) is remade from it. Open: D32's remaining part,
+what follows the low pass for the OGA set beyond the two checks. The PDFs are audited as they land (the build report beside each: a
 source word count of zero, or far below the translation's, means words were lost): the first audit
 (2026-12-10, 158 PDFs) found a prose work whose one quoted verse line made the viewer's stylesheet
 treat the whole section as a division, so its Greek was never set, and a drama whose speaker labels
@@ -1697,7 +1706,15 @@ code and docs updated, PDFs regenerated, the translation queue never held up. Do
 viewer (`sv_pdl/localpdf/printrules.py` holds KDP's figures; PDF-EXPORT-PLAN.md §4.1 and the README
 "PDF export" describe them; tests in `test_localpdf_print.py`, `test_localpdf_build.py`,
 `test_localpdf_document.py`, `test_localpdf_collect.py`, `test_localpdf_header.py`): 5.5 × 8.5 in
-pages; the inside margin by page count, found by typesetting, counting and typesetting again; a book
+pages; no margin under half an inch on any side, ink to trim (the user's rule of 2026-12-22, the common
+requirement of the print-on-demand services; `printrules.MARGIN_MIN_IN`): the inside margin by page count,
+KDP's bands with the first lifted to the half inch, found by typesetting, counting and typesetting again;
+the outer, top and bottom margins derived from the half inch (`printrules.margins_mm`, written into the
+template's data: the passage numbers' column begins at the safe edge, the running head is raised above
+the text block but ends under it), and every finished file measured with pdftotext's word boxes
+(`build.ink_margins_in`): the least distance from any ink to the trim per side goes into the report
+(`print.margins_in`) and a breach makes the file "not printable" in the index (`printrules.margin_faults`),
+never a type-size change; the running head is one line by rule (a label wider than the room is shortened, the verso to the title then the author, the recto to the range then its start, and left out when not even that fits, as on a lexicon whose division ids are its entry names), since the first re-render of 2026-12-22 found two-line heads on 124 books 0.43 in from the trim and the second one more; a fullwidth parenthesis or letter (U+FF01–FF5E), which no font has and whose em-wide box ran a word past the gutter in one book, folds to its plain form; a word longer than a line (Aristophanes' compound, a corrupt run without spaces) carries soft hyphens after every ten characters so it breaks at the margin instead of running into the gutter (two books found the same evening); a book
 short of 24 pages ends with pages saying "This page intentionally left blank.", as many as bring it to
 24 (the user's rule: a page that says so is not blank, so KDP's ten-blank-page limit does not apply;
 193 books were under 24 pages);
@@ -1707,8 +1724,11 @@ only from 79 pages and only where 7.5 pt type fits, never set smaller). No type 
 The hand-over set carries covers and volumes beside the books with `print`, `volume` and `cover`
 columns in its index. The queue's refresh builds under a time budget (`viewer.pdf_budget` 180 s,
 `build_pdfs --budget`: new translations first, stale books after, the rest deferred) and the backlog
-of the 448 existing books is built beside the queue in a second container on the same volume, so
-the GPU is not held. The English title and author come from the kit's new `title` stage (METHOD 8d:
+(a build-code change, the margin rule among them, makes every book stale) is built beside the queue in
+side containers on the same volume, so the GPU is not held: the refresh launches them itself when its
+budgeted build left books deferred (`viewer.pdf_backlog`, the scaife-local `scripts/pdf-backlog.sh`
+launcher, which adds nothing while a backlog runs; the viewer's corpus switch waits for them), and the
+same launcher runs the re-render by hand; before a set is handed on, scaife-local's `scripts/check-pdf-set.py` checks it whole (every listed translation has a book, one build code throughout, every file measured within the margins, covers and volume parts present, the index whole, nothing failed), and `scripts/deliver.py` is run only on a set that passes. Builders beside each other on one set find a stale book's file gone between two looks (one of four side containers died on that on 2026-12-22, then a second): the collector treats that as what it wanted and goes on (`remove_files`, `up_to_date`, `size_of`, with tests). The English title and author come from the kit's new `title` stage (METHOD 8d:
 one short model call per edition, cached, written into the TEI header with `xml:lang="eng"`, the
 export's library label uses it; the cts.json entries now carry each edition's own catalogue title
 and author instead of the batch's "N works"); new batches get them from 2026-12-12 on, and the works

@@ -58,7 +58,7 @@ quarantined for Latin share or licence) and orders the rows into tiers, waves an
 
 `runqueue.py run` takes the pending batches in wave and rank order, pass by pass. For each batch
 it generates `works/<batch>-<effort>/work.json` from the catalogue rows (no template is edited by a
-person), then runs fetch → input checks → chunk → glossary → all → eval → export → viewer refresh (with `viewer.pdf_out` set, the refresh also collects the facing-page PDF of each served edition, scaife-local README "PDF export"),
+person), then runs fetch → input checks → chunk → glossary → all → eval → export → viewer refresh (with `viewer.pdf_out` set, the refresh also collects the facing-page PDF of each served edition under a time budget, and with `viewer.pdf_backlog` set launches the backlog build beside the queue for what the budget left; scaife-local README "PDF export"),
 writes `RESULTS.md` and the batch's row in `works/_greek/QUEUE.md`, and sets the row's status
 (`trial` in development mode, `done` in production). Every stage resumes from its files, so the
 queue can be stopped and started at any point; a failed step is retried once and a second failure

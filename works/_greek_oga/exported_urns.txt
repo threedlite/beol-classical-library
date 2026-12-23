@@ -1248,6 +1248,7 @@ urn:cts:greekLit:tlg2003.tlg009.kit-eng1
 urn:cts:greekLit:tlg2003.tlg010.kit-eng1
 urn:cts:greekLit:tlg2003.tlg011.kit-eng1
 urn:cts:greekLit:tlg2003.tlg012.kit-eng1
+urn:cts:greekLit:tlg2003.tlg012.kit-eng1-medium
 urn:cts:greekLit:tlg2003.tlg013.kit-eng1
 urn:cts:greekLit:tlg2003.tlg017.kit-eng1
 urn:cts:greekLit:tlg2016.tlg001.kit-eng1

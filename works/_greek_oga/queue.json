@@ -51,7 +51,8 @@
   ],
   "index_scope": "exported",
   "index": "scaife-viewer-oga",
-  "pdf_out": "/sv-data/pdf/oga-{effort}"
+  "pdf_out": "/sv-data/pdf/oga-{effort}",
+  "pdf_backlog": ["bash", "~/data-sources/scaife-local/scripts/pdf-backlog.sh", "{label}", "{out}", "{urns}"]
  },
  "disk_min_gb": 20,
  "input_checks": {

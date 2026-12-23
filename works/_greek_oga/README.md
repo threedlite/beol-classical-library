@@ -29,7 +29,7 @@ of 2026-12-20: 1,087 works, 1,067 MB; remade again on 2026-12-21 09:32 after the
 and the New Testament and Appian redos: `~/deliveries/oga-low-2026-12-21.zip`, 1,364 books, 1,203 MB); the complete set's
 confirming run and archive followed wave 8's end: `~/deliveries/oga-low-2026-12-22.zip` (2026-12-22 16:34, 1,695 books,
 134 volume parts, 1,691 of the catalogue's 2,008 works: 90 are the same work translated under another repository's
-copy, 51 are quarantined by the input checks, 176 fragment collections are deferred). Its medium and high checks
+copy, 51 are quarantined by the input checks, 176 fragment collections are deferred). On the evening of 2026-12-22 the user paused the GPU queues until further notice (a STOP file here ends this queue after the high check in hand; nothing restarts it or the Perseus queue, and the armed hand-over acts only after a restart), and every PDF was re-rendered to the half-inch margin rule (scaife-local printrules.MARGIN_MIN_IN, measured on every file) through the pipeline's backlog launcher in three runs, until the set passed scaife-local's check-pdf-set.py whole (least ink-to-trim distance 0.500 in, every inside margin at or over its gutter), and the review archive was remade from the result. Its medium and high checks
 (one work each) run after that, and the Perseus queue then resumes the Homer scholia (GREEK_PLAN.md
 4.10, decision D32). Quarantined works (Latin share, licence) and the deferred fragment groups stay
 out of both passes. This directory is the queue configuration, catalogue and logs of the kit's second
@@ -55,10 +55,13 @@ refers to exactly these texts, so translations made from them align to it senten
   here at every refresh; a build beside the queue in a side container passes that same file (scaife-local
   README "PDF export"), never a list made by hand, since the folder becomes exactly the set given. The step holds the queue while it builds (the GPU
   waits), so it runs with `viewer.pdf_budget` (180 s: `build_pdfs --budget`): a translation without a
-  book is built first, a stale book after, and what the budget leaves is deferred to the next refresh
-  or built beside the queue in a second container on the same volume (scaife-local README "PDF
-  export"). The books are made to Amazon KDP's paperback rules (5.5 × 8.5 in, a cover beside each
-  printable file, volumes for a book over 828 pages: the viewer's PDF-EXPORT-PLAN.md §4.1).
+  book is built first, a stale book after, and what the budget leaves is deferred: the refresh then
+  launches the backlog build beside the queue (`viewer.pdf_backlog`: the scaife-local
+  `scripts/pdf-backlog.sh` launcher, four side containers on the viewer's volume fed this queue's
+  `exported_urns.txt`; a launch while they run adds nothing). The books are made to Amazon KDP's
+  paperback rules and to the half-inch margin every print-on-demand service accepts (5.5 × 8.5 in, no
+  ink nearer the trim than 0.5 in on any side, measured on every file, a cover beside each printable
+  file, volumes for a book over 828 pages: the viewer's PDF-EXPORT-PLAN.md §4.1).
   Exports land in the set (`kit.py export --into <set directory>`).
 - `WORKS_WITHOUT_ENGLISH.md`: the catalogue's works as a readable list by author, with each work's
   URN, corpus, word count and queue state (`python3 scripts/works_without_english.py`, rerun after a

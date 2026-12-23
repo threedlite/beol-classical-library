@@ -6671,3 +6671,14 @@
 2026-12-22 14:54 warning: kit engine files differ from commit 80303a9c4
 
 2026-12-22 14:54 warning: network interfaces up: enp129s0
+| 2026-12-22 17:53 | tlg2003-misopogon | development | medium | 8313 | 3.0 | 0/36 | 11 | fail | trial | 1 file(s) into /home/claude/data-sources/oga-corpora/canonical-greekLit (urn:cts:greekLit:tlg2003.tlg012.kit-eng1-medium); awaiting the user's commit (COMMIT_MSG.txt) | open 3/3 issues 3.248 per 1,000 words in the independent reading (reference 0.51) |
+
+2026-12-22 17:53 restarted in place: runqueue.py changed
+
+2026-12-22 17:53 warning: model gemma4:31b has no pinned digest (run `runqueue.py pin`); current 17ba34c06c80
+
+2026-12-22 17:53 warning: model granite4.1:30b has no pinned digest (run `runqueue.py pin`); current 3f3e5df8a021
+
+2026-12-22 17:53 warning: model muse-glimmer:latest has no pinned digest (run `runqueue.py pin`); current de878ce33ad8
+
+2026-12-22 17:53 warning: network interfaces up: enp129s0
