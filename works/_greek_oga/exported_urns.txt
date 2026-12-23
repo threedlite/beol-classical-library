@@ -700,6 +700,7 @@ urn:cts:greekLit:tlg0081.tlg010.kit-eng1
 urn:cts:greekLit:tlg0081.tlg011.kit-eng1
 urn:cts:greekLit:tlg0081.tlg012.kit-eng1
 urn:cts:greekLit:tlg0081.tlg013.kit-eng1
+urn:cts:greekLit:tlg0081.tlg013.kit-eng1-high
 urn:cts:greekLit:tlg0081.tlg015.kit-eng1
 urn:cts:greekLit:tlg0081.tlg016.kit-eng1
 urn:cts:greekLit:tlg0082.tlg001.kit-eng1

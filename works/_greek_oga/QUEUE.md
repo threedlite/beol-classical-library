@@ -6682,3 +6682,6 @@
 2026-12-22 17:53 warning: model muse-glimmer:latest has no pinned digest (run `runqueue.py pin`); current de878ce33ad8
 
 2026-12-22 17:53 warning: network interfaces up: enp129s0
+| 2026-12-22 23:01 | tlg0081-decomp | development | high | 9667 | 5.1 | 34/40 | 0 | pass | trial | 1 file(s) into /home/claude/data-sources/oga-corpora/First1KGreek (urn:cts:greekLit:tlg0081.tlg013.kit-eng1-high); awaiting the user's commit (COMMIT_MSG.txt) | refreshed (ok); 1 URN(s) in the library; PDFs /sv-data/pdf/oga-high: 1 built, 0 failed, 0 skipped, 0 kept, 0 removed, 0 deferred |
+
+2026-12-22 23:01 stopped on request (STOP file)
